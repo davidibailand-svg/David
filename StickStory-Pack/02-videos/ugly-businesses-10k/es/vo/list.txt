@@ -1,0 +1,6 @@
+file '/home/user/stickstory/StickStory-Pack/02-videos/ugly-businesses-10k/es/vo/seg1.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/ugly-businesses-10k/es/vo/seg2.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/ugly-businesses-10k/es/vo/seg3.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/ugly-businesses-10k/es/vo/seg4.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/ugly-businesses-10k/es/vo/seg5.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/ugly-businesses-10k/es/vo/seg6.wav'

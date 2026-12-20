@@ -1,0 +1,6 @@
+file '/home/user/stickstory/StickStory-Pack/99-exports/ugly-businesses-10k_ES_part1.mp4'
+file '/home/user/stickstory/StickStory-Pack/99-exports/ugly-businesses-10k_ES_part2.mp4'
+file '/home/user/stickstory/StickStory-Pack/99-exports/ugly-businesses-10k_ES_part3.mp4'
+file '/home/user/stickstory/StickStory-Pack/99-exports/ugly-businesses-10k_ES_part4.mp4'
+file '/home/user/stickstory/StickStory-Pack/99-exports/ugly-businesses-10k_ES_part5.mp4'
+file '/home/user/stickstory/StickStory-Pack/99-exports/ugly-businesses-10k_ES_part6.mp4'

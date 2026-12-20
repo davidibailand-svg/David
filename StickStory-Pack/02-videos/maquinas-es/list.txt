@@ -1,0 +1,8 @@
+file 'a_c592e44d.wav'
+file 'a_9a713277.wav'
+file 'a_0b044402.wav'
+file 'a_d9e2c4a3.wav'
+file 'a_4b915caf.wav'
+file 'a_8511e81c.wav'
+file 'a_17ef3ed0.wav'
+file 'a_302d1fca.wav'

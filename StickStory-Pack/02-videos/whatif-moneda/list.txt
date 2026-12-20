@@ -1,0 +1,4 @@
+file '/root/.claude/uploads/57f7ead9-6778-5921-b310-67281666be11/6349af29-MiniMax_2026-12-14_15_39_29_david_explains.mp3'
+file '/root/.claude/uploads/57f7ead9-6778-5921-b310-67281666be11/112c5acf-MiniMax_2026-12-14_15_46_58_david_explains.mp3'
+file '/root/.claude/uploads/57f7ead9-6778-5921-b310-67281666be11/89df72bb-MiniMax_2026-12-14_15_48_36_david_explains.mp3'
+file '/root/.claude/uploads/57f7ead9-6778-5921-b310-67281666be11/4bad1261-MiniMax_2026-12-14_15_49_10_david_explains.mp3'

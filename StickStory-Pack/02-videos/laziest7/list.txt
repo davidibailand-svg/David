@@ -1,0 +1,7 @@
+file 'seg_x_222426.wav'
+file 'seg_x_222548.wav'
+file 'seg_x_222644.wav'
+file 'seg_x_222806.wav'
+file 'seg_x_222902.wav'
+file 'seg_x_222942.wav'
+file 'seg_x_223012.wav'

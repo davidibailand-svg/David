@@ -1,0 +1,337 @@
+[
+ {
+  "word": "Los",
+  "start": 0.24,
+  "end": 0.44
+ },
+ {
+  "word": "m\u00e1rgenes",
+  "start": 0.44,
+  "end": 0.85
+ },
+ {
+  "word": "de",
+  "start": 0.85,
+  "end": 0.95
+ },
+ {
+  "word": "ganancia",
+  "start": 0.95,
+  "end": 1.63
+ },
+ {
+  "word": "Las",
+  "start": 2.04,
+  "end": 2.24
+ },
+ {
+  "word": "fuentes",
+  "start": 2.24,
+  "end": 2.81
+ },
+ {
+  "word": "no",
+  "start": 2.81,
+  "end": 2.99
+ },
+ {
+  "word": "se",
+  "start": 2.99,
+  "end": 3.13
+ },
+ {
+  "word": "ponen",
+  "start": 3.13,
+  "end": 3.41
+ },
+ {
+  "word": "de",
+  "start": 3.41,
+  "end": 3.47
+ },
+ {
+  "word": "acuerdo",
+  "start": 3.47,
+  "end": 3.82
+ },
+ {
+  "word": "para",
+  "start": 3.82,
+  "end": 4.01
+ },
+ {
+  "word": "nada",
+  "start": 4.01,
+  "end": 4.42
+ },
+ {
+  "word": "van",
+  "start": 4.42,
+  "end": 4.65
+ },
+ {
+  "word": "desde",
+  "start": 4.65,
+  "end": 4.87
+ },
+ {
+  "word": "el",
+  "start": 4.87,
+  "end": 4.99
+ },
+ {
+  "word": "veinte",
+  "start": 4.99,
+  "end": 5.33
+ },
+ {
+  "word": "hasta",
+  "start": 5.33,
+  "end": 5.5
+ },
+ {
+  "word": "el",
+  "start": 5.5,
+  "end": 5.57
+ },
+ {
+  "word": "setenta",
+  "start": 5.57,
+  "end": 5.98
+ },
+ {
+  "word": "por",
+  "start": 5.98,
+  "end": 6.12
+ },
+ {
+  "word": "ciento",
+  "start": 6.12,
+  "end": 6.65
+ },
+ {
+  "word": "En",
+  "start": 6.98,
+  "end": 7.1
+ },
+ {
+  "word": "lo",
+  "start": 7.1,
+  "end": 7.21
+ },
+ {
+  "word": "que",
+  "start": 7.21,
+  "end": 7.33
+ },
+ {
+  "word": "todos",
+  "start": 7.33,
+  "end": 7.66
+ },
+ {
+  "word": "coinciden",
+  "start": 7.66,
+  "end": 8.19
+ },
+ {
+  "word": "es",
+  "start": 8.19,
+  "end": 8.34
+ },
+ {
+  "word": "en",
+  "start": 8.34,
+  "end": 8.43
+ },
+ {
+  "word": "esto",
+  "start": 8.43,
+  "end": 8.83
+ },
+ {
+  "word": "la",
+  "start": 9.17,
+  "end": 9.31
+ },
+ {
+  "word": "construcci\u00f3n",
+  "start": 9.31,
+  "end": 10.02
+ },
+ {
+  "word": "nunca",
+  "start": 10.02,
+  "end": 10.29
+ },
+ {
+  "word": "deja",
+  "start": 10.29,
+  "end": 10.54
+ },
+ {
+  "word": "de",
+  "start": 10.54,
+  "end": 10.64
+ },
+ {
+  "word": "necesitar",
+  "start": 10.64,
+  "end": 11.17
+ },
+ {
+  "word": "un",
+  "start": 11.17,
+  "end": 11.28
+ },
+ {
+  "word": "ba\u00f1o",
+  "start": 11.28,
+  "end": 11.68
+ },
+ {
+  "word": "La",
+  "start": 12.12,
+  "end": 12.28
+ },
+ {
+  "word": "calificaci\u00f3n",
+  "start": 12.28,
+  "end": 13.0
+ },
+ {
+  "word": "de",
+  "start": 13.0,
+  "end": 13.11
+ },
+ {
+  "word": "Danny",
+  "start": 13.11,
+  "end": 13.53
+ },
+ {
+  "word": "Arranque",
+  "start": 13.9,
+  "end": 14.51
+ },
+ {
+  "word": "los",
+  "start": 14.78,
+  "end": 14.98
+ },
+ {
+  "word": "ba\u00f1os",
+  "start": 14.98,
+  "end": 15.32
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 15.32,
+  "end": 15.52
+ },
+ {
+  "word": "un",
+  "start": 15.52,
+  "end": 15.62
+ },
+ {
+  "word": "cami\u00f3n",
+  "start": 15.62,
+  "end": 15.97
+ },
+ {
+  "word": "de",
+  "start": 15.97,
+  "end": 16.04
+ },
+ {
+  "word": "servicio",
+  "start": 16.04,
+  "end": 16.75
+ },
+ {
+  "word": "Nivel",
+  "start": 16.99,
+  "end": 17.27
+ },
+ {
+  "word": "de",
+  "start": 17.27,
+  "end": 17.4
+ },
+ {
+  "word": "asco",
+  "start": 17.4,
+  "end": 17.99
+ },
+ {
+  "word": "por",
+  "start": 17.99,
+  "end": 18.14
+ },
+ {
+  "word": "las",
+  "start": 18.14,
+  "end": 18.33
+ },
+ {
+  "word": "nubes",
+  "start": 18.33,
+  "end": 18.81
+ },
+ {
+  "word": "Diez",
+  "start": 19.08,
+  "end": 19.33
+ },
+ {
+  "word": "mil",
+  "start": 19.33,
+  "end": 19.49
+ },
+ {
+  "word": "al",
+  "start": 19.49,
+  "end": 19.64
+ },
+ {
+  "word": "mes",
+  "start": 19.64,
+  "end": 20.1
+ },
+ {
+  "word": "realista",
+  "start": 20.33,
+  "end": 21.01
+ },
+ {
+  "word": "cuando",
+  "start": 21.23,
+  "end": 21.48
+ },
+ {
+  "word": "los",
+  "start": 21.48,
+  "end": 21.62
+ },
+ {
+  "word": "constructores",
+  "start": 21.62,
+  "end": 22.3
+ },
+ {
+  "word": "conf\u00edan",
+  "start": 22.3,
+  "end": 22.73
+ },
+ {
+  "word": "en",
+  "start": 22.73,
+  "end": 22.83
+ },
+ {
+  "word": "ti",
+  "start": 22.83,
+  "end": 23.15
+ }
+]

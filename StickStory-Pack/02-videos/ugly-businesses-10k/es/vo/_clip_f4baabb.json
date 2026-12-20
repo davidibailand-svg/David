@@ -1,0 +1,137 @@
+[
+ {
+  "word": "Y",
+  "start": 0.22,
+  "end": 0.33
+ },
+ {
+  "word": "el",
+  "start": 0.33,
+  "end": 0.43
+ },
+ {
+  "word": "verdadero",
+  "start": 0.43,
+  "end": 0.84
+ },
+ {
+  "word": "enemigo",
+  "start": 0.84,
+  "end": 1.26
+ },
+ {
+  "word": "es",
+  "start": 1.26,
+  "end": 1.4
+ },
+ {
+  "word": "el",
+  "start": 1.4,
+  "end": 1.49
+ },
+ {
+  "word": "contenedor",
+  "start": 1.49,
+  "end": 1.98
+ },
+ {
+  "word": "parado",
+  "start": 1.98,
+  "end": 2.41
+ },
+ {
+  "word": "Un",
+  "start": 2.94,
+  "end": 3.09
+ },
+ {
+  "word": "contenedor",
+  "start": 3.09,
+  "end": 3.6
+ },
+ {
+  "word": "que",
+  "start": 3.6,
+  "end": 3.68
+ },
+ {
+  "word": "est\u00e1",
+  "start": 3.68,
+  "end": 3.85
+ },
+ {
+  "word": "en",
+  "start": 3.85,
+  "end": 3.95
+ },
+ {
+  "word": "tu",
+  "start": 3.95,
+  "end": 4.08
+ },
+ {
+  "word": "patio",
+  "start": 4.08,
+  "end": 4.54
+ },
+ {
+  "word": "no",
+  "start": 4.54,
+  "end": 4.75
+ },
+ {
+  "word": "gana",
+  "start": 4.75,
+  "end": 4.98
+ },
+ {
+  "word": "nada",
+  "start": 4.98,
+  "end": 5.46
+ },
+ {
+  "word": "Este",
+  "start": 5.88,
+  "end": 6.1
+ },
+ {
+  "word": "negocio",
+  "start": 6.1,
+  "end": 6.47
+ },
+ {
+  "word": "se",
+  "start": 6.47,
+  "end": 6.62
+ },
+ {
+  "word": "trata",
+  "start": 6.62,
+  "end": 6.93
+ },
+ {
+  "word": "de",
+  "start": 6.93,
+  "end": 7.03
+ },
+ {
+  "word": "tenerlos",
+  "start": 7.03,
+  "end": 7.45
+ },
+ {
+  "word": "siempre",
+  "start": 7.45,
+  "end": 7.84
+ },
+ {
+  "word": "afuera",
+  "start": 7.84,
+  "end": 8.33
+ },
+ {
+  "word": "trabajando",
+  "start": 8.65,
+  "end": 9.35
+ }
+]

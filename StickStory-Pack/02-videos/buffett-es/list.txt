@@ -1,0 +1,4 @@
+file '/home/user/stickstory/StickStory-Pack/02-videos/buffett-es/p1/vo.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/buffett-es/p2/vo.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/buffett-es/p3/vo.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/buffett-es/p4/vo.wav'

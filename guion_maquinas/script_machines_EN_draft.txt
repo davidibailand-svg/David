@@ -1,0 +1,187 @@
+30 Cheap Mini Machines on Amazon to Make Money
+English script — US market — draft (2026-12-04)
+
+[INTRO]
+There are entire businesses that fit on a kitchen table, and most people walk right past them without noticing. A mug with a photo on it, a key copied in two minutes, a couch that suddenly looks clean again: behind each of those things there's a small machine, often cheaper than a phone, that you can find on Amazon and that someone is using to charge for a product or a service.
+
+Today we're going to go through 30 of those machines. But we're not going to stop at the price of the machine and the selling price, because that math, told that way, is almost always misleading. We'll look at how each one works, which part of the math almost nobody mentions, and in some cases the story of why that business exists in the first place.
+
+A quick note before we start: this is information, not business advice. The prices you'll hear are typical US market ranges, and they shift by season, by brand and by where you live, so treat them as a reference, not a promise. The links are in the description if you want to take a closer look.
+
+And one more thing: the last machine on this list is different from all the others. It doesn't make anything, it doesn't print anything and you can't eat what comes out of it, and yet it solves a problem people tend to pay for without haggling. We'll get to it at the end.
+
+Let's start with the biggest group: machines that turn an ordinary object into a personalized one.
+
+[1 — HEAT PRESS]
+The first one is the heat press, probably the best-known machine on this whole list, and that's exactly why it's worth understanding something that rarely gets explained. Its job is simple: two plates, one of them hot, that press a design onto fabric for a few seconds. What changes everything is the material being transferred. Heat transfer vinyl sits on top of the fabric, while sublimation — which we'll see with the next machine — goes inside the fiber. That's why some shirts still look perfect after ten washes and others start cracking within a month: very often the difference isn't the press, but the technique and the fabric.
+
+On Amazon, flat presses around 15 by 15 inches go for roughly 100 to 200 dollars. A custom T-shirt usually sells for somewhere between 15 and 25 dollars, although that price has to cover the blank shirt, the transfer material and the time spent preparing the file, which almost nobody counts. And there's something most videos like this leave out, which happens to be the most common point in the comments from people who actually own one: the press on its own doesn't do anything. For sublimation you also need a printer with sublimation ink, special paper, heat-resistant tape and a computer with software to prepare the design, and all of that together can cost more than the press itself. The real margin shows up when the order isn't for one shirt, but for a whole team or a company that wants its logo on twenty uniforms.
+
+[2 — MUG PRESS]
+The mug press works on a pretty fascinating principle. Sublimation ink, when it's heated to around 400 degrees Fahrenheit, goes from solid straight to gas without ever turning liquid, and that gas blends into a polyester coating that special mugs have. When it cools, the ink is trapped inside that coating, not sitting on top of it. That's why the design doesn't scratch or peel in the dishwasher, and it's also why a regular ceramic mug without that coating simply doesn't work: the ink has nothing to grab onto.
+
+These presses cost roughly 70 to 150 dollars, and a blank sublimation mug runs about 2 to 4 dollars. Personalized, they're typically sold for 10 to 20. What's interesting about this product is the calendar: Mother's Day, Father's Day, Valentine's Day, graduations and the holidays account for a big share of orders, so people who work with mugs tend to have some very busy weeks and others that are almost empty.
+
+[3 — HAT PRESS]
+Hats show something that explains why there's room for small businesses in this space. Many large print shops have minimum orders — 24, 48 or more pieces — because setting up an industrial machine for just a few units isn't worth it for them. That leaves out a very specific customer: the local Little League team that needs 12 hats, the family planning a reunion, or the small business that wants 15 for its staff.
+
+A hat press has a curved plate that follows the shape of the crown, which is why it can print without wrinkling the fabric. It runs between 90 and 200 dollars. A custom hat usually goes for 15 to 30 dollars, and here the advantage isn't so much the margin per piece as it is taking orders that a big company has no interest in.
+
+[4 — CUTTING MACHINE]
+A cutting machine, or vinyl cutter, is a tiny computer-controlled blade that moves across a sheet of vinyl, paper or cardstock following a design, with a precision that would be impossible by hand. But the most revealing thing about this machine is the size of the business that was built around it. The best-known brand, Cricut, went public on the Nasdaq in 2021 and reported about 1.3 billion dollars in revenue that year. And here's the part that matters: more than 550 million of that came from materials and accessories, and about 200 million from subscriptions, compared with roughly 550 million from the machines themselves. In other words, the company makes as much from what gets used up afterward as it does from the machine.
+
+That same logic applies to whoever uses the cutter. An entry-level model costs around 150 dollars and a more complete one between 250 and 400, but the ongoing expense is in the vinyl, the blades and, if you use the official software, the subscription. It's used for decals, storefront lettering, numbers on jerseys or party decorations, and lettering for a vehicle or a storefront is usually priced well above the cost of the material. That said, people who work with vinyl agree on one thing: cutting is the easy part. What takes time is turning the pixelated logo the customer sends into a clean vector file, and separating each color into its own piece, because the machine cuts one color at a time.
+
+[5 — LASER ENGRAVER]
+About ten years ago, a laser engraver was a several-thousand-dollar investment that only made sense for an established shop. Today, entry-level diode models go for 170 to 300 dollars. That drop is mostly about technology: diode lasers are much cheaper to build than CO2 or fiber lasers, and competition between brands like xTool, Atomstack and Ortur pushed prices down, largely with open-frame designs that the buyer assembles at home.
+
+The laser burns the surface in a controlled way and leaves a permanent engraving on wood, leather, acrylic or coated metal. An engraved keychain can sell for 5 to 10 dollars, and a cutting board with a name on it for 25 to 45. Now, there's a part these videos almost never mention: burning wood or acrylic produces smoke and fumes, and these machines, especially the open-frame ones, need ventilation or an exhaust fan, plus eye protection. That's an extra cost, and it's also a safety issue.
+
+[6 — BUTTON MAKER]
+The button maker is probably the oldest design on this list. In 1896, the Whitehead & Hoag company of New Jersey patented the button as we know it: a printed paper, protected by a clear film and mounted on a metal shell with a pin. That same year there was a presidential election, and the company produced more than two thousand different designs for the McKinley and Bryan campaigns. More than a century later, the mechanics are practically the same: a lever that presses the pieces together, no electricity required.
+
+Basic machines cost between 40 and 100 dollars, and each button takes just a few cents in materials. What makes this business work isn't the individual piece, but volume: bands, schools, campaigns, conventions and events that order a hundred or two hundred at a time.
+
+[7 — EMBROIDERY MACHINE]
+The embroidery machine has a pricing model unlike any other machine on this list. In embroidery, you don't charge so much per piece as per stitch. A small logo on the chest of a shirt might have around 5,000 or 6,000 stitches, while a large design on the back can easily go past 30,000. According to several industry guides, the common rate is about 1 to 3 dollars per thousand stitches, so an 8,000-stitch design at 2 dollars per thousand would come to about 16 dollars, not counting the garment. On top of that there's something many customers don't know about: turning a logo into an embroidery file, which is called digitizing, is usually charged separately.
+
+Single-needle computerized home embroidery machines cost roughly 300 to 500 dollars. Their limit is speed: they stitch one piece at a time and color changes are manual, so they work well for small, personalized orders, but they can't compete with a shop running multi-head machines.
+
+[8 — 3D PRINTER]
+The 3D printer has an image that doesn't quite match reality. A lot of people picture pressing a button and having the object appear in a few minutes, when in practice a medium-sized part can take 4 to 10 hours to print, layer by layer, using a plastic filament that melts at around 400 degrees. That's why, in this business, the scarce resource isn't the plastic — which is cheap — but machine hours.
+
+Today there are fairly reliable entry-level models between 180 and 300 dollars. Decorative figures are the most visible use, but what tends to pay better is what nobody else has: a replacement part the manufacturer no longer sells, a custom bracket, a gear from an old appliance. And here the skill that really counts isn't printing, but designing or modeling the part on a computer, which is what most buyers don't know how to do.
+
+[9 — TUFTING GUN]
+The tufting gun became famous on social media thanks to those videos where someone "draws" a rug with yarn on a stretched piece of fabric. The tool shoots yarn through the fabric and leaves loops or cut pile, depending on the setting. The gun costs between 100 and 200 dollars, although the full setup also includes a frame, special backing fabric, glue for the back and a lot of yarn.
+
+And here's the math almost nobody does. To begin with, yarn isn't cheap: a colorful rug uses several cones, and people who have tried it say that materials alone can eat up a big part of the selling price. Add to that the primary backing — most people use what's called monk's cloth — which usually has to be ordered from specialty suppliers. A medium-sized custom rug can sell for 100 to 250 dollars, which sounds like a lot until you count the hours: drawing, tufting, trimming, gluing the back and finishing can easily take a full day of work. Divided by those hours, the hourly pay ends up a lot more modest than the videos suggest. That's why the people who stick with this niche usually charge more for original designs or special commissions, like rugs with a brand's logo.
+
+[10 — THERMAL LABEL PRINTER]
+A thermal label printer doesn't use ink. Its print head heats a special paper that darkens exactly where the heat hits, so there are no cartridges to run out and no ink to smear. It costs roughly 60 to 150 dollars, and each label costs pennies.
+
+This machine is almost never the business on its own; it's more what allows other businesses to work. People who sell online use it to print shipping labels, and people who make a handmade product use it to add the name, ingredients and date. That difference matters more than it seems, because many stores and most established markets won't accept a product without a label. In that sense, it's one of the cheapest machines on the list and, at the same time, one of the ones that opens the most doors.
+
+[CTA 1]
+If this approach is helping you see what's behind each of these machines, and not just the price tag, subscribe, because that's how we put together every video on this channel.
+
+[TRANSITION — FOOD]
+So far we've talked about personalizing objects. Now we're changing gears, because the next group of machines works with something people consume and buy again: food. And here a factor shows up that didn't exist in the previous group, which is permits. Every state has what are called cottage food laws, which allow certain foods made at home to be sold, but usually only the ones that don't need refrigeration, like baked goods, candy or jams. Each state has its own rules, sales limits and labeling requirements, so it's a part of the business that changes a lot depending on where you live.
+
+[11 — COTTON CANDY MACHINE]
+The cotton candy machine has one of the most ironic stories on this list: it was co-invented by a dentist. In 1897, William Morrison, a dentist from Nashville, and candy maker John C. Wharton created an electric machine that spun melted sugar through a head full of tiny holes. As it came out, the sugar cooled in the air and formed incredibly thin threads. They introduced it at the 1904 St. Louis World's Fair under the name "fairy floss," at 25 cents a box, which was about half the price of admission to the fair, and according to the most widely cited records, they sold around 68,000 boxes.
+
+The principle is exactly the same today. A commercial-style machine costs between 100 and 250 dollars, and a serving uses just a few cents of sugar. That's what makes it attractive at parties and fairs: the main ingredient is almost free, and what people are really paying for is the show of watching it form.
+
+[12 — SHAVED ICE MACHINE]
+Shaved ice is similar in terms of cost, because the main ingredient is frozen water and a bit of syrup, so between ice, syrup and cup, the cost per serving usually stays under 50 cents. Countertop machines cost between 60 and 150 dollars, and what defines the quality is the texture: a blade that shaves the block into fine, fluffy flakes, not chunks.
+
+But this business has a partner nobody controls: the weather. In the summer months and at outdoor events it sells very well, and on a cold or rainy weekend it might sell almost nothing. That's why people in the shaved ice business usually pair it with another product or focus on events that are already booked, like kids' birthday parties, where sales don't depend on who happens to walk by.
+
+[13 — POPCORN MACHINE]
+If you saw our video on how movie theaters make money, you already know why this machine is on the list. Popcorn is one of the highest-margin products in the entire food industry: a handful of kernels, a little oil and salt cost pennies, and at a theater they sell for several dollars. That same logic applies to a small machine.
+
+And the machine has its own history. In 1893, at the World's Columbian Exposition in Chicago, Charles Cretors showed off a steam-powered machine that could roast peanuts and pop corn in oil, which made it possible to produce popcorn on the street, evenly and in full view of customers. Today, an 8-ounce cart-style machine costs between 80 and 150 dollars, and the idea is the same as it was in 1893: the smell and the show do a big part of the selling.
+
+[14 — BUBBLE WAFFLE MAKER]
+The bubble waffle comes from the streets of Hong Kong. The "gai daan jai," which roughly translates to "little eggs," appeared around the 1950s, and one of the most repeated explanations is that vendors were looking for a way to use cracked eggs they couldn't sell. They cooked the batter in bubble-shaped iron molds over charcoal, and it became one of the city's most recognizable snacks.
+
+Decades later, it took off in other countries for a different reason: it looks great in a photo. Rolled into a cone and filled with ice cream, fruit or chocolate, it's a product people photograph before they taste it, and that explains why it can sell for more than a regular waffle made with very similar batter. The waffle maker costs between 60 and 150 dollars, and the batter per serving costs less than a dollar.
+
+[15 — MINI DONUT MACHINE]
+The mini donut machine drops rings of batter straight into hot oil, flips them and pushes them out golden, which makes it possible to produce dozens in a short time, right in front of customers. Manual countertop versions start around 100 to 200 dollars, and automatic ones, which portion and flip on their own, run several hundred.
+
+Here, the cost almost nobody mentions is the oil. A fryer needs quite a lot of oil to run, and that oil breaks down with use, changes flavor and has to be replaced regularly. That expense, which doesn't show up in the "flour plus sugar" math, is one of the reasons real-world margins on fried food tend to be lower than they look in videos.
+
+[16 — CREPE MAKER]
+A crepe maker is a cast-iron disc that holds an even temperature, and with a wooden spreader you lay down a very thin layer of batter that's ready in less than a minute. Commercial versions cost between 100 and 200 dollars, and the cost of flour, eggs and milk per crepe is under 50 cents, although fillings can change that math quite a bit.
+
+The interesting part here is the production ceiling. Between spreading the batter, filling it, folding it and serving it, a single vendor with one crepe maker can make, optimistically, about 30 or 40 crepes an hour. That means revenue has a very clear physical limit, no matter how long the line is, which is why busy stands end up adding a second crepe maker and a second person.
+
+[17 — FOOD DEHYDRATOR]
+The dehydrator looks like a boring machine, but it has some of the most misleading math on the whole list. It works by moving warm air at a low temperature for hours — 8 to 12 for many fruits — to pull out the water without cooking the food. And since fruit is mostly water, the yield is very low: according to reference tables, a pound of fresh apples or mango ends up as only about two and a half ounces of dried fruit.
+
+So when someone says dried fruit sells for a lot per pound, the right comparison isn't against the price of one pound of fresh fruit, but six or seven pounds, plus the electricity for many hours of running the machine. In exchange, the product has a real advantage: it lasts for months in a well-sealed bag and doesn't need refrigeration. Tray dehydrators cost between 70 and 200 dollars.
+
+[18 — VACUUM SEALER AND IMPULSE SEALER]
+The sealer is another one of those machines that doesn't produce anything, but changes what a product is worth. There are two main types. An impulse sealer has a bar that heats up for just an instant, melts the plastic and closes the bag with a solid seal; it costs between 30 and 60 dollars. A vacuum sealer also pulls the air out before sealing, and costs roughly 50 to 150.
+
+Removing the air has a direct effect: less oxygen means many foods take longer to oxidize or go stale, which extends their shelf life. For a small producer of coffee, nuts or snacks, the difference between a product that lasts a week and one that lasts several months is, in practice, the difference between selling only to neighbors and being able to sit on a store shelf.
+
+[19 — EDIBLE INK PRINTER]
+An edible ink printer works like any inkjet printer, except its cartridges contain food-safe coloring and, instead of paper, it prints on frosting sheets. The image is placed on top of the cake and blends into the icing. Bundles that include the printer, ink and sheets cost roughly 300 to 500 dollars.
+
+And here the business has the same trap as home printers: the expense is in what gets used up. Each frosting sheet costs between one and two dollars, and edible ink cartridges can cost 25 to 45 dollars each. Based on calculations bakers have shared in industry forums, between ink and sheet, each printed page can cost somewhere between two and four dollars. That's still small compared to what people pay for a photo cake, but it explains why this machine works much better with frequent orders than with one here and there, because the ink can also dry out if the printer sits unused for too long.
+
+[TRANSITION — SERVICES]
+That wraps up the food group. The next group works in a very different way, because these machines don't make a product to sell: they're used to provide a service. And that changes the logic of the business, because here there's practically no inventory, and what's being sold is time, skill and, above all, solving a problem right when people have it.
+
+[20 — ELECTRIC KNIFE SHARPENER]
+The electric knife sharpener has a customer that keeps coming back on its own, for a physical reason: an edge wears down with use. According to companies that sharpen for restaurants, many commercial kitchens need their knives sharpened every one to three weeks, and high-volume kitchens even every week. That turns a small service into something recurring.
+
+Belt or wheel sharpeners with an angle guide cost between 50 and 200 dollars, and the guide is exactly what matters, because keeping the same angle along the whole edge is what takes a hand sharpener years to master. On the market, sharpening a knife usually goes for roughly 5 to 15 dollars, depending on the type of service, and a restaurant hands over several knives at once. Add to that salons with their shears and butcher shops, which have exactly the same problem.
+
+[21 — KEY DUPLICATING MACHINE]
+The key duplicator is a good example of how technology can change a business. The mechanism is simple: a tracer follows the cuts of the original key while a cutting wheel copies that same path onto a blank. Benchtop machines cost roughly 150 to 300 dollars, and a blank key costs pennies, while a basic copy usually goes for two to five dollars.
+
+That said, this business lost an important part of its market. Since the late 1990s, most car keys have included a transponder chip, and without programming that chip, the car won't start, even if the key is cut perfectly. That's why today a copy of a car key can cost more than a hundred dollars at a locksmith or a dealership, and a simple duplicator is left mostly with house keys, padlocks and office keys, which are still a huge volume, but at much lower prices.
+
+[22 — HEADLIGHT POLISHER]
+A yellowed headlight isn't dirty on the inside. Most are made of polycarbonate and come from the factory with a UV-protective coating; over the years, the sun breaks down that coating and the plastic oxidizes. Restoration means sanding and polishing away that damaged layer with an orbital polisher, which costs between 60 and 150 dollars, or with kits that cost less than 30.
+
+But there's a detail here that separates a good job from one that comes back as a complaint. When you sand, you also remove whatever was left of the original protection, and if the headlight isn't sealed with a UV coating, according to auto detailing guides, it can start yellowing again within weeks or a few months. That's why the more serious services include that sealant, and also why there's such a big price difference between two restorations that look identical on day one.
+
+[23 — ELECTRIC PRESSURE WASHER]
+A pressure washer concentrates water into a high-pressure stream that blasts off built-up grime from driveways, siding, decks or vehicles. Compact electric models cost between 100 and 200 dollars, and there's an important difference here: these models usually run at much lower pressure than the gas-powered units cleaning companies use, and they also move less water per minute.
+
+In practice, that means an electric pressure washer is very useful for patios, cars, outdoor furniture or small sections of siding, but it takes much longer on large surfaces. That's why this kind of service, as it grows, usually ends up moving to bigger equipment. These machines are built for small and medium jobs, not for competing with companies that clean entire parking lots.
+
+[CTA 2]
+We're at machine 23, and some of the most interesting ones are still ahead, including the last one, which is the one that surprised me the most while researching. If you want the channel to let you know when the next breakdown comes out, subscribe.
+
+[24 — OZONE GENERATOR]
+The ozone generator is sold to get rid of strong odors, like cigarette smoke, mildew or pets, in cars and apartments. It costs between 60 and 150 dollars, and odor removal for a car is usually priced in the range of several dozen dollars. But this machine needs an explanation that almost no video gives.
+
+Ozone is a toxic gas. The Environmental Protection Agency points out that it can irritate the airways, worsen asthma and damage the lungs, and it notes that no federal agency has approved these devices for use in occupied spaces. What the EPA does acknowledge is that ozone can reduce odors in unoccupied spaces, like a home after a fire, but at levels that aren't safe for people. That's why professional treatments are done with the space empty — no people, pets or plants — and then aired out. It's a cheap machine, but one of the ones that requires the most care on this entire list.
+
+[25 — PORTABLE PHOTO PRINTER]
+The portable photo printer is the modern version of the photographer who handed you a print on the spot. It connects to your phone over Wi-Fi and delivers a printed photo in a minute or two. A very popular model, the Canon Selphy CP1500, costs around 150 dollars, and its ink-and-paper pack for 108 photos runs about 40 dollars, so each photo comes out to roughly 37 cents.
+
+That number explains how the business works at events. At a wedding or a sweet sixteen, a printed photo becomes an instant keepsake, and it's often offered as part of a package, along with a frame or a photo booth, rather than charged photo by photo. What's really being sold isn't the paper, but having someone printing photos throughout the whole party.
+
+[26 — COLD SPARK MACHINE]
+The cold spark machine shoots out a column of golden sparks that looks like fireworks, but it works differently: it heats a special metal powder that ignites into tiny particles that cool very quickly. That's why it's used for a couple's first dance or a grand entrance, in venues where regular pyrotechnics aren't allowed.
+
+What's interesting about this machine is its business model: the product itself is rarely sold; the experience is rented. A unit starts at around 150 dollars, while rentals, according to companies in the industry, usually run between 150 and 500 dollars per day or per event, with the powder, setup and operation often billed on top. Now, the fact that it doesn't burn like fireworks doesn't mean there are no rules: some venues require permits, minimum distances or a trained operator, and those conditions vary from one place to another.
+
+[TRANSITION — YOUR OWN BRAND]
+We're almost at the end. The next three machines have something in common: they make a product that can carry its own brand, in a market where people pay more for handmade.
+
+[27 — CANDLE WAX MELTER]
+The candle market is bigger than it seems. According to the National Candle Association, about 35 percent of sales happen during the holiday season, and recent estimates put the US candle market at around 3 billion dollars a year. A wax melter is a tank with a thermostat that keeps the wax at a steady temperature, so it doesn't scorch or lose its scent, and it has a spout to pour directly into the containers. Options range from a few dozen dollars to several hundred, depending on capacity.
+
+But in a candle, the biggest cost usually isn't the wax, it's the fragrance. Good-quality fragrance oils are one of the most expensive parts of the recipe, and they're what makes a customer come back, because a candle that barely smells when it's lit rarely gets bought again.
+
+[28 — SOAP MOLD AND CUTTER]
+Handmade soap has a cost that doesn't appear in any ingredient list: waiting time. With cold process, the most common method, soap usually has to cure for four to six weeks before it's sold, so the chemical reaction can finish and the water can evaporate, which makes the bar harder, gentler on the skin and longer-lasting.
+
+That means the money spent on oils, molds and fragrance sits on the shelves, tied up, for more than a month. That's why the cutter — which usually costs between 30 and 80 dollars — matters more than it seems: it cuts the loaf into bars of the same size and weight, and that consistency is what many stores ask for when they buy wholesale.
+
+[29 — LIP BALM FILLING TRAY]
+A lip balm filling tray holds dozens of empty tubes; you pour the hot mixture across all of them in one pass and a spatula scrapes off the excess, so they all end up at the same level. It costs between 20 and 40 dollars, one of the cheapest machines on this list.
+
+And here's an issue that almost always gets ignored: lip balm is a cosmetic, and the FDA has labeling rules for cosmetics — like listing the ingredients — that apply even when they're made at home. It's a small detail, but it's what separates a product that only sells at a craft fair from one that can get into a store.
+
+[30 — UPHOLSTERY EXTRACTOR]
+And that brings us to the machine I mentioned at the beginning. It doesn't make anything, it doesn't print anything and you can't eat it: it's a spray-and-extract upholstery cleaner. The way it works explains why it works so well. Scrubbing a stain on a couch usually pushes the dirt deeper into the fabric. This machine does two things at once: it sprays water and cleaning solution into the fibers and, in the same motion, sucks it back out along with the dissolved dirt. That's why the furniture ends up clean and fairly dry, not soaked.
+
+The best-known model, the Bissell Little Green, went viral on social media and has been one of the best-selling products in its category on Amazon, with months where more than 50,000 purchases were reported. Its price usually runs between 80 and 125 dollars. Meanwhile, according to pricing guides like Angi and HomeGuide, a professional couch cleaning usually costs between 100 and 300 dollars.
+
+What makes this service special is the moment the customer shows up. Nobody looks for couch cleaning for fun: they look for it when a kid spills juice, when the dog has an accident, when they're about to move out of a rental, or when they're getting ready to sell a car. In other words, the customer arrives with urgency and with a very visible problem. That said, a home machine like this has clear limits: it has a small tank and much weaker suction than professional equipment, which costs hundreds or thousands of dollars, so it works well for armchairs, car seats and spot stains, but it doesn't replace a company that cleans entire living rooms every day.
+
+[CLOSING]
+Thirty machines, and when we look at them together, a pretty clear pattern shows up. The first group turns an ordinary object into something personal; the food machines turn cheap ingredients into a product, although with permits, oil, weather or time getting in the way; the service machines sell something that can't be stored on a shelf, which is solving a problem when people have it; and the own-brand machines depend on details like fragrance, curing time or the label.
+
+And in almost all of them, the same lesson repeats: the price of the machine is the smallest part of the math. What decides whether a business like this works is what almost never shows up in videos: the hours of work, the supplies and how easy they are to get, who fixes the machine when it breaks, the seasons, the local rules, and the skill to do something customers can't do on their own.
+
+If you want to see how the money works inside businesses that are already up and running, I'm leaving our breakdown of how movie theaters make money on screen, where the popcorn from machine number thirteen plays a much bigger role than you might think. See you in the next video.

@@ -1,0 +1,51 @@
+Mil novecientos noventa y tres. ¿Recuerdas el Denny's donde lavabas platos? Ahora estás sentado en otro, pero esta vez como cliente. Te reúnes con dos ingenieros, Chris Malachowsky y Curtis Priem, en un Denny's del este de San José. Ahí, entre cafés y platos de desayuno, hablan durante horas de una apuesta: que las computadoras personales van a necesitar un chip dedicado solo a los gráficos, y que los videojuegos en tres de van a ser la puerta de entrada a ese mercado.
+
+En ese momento, los gráficos de una computadora los hace casi todos el procesador principal, y hacerlo bien es lentísimo. Tu idea es que un chip especializado puede hacer ese trabajo muchísimo más rápido. Y los videojuegos son el cliente perfecto para empezar, porque los jugadores siempre quieren más realismo y están dispuestos a pagar por él.
+
+El cinco de abril de mil novecientos noventa y tres fundan la empresa. Según se ha reportado, arrancan con unos cuarenta mil dólares de su propio dinero, y después consiguen el apoyo de inversionistas de capital de riesgo como Sequoia. Al principio sus archivos llevan las letras ene uve, de "next version", y de ahí sale el nombre final, que suena parecido a "invidia", la palabra en latín para la envidia. NVIDIA. Y tú, a los treinta años, te conviertes en su director general.
+
+El problema es que no son los únicos con esa idea. En esos años aparecen decenas de empresas que quieren fabricar chips de gráficos, y casi todas van a desaparecer. Treinta años después, ese Denny's va a tener una placa en la mesa donde todo empezó. Pero en mil novecientos noventa y tres nadie sabe si NVIDIA va a sobrevivir siquiera un par de años.
+
+Su primer chip, el ene uve uno, sale en mil novecientos noventa y cinco, y es un fracaso. Usa una forma de dibujar gráficos en tres de que el resto de la industria decide no seguir, y casi nadie lo compra.
+
+Además, NVIDIA tiene un contrato con Sega para desarrollar el chip gráfico de su siguiente consola. Pero tú te das cuenta de que la tecnología que eligieron es la equivocada, y de que seguir por ese camino puede hundir a las dos empresas. Así que haces algo muy difícil: vas con el presidente de Sega en Estados Unidos, Shoichiro Irimajiri, le explicas que NVIDIA no puede terminar el proyecto, y le pides que, aun así, les pague lo pendiente como una inversión en la empresa. Según tu propio relato, le adviertes que lo más probable es que ese dinero se pierda.
+
+Irimajiri dice que sí. Sega invierte cinco millones de dólares en NVIDIA. Y tú vas a contar después que, con ese dinero, a la empresa le quedaban unos seis meses de vida.
+
+Seis meses para acertar. Esta vez el equipo deja de pelear contra la industria y diseña un chip que sigue los estándares que todos los demás están usando: el RIVA ciento veintiocho. Sale en mil novecientos noventa y siete y se vende muy bien, tanto que salva a la empresa justo cuando el dinero se estaba acabando.
+
+Años después, Sega va a vender sus acciones de NVIDIA por unos quince millones de dólares, tres veces lo que invirtió. Parece un buen negocio, hasta que uno piensa en cuánto valdrían esas acciones hoy. Y en dos mil veinticuatro, ya con NVIDIA convertida en gigante, vas a agradecerle públicamente a Sega y a Irimajiri por haber confiado en ti cuando nadie más lo hacía.
+
+En enero de mil novecientos noventa y nueve, NVIDIA sale a la bolsa. Ese mismo año lanzan la GeForce doscientos cincuenta y seis, y la empresa la presenta con un nombre nuevo: ge pe u, unidad de procesamiento gráfico. Al año siguiente, Microsoft elige a NVIDIA para fabricar el chip gráfico de su primera consola, el Xbox. Durante años, para el mundo, NVIDIA va a ser eso: la marca de las tarjetas de video de los gamers.
+
+Pero tú ves algo más. Una ge pe u no hace un cálculo enorme a la vez; hace miles de cálculos pequeños al mismo tiempo. Y eso no solo sirve para dibujar explosiones en un videojuego, sino también para simular el clima, analizar moléculas o procesar enormes cantidades de datos.
+
+Así que en dos mil seis, NVIDIA lanza cuda, una plataforma que permite a cualquier programador usar esas tarjetas para hacer cálculos que no tienen nada que ver con los videojuegos. Y aquí está la parte que mucha gente no ve: cuda no es un chip, es software. Es la herramienta que hace que científicos y programadores se acostumbren a trabajar con chips de NVIDIA, y una vez que todo su código está escrito así, cambiarse a otra marca les cuesta muchísimo.
+
+Durante años, esa apuesta parece un gasto que no se paga, y en Wall Street muchos no entienden por qué una empresa de tarjetas para juegos invierte tanto en algo así. Hasta dos mil doce. Ese año, un estudiante de la Universidad de Toronto, Alex Krizhevsky, junto con su equipo, entrena una red neuronal usando dos tarjetas de video NVIDIA para videojuegos, y gana por mucho una competencia mundial de reconocimiento de imágenes. Ese modelo, llamado AlexNet, se vuelve un parteaguas, y los investigadores de inteligencia artificial descubren que tus chips para gamers son justo lo que necesitaban.
+
+Cuatro años después, en dos mil dieciséis, tú mismo entregas la primera supercomputadora de inteligencia artificial de NVIDIA, la de ge equis uno, a un laboratorio pequeño que casi nadie conoce todavía. Se llama Open ei ai.
+
+Noviembre de dos mil veintidós. Open ei ai lanza Chat ge pe te, entrenado con miles de ge pe us de NVIDIA, y en pocos meses todas las grandes empresas tecnológicas quieren lo mismo: tus chips. Para entrenar estos modelos se necesitan centros de datos enormes, y en el corazón de casi todos hay tarjetas de NVIDIA corriendo con cuda. La apuesta que durante años parecía un gasto se convierte en la ventaja más difícil de copiar de toda la industria.
+
+El treinta de mayo de dos mil veintitrés, NVIDIA se convierte en la primera empresa de chips en valer un billón de dólares, es decir, un millón de millones. Y eso apenas es el principio. El nueve de julio de dos mil veinticinco se convierte en la primera empresa de la historia en valer cuatro billones de dólares. Y el veintinueve de octubre de ese mismo año, en la primera en llegar a cinco billones.
+
+Para ponerlo en perspectiva: la empresa que nació en la mesa de un restaurante con cuarenta mil dólares llega a valer más que la economía completa de casi cualquier país del mundo, si se compara con su producto interno bruto de un año.
+
+A esas alturas eres reconocible en cualquier parte, con tu chaqueta de cuero negra en cada presentación. Pero cuando te preguntan si volverías a fundar una empresa, tu respuesta sorprende a todos. En una entrevista de dos mil veintitrés dices que nadie en su sano juicio lo haría, que tú no lo harías, y que el verdadero superpoder de un emprendedor es no saber lo difícil que va a ser.
+
+Es la misma idea de las diez palabras al día, vista desde el otro lado: si de niño hubieras pensado en todo el diccionario, quizá nunca habrías empezado.
+
+En marzo de dos mil veintiséis, en la conferencia anual de NVIDIA para desarrolladores, presentas la siguiente generación de su plataforma de inteligencia artificial: Vera Rubin, que reúne setenta y dos de sus nuevos chips Rubin en un solo bastidor de servidores. Y la empresa habla de una demanda de alrededor de un billón de dólares en sus chips de las generaciones Blackwell y Rubin hasta dos mil veintisiete.
+
+Ese mismo año, en otra entrevista, te vuelven a preguntar si fundarías NVIDIA otra vez sabiendo todo lo que viene. Y vuelves a contestar lo mismo: "absolutamente no". No porque te arrepientas de lo que construiste, sino porque, si hubieras sabido lo difícil que iba a ser, quizá nunca te habrías atrevido a empezar.
+
+Dos vidas. En una, eres un niño de nueve años que limpia baños en un internado de Kentucky, ayuda a leer a su compañero de cuarto y, años después, lava platos en un Denny's. En la otra, diriges la empresa que fabrica el corazón de la inteligencia artificial del planeta.
+
+Entre una y otra hay un chip que fracasó, un contrato que tuviste que cancelar, seis meses de vida, una apuesta por un software que durante años nadie entendió y un estudiante en Toronto que usó tarjetas para videojuegos de una forma que nadie había imaginado.
+
+Y todo empezó en una casa de Tailandia, con una madre que no hablaba inglés, un diccionario y diez palabras al día. ¿Qué tan difícil puede ser?
+
+No está mal para un niño que llegó a Kentucky sin hablar inglés y al que le tocó limpiar los baños. Perdiste dinero, estuviste a seis meses de cerrar y apostaste años a algo que nadie entendía, y aun así seguiste.
+
+Así que dime en los comentarios: si supieras todo lo que viene, ¿fundarías NVIDIA? Y ¿a quién hacemos nacer en el próximo video?

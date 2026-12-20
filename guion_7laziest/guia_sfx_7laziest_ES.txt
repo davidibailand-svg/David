@@ -1,0 +1,55 @@
+GUÍA DE EFECTOS DE SONIDO — 7 Negocios Más Flojos (versión ES · Latinoamérica)
+El video va sin SFX añadidos; los clips animados de la intro conservan su sonido original, bajo la voz.
+Sugerencias: whoosh o golpe en cada TRANSICIÓN; "pop" o "ding" en cada dato; "tick-tick-ding" cuando sube la aguja del MEDIDOR.
+
+== PARTE 1 (0:00 – 10:20) ==
+ 0:00–2:00  Intro con clips animados (ya traen su sonido; si acaso un golpe grave al primer corte)
+ 1:49  TRANSICIÓN de sección — #1 · PRODUCTOS DIGITALES
+ 2:15  Dato: Emily, 29,000+ hojas vendidas
+ 2:55  Dato: lo que cobran Etsy, Gumroad y Hotmart
+ 4:31  Dato: la cuenta de la plantilla de $12 → $1,000 al mes
+ 6:18  MEDIDOR: productos digitales 8/10
+ 6:30  TRANSICIÓN de sección — #2 · COCHERA O BODEGA
+ 7:36  Dato: referencia en EE. UU. (entrada $50–150, cochera $50–500)
+ 9:09  Dato: cochera de $60 al mes ≈ $720 al año
+10:03  MEDIDOR: cochera o bodega 9/10
+
+== PARTE 2 (10:20 – 17:31) ==
+ 0:00  TRANSICIÓN de sección — #3 · PATIO O ALBERCA
+ 0:24  Dato: alberca de Jim ($110K → $177K)
+ 1:10  Dato: $35–50 la hora, 15% de comisión
+ 2:35  Dato: $100 por evento ≈ $800 al mes
+ 3:37  MEDIDOR: patio o alberca 5/10
+ 3:50  TRANSICIÓN de sección — #4 · MÁQUINAS DE AIRE Y ASPIRADORA
+ 4:24  Dato: reparto 50/50
+ 4:40  Dato: costo de las máquinas
+ 5:29  Dato: aire gratis → mejor aspiradoras en autolavados
+ 5:57  Dato: aspiradora de $2,000, ~3 años para recuperarla
+ 6:52  MEDIDOR: máquinas de aire 7/10
+
+== PARTE 3 (17:30 – 24:26) ==
+ 0:00  TRANSICIÓN de sección — #5 · TERRENO PARA CAMPAMENTOS
+ 0:32  Dato: Hipcamp, $31M y ~$7,500 al año en Mendocino
+ 1:58  Dato: $15 la noche × 120 noches ≈ $1,800 al año
+ 2:52  MEDIDOR: campamentos 6/10
+ 3:15  TRANSICIÓN de sección — #6 · ESPECTACULARES
+ 3:18  Dato: Chris Brown, ~30 espectaculares
+ 3:55  Dato: lo que cuesta construir un espectacular
+ 4:28  Dato: lo que se cobra por un espectacular
+ 4:55  Dato: ley de 1965 / permisos por ciudad
+ 6:04  Dato: $250 − $50 = $200 al mes → 12+ años si lo construyes
+ 6:49  MEDIDOR: espectaculares 8/10
+
+== PARTE 4 (24:26 – 32:08) ==
+ 0:00  TRANSICIÓN de sección — #7 · RENTA DE REMOLQUES
+ 0:29  Dato: Matt Withers y Justin
+ 1:56  Dato: remolque de $1,500 · $240 al mes · algo más de medio año para pagarse
+ 2:49  MEDIDOR: remolques 6/10
+ 3:07  TRANSICIÓN de sección — LOS ERRORES QUE MÁS SE REPITEN
+ 3:16  Tarjeta: los 4 errores
+ 4:30  TRANSICIÓN de sección — EL RANKING DE FLOJERA
+ 4:32  Tarjeta: el ranking de flojera
+ 5:16  Tarjeta: ordenados por costo para empezar
+ 6:50  Tarjeta: FLOJO = APALANCAMIENTO
+
+Los tiempos son aproximados (±2 s): ajusta el efecto al momento exacto en que aparece la tarjeta.

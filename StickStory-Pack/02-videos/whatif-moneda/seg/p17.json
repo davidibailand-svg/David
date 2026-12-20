@@ -1,0 +1,367 @@
+[
+ {
+  "word": "Every",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "word": "day",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "word": "on",
+  "start": 0.64,
+  "end": 0.76
+ },
+ {
+  "word": "that",
+  "start": 0.76,
+  "end": 0.92
+ },
+ {
+  "word": "floor",
+  "start": 0.92,
+  "end": 1.36
+ },
+ {
+  "word": "currencies",
+  "start": 1.74,
+  "end": 2.23
+ },
+ {
+  "word": "were",
+  "start": 2.23,
+  "end": 2.32
+ },
+ {
+  "word": "bought",
+  "start": 2.32,
+  "end": 2.57
+ },
+ {
+  "word": "and",
+  "start": 2.57,
+  "end": 2.66
+ },
+ {
+  "word": "sold",
+  "start": 2.66,
+  "end": 2.97
+ },
+ {
+  "word": "in",
+  "start": 2.97,
+  "end": 3.05
+ },
+ {
+  "word": "amounts",
+  "start": 3.05,
+  "end": 3.41
+ },
+ {
+  "word": "that",
+  "start": 3.41,
+  "end": 3.51
+ },
+ {
+  "word": "are",
+  "start": 3.51,
+  "end": 3.57
+ },
+ {
+  "word": "hard",
+  "start": 3.57,
+  "end": 3.87
+ },
+ {
+  "word": "to",
+  "start": 3.87,
+  "end": 3.97
+ },
+ {
+  "word": "imagine",
+  "start": 3.97,
+  "end": 4.45
+ },
+ {
+  "word": "According",
+  "start": 5.17,
+  "end": 5.5
+ },
+ {
+  "word": "to",
+  "start": 5.5,
+  "end": 5.58
+ },
+ {
+  "word": "the",
+  "start": 5.58,
+  "end": 5.66
+ },
+ {
+  "word": "latest",
+  "start": 5.66,
+  "end": 6.0
+ },
+ {
+  "word": "survey",
+  "start": 6.0,
+  "end": 6.36
+ },
+ {
+  "word": "from",
+  "start": 6.36,
+  "end": 6.56
+ },
+ {
+  "word": "the",
+  "start": 6.56,
+  "end": 6.62
+ },
+ {
+  "word": "Bank",
+  "start": 6.62,
+  "end": 6.9
+ },
+ {
+  "word": "for",
+  "start": 6.9,
+  "end": 7.04
+ },
+ {
+  "word": "International",
+  "start": 7.04,
+  "end": 7.52
+ },
+ {
+  "word": "Settlements",
+  "start": 7.52,
+  "end": 8.14
+ },
+ {
+  "word": "in",
+  "start": 8.34,
+  "end": 8.46
+ },
+ {
+  "word": "April",
+  "start": 8.46,
+  "end": 8.76
+ },
+ {
+  "word": "2025",
+  "start": 8.76,
+  "end": 9.68
+ },
+ {
+  "word": "the",
+  "start": 9.68,
+  "end": 9.82
+ },
+ {
+  "word": "foreign",
+  "start": 9.82,
+  "end": 10.14
+ },
+ {
+  "word": "exchange",
+  "start": 10.14,
+  "end": 10.57
+ },
+ {
+  "word": "market",
+  "start": 10.57,
+  "end": 10.88
+ },
+ {
+  "word": "traded",
+  "start": 10.88,
+  "end": 11.21
+ },
+ {
+  "word": "about",
+  "start": 11.21,
+  "end": 11.45
+ },
+ {
+  "word": "nine",
+  "start": 11.45,
+  "end": 11.75
+ },
+ {
+  "word": "point",
+  "start": 11.75,
+  "end": 12.01
+ },
+ {
+  "word": "six",
+  "start": 12.01,
+  "end": 12.3
+ },
+ {
+  "word": "trillion",
+  "start": 12.3,
+  "end": 12.66
+ },
+ {
+  "word": "dollars",
+  "start": 12.66,
+  "end": 13.0
+ },
+ {
+  "word": "a",
+  "start": 13.0,
+  "end": 13.05
+ },
+ {
+  "word": "day",
+  "start": 13.05,
+  "end": 13.37
+ },
+ {
+  "word": "That",
+  "start": 13.99,
+  "end": 14.13
+ },
+ {
+  "word": "market",
+  "start": 14.13,
+  "end": 14.46
+ },
+ {
+  "word": "existed",
+  "start": 14.46,
+  "end": 14.95
+ },
+ {
+  "word": "because",
+  "start": 14.95,
+  "end": 15.25
+ },
+ {
+  "word": "currencies",
+  "start": 15.25,
+  "end": 15.74
+ },
+ {
+  "word": "rose",
+  "start": 15.74,
+  "end": 16.13
+ },
+ {
+  "word": "and",
+  "start": 16.13,
+  "end": 16.24
+ },
+ {
+  "word": "fell",
+  "start": 16.24,
+  "end": 16.48
+ },
+ {
+  "word": "against",
+  "start": 16.48,
+  "end": 16.8
+ },
+ {
+  "word": "each",
+  "start": 16.8,
+  "end": 16.95
+ },
+ {
+  "word": "other",
+  "start": 16.95,
+  "end": 17.23
+ },
+ {
+  "word": "and",
+  "start": 17.55,
+  "end": 17.66
+ },
+ {
+  "word": "companies",
+  "start": 17.66,
+  "end": 18.09
+ },
+ {
+  "word": "paid",
+  "start": 18.09,
+  "end": 18.37
+ },
+ {
+  "word": "to",
+  "start": 18.37,
+  "end": 18.44
+ },
+ {
+  "word": "protect",
+  "start": 18.44,
+  "end": 18.81
+ },
+ {
+  "word": "themselves",
+  "start": 18.81,
+  "end": 19.44
+ },
+ {
+  "word": "Without",
+  "start": 19.72,
+  "end": 20.05
+ },
+ {
+  "word": "different",
+  "start": 20.05,
+  "end": 20.36
+ },
+ {
+  "word": "currencies",
+  "start": 20.36,
+  "end": 21.01
+ },
+ {
+  "word": "most",
+  "start": 21.25,
+  "end": 21.49
+ },
+ {
+  "word": "of",
+  "start": 21.49,
+  "end": 21.57
+ },
+ {
+  "word": "that",
+  "start": 21.57,
+  "end": 21.72
+ },
+ {
+  "word": "money",
+  "start": 21.72,
+  "end": 21.98
+ },
+ {
+  "word": "has",
+  "start": 21.98,
+  "end": 22.15
+ },
+ {
+  "word": "nothing",
+  "start": 22.15,
+  "end": 22.46
+ },
+ {
+  "word": "left",
+  "start": 22.46,
+  "end": 22.63
+ },
+ {
+  "word": "to",
+  "start": 22.63,
+  "end": 22.74
+ },
+ {
+  "word": "do",
+  "start": 22.74,
+  "end": 23.08
+ }
+]

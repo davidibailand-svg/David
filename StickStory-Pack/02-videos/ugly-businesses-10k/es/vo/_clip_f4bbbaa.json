@@ -1,0 +1,117 @@
+[
+ {
+  "word": "Consejo",
+  "start": 0.21,
+  "end": 0.65
+ },
+ {
+  "word": "pro",
+  "start": 0.65,
+  "end": 1.03
+ },
+ {
+  "word": "renta",
+  "start": 1.41,
+  "end": 1.77
+ },
+ {
+  "word": "tambi\u00e9n",
+  "start": 1.77,
+  "end": 2.1
+ },
+ {
+  "word": "lavamanos",
+  "start": 2.1,
+  "end": 2.56
+ },
+ {
+  "word": "port\u00e1tiles",
+  "start": 2.56,
+  "end": 3.23
+ },
+ {
+  "word": "y",
+  "start": 3.23,
+  "end": 3.35
+ },
+ {
+  "word": "vallas",
+  "start": 3.35,
+  "end": 3.64
+ },
+ {
+  "word": "temporales",
+  "start": 3.64,
+  "end": 4.27
+ },
+ {
+  "word": "a",
+  "start": 4.27,
+  "end": 4.32
+ },
+ {
+  "word": "los",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "word": "mismos",
+  "start": 4.48,
+  "end": 4.78
+ },
+ {
+  "word": "constructores",
+  "start": 4.78,
+  "end": 5.53
+ },
+ {
+  "word": "Ya",
+  "start": 5.98,
+  "end": 6.13
+ },
+ {
+  "word": "conf\u00edan",
+  "start": 6.13,
+  "end": 6.58
+ },
+ {
+  "word": "en",
+  "start": 6.58,
+  "end": 6.72
+ },
+ {
+  "word": "ti",
+  "start": 6.72,
+  "end": 6.87
+ },
+ {
+  "word": "y",
+  "start": 6.87,
+  "end": 6.99
+ },
+ {
+  "word": "el",
+  "start": 7.18,
+  "end": 7.36
+ },
+ {
+  "word": "cami\u00f3n",
+  "start": 7.36,
+  "end": 7.79
+ },
+ {
+  "word": "ya",
+  "start": 7.79,
+  "end": 7.96
+ },
+ {
+  "word": "est\u00e1",
+  "start": 7.96,
+  "end": 8.17
+ },
+ {
+  "word": "ah\u00ed",
+  "start": 8.17,
+  "end": 8.4
+ }
+]

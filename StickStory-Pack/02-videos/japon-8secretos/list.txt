@@ -1,0 +1,5 @@
+file 'seg/a0.wav'
+file 'seg/a1.wav'
+file 'seg/a2.wav'
+file 'seg/a3.wav'
+file 'seg/a4.wav'

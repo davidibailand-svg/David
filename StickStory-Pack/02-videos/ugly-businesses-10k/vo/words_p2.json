@@ -1,0 +1,4127 @@
+[
+ {
+  "word": "Number",
+  "start": 0.23,
+  "end": 0.49
+ },
+ {
+  "word": "one",
+  "start": 0.49,
+  "end": 0.84
+ },
+ {
+  "word": "Dog",
+  "start": 1.14,
+  "end": 1.43
+ },
+ {
+  "word": "poop",
+  "start": 1.43,
+  "end": 1.66
+ },
+ {
+  "word": "scooping",
+  "start": 1.66,
+  "end": 2.18
+ },
+ {
+  "word": "Yes",
+  "start": 2.96,
+  "end": 3.52
+ },
+ {
+  "word": "this",
+  "start": 3.52,
+  "end": 4.06
+ },
+ {
+  "word": "is",
+  "start": 4.06,
+  "end": 4.2
+ },
+ {
+  "word": "a",
+  "start": 4.2,
+  "end": 4.23
+ },
+ {
+  "word": "real",
+  "start": 4.23,
+  "end": 4.5
+ },
+ {
+  "word": "business",
+  "start": 4.5,
+  "end": 5.12
+ },
+ {
+  "word": "You",
+  "start": 5.5,
+  "end": 5.62
+ },
+ {
+  "word": "walk",
+  "start": 5.62,
+  "end": 5.88
+ },
+ {
+  "word": "into",
+  "start": 5.88,
+  "end": 6.11
+ },
+ {
+  "word": "a",
+  "start": 6.11,
+  "end": 6.15
+ },
+ {
+  "word": "backyard",
+  "start": 6.15,
+  "end": 6.91
+ },
+ {
+  "word": "you",
+  "start": 7.27,
+  "end": 7.37
+ },
+ {
+  "word": "pick",
+  "start": 7.37,
+  "end": 7.6
+ },
+ {
+  "word": "up",
+  "start": 7.6,
+  "end": 7.75
+ },
+ {
+  "word": "what",
+  "start": 7.75,
+  "end": 7.89
+ },
+ {
+  "word": "the",
+  "start": 7.89,
+  "end": 7.97
+ },
+ {
+  "word": "dog",
+  "start": 7.97,
+  "end": 8.29
+ },
+ {
+  "word": "left",
+  "start": 8.29,
+  "end": 8.49
+ },
+ {
+  "word": "behind",
+  "start": 8.49,
+  "end": 9.03
+ },
+ {
+  "word": "you",
+  "start": 9.35,
+  "end": 9.46
+ },
+ {
+  "word": "close",
+  "start": 9.46,
+  "end": 9.78
+ },
+ {
+  "word": "the",
+  "start": 9.78,
+  "end": 9.86
+ },
+ {
+  "word": "gate",
+  "start": 9.86,
+  "end": 10.44
+ },
+ {
+  "word": "and",
+  "start": 10.44,
+  "end": 10.6
+ },
+ {
+  "word": "you",
+  "start": 10.6,
+  "end": 10.73
+ },
+ {
+  "word": "leave",
+  "start": 10.73,
+  "end": 11.14
+ },
+ {
+  "word": "Cost",
+  "start": 11.82,
+  "end": 12.13
+ },
+ {
+  "word": "guides",
+  "start": 12.13,
+  "end": 12.41
+ },
+ {
+  "word": "put",
+  "start": 12.41,
+  "end": 12.62
+ },
+ {
+  "word": "weekly",
+  "start": 12.62,
+  "end": 13.01
+ },
+ {
+  "word": "service",
+  "start": 13.01,
+  "end": 13.44
+ },
+ {
+  "word": "at",
+  "start": 13.44,
+  "end": 13.51
+ },
+ {
+  "word": "about",
+  "start": 13.51,
+  "end": 13.74
+ },
+ {
+  "word": "fifteen",
+  "start": 13.74,
+  "end": 14.27
+ },
+ {
+  "word": "to",
+  "start": 14.27,
+  "end": 14.37
+ },
+ {
+  "word": "thirty",
+  "start": 14.37,
+  "end": 14.7
+ },
+ {
+  "word": "dollars",
+  "start": 14.7,
+  "end": 15.1
+ },
+ {
+  "word": "a",
+  "start": 15.1,
+  "end": 15.14
+ },
+ {
+  "word": "visit",
+  "start": 15.14,
+  "end": 15.54
+ },
+ {
+  "word": "One",
+  "start": 15.9,
+  "end": 16.16
+ },
+ {
+  "word": "operator",
+  "start": 16.16,
+  "end": 16.63
+ },
+ {
+  "word": "says",
+  "start": 16.63,
+  "end": 16.95
+ },
+ {
+  "word": "his",
+  "start": 16.95,
+  "end": 17.15
+ },
+ {
+  "word": "average",
+  "start": 17.15,
+  "end": 17.54
+ },
+ {
+  "word": "customer",
+  "start": 17.54,
+  "end": 18.0
+ },
+ {
+  "word": "pays",
+  "start": 18.0,
+  "end": 18.32
+ },
+ {
+  "word": "a",
+  "start": 18.32,
+  "end": 18.37
+ },
+ {
+  "word": "little",
+  "start": 18.37,
+  "end": 18.7
+ },
+ {
+  "word": "over",
+  "start": 18.7,
+  "end": 19.01
+ },
+ {
+  "word": "a",
+  "start": 19.01,
+  "end": 19.05
+ },
+ {
+  "word": "hundred",
+  "start": 19.05,
+  "end": 19.45
+ },
+ {
+  "word": "and",
+  "start": 19.45,
+  "end": 19.61
+ },
+ {
+  "word": "ten",
+  "start": 19.61,
+  "end": 19.86
+ },
+ {
+  "word": "dollars",
+  "start": 19.86,
+  "end": 20.25
+ },
+ {
+  "word": "a",
+  "start": 20.25,
+  "end": 20.29
+ },
+ {
+  "word": "month",
+  "start": 20.29,
+  "end": 20.74
+ },
+ {
+  "word": "Now",
+  "start": 21.37,
+  "end": 21.55
+ },
+ {
+  "word": "do",
+  "start": 21.55,
+  "end": 21.69
+ },
+ {
+  "word": "the",
+  "start": 21.69,
+  "end": 21.76
+ },
+ {
+  "word": "math",
+  "start": 21.76,
+  "end": 22.3
+ },
+ {
+  "word": "About",
+  "start": 22.66,
+  "end": 22.86
+ },
+ {
+  "word": "ninety",
+  "start": 22.86,
+  "end": 23.25
+ },
+ {
+  "word": "weekly",
+  "start": 23.25,
+  "end": 23.58
+ },
+ {
+  "word": "customers",
+  "start": 23.58,
+  "end": 24.15
+ },
+ {
+  "word": "at",
+  "start": 24.15,
+  "end": 24.27
+ },
+ {
+  "word": "that",
+  "start": 24.27,
+  "end": 24.46
+ },
+ {
+  "word": "price",
+  "start": 24.46,
+  "end": 25.02
+ },
+ {
+  "word": "is",
+  "start": 25.17,
+  "end": 25.3
+ },
+ {
+  "word": "roughly",
+  "start": 25.3,
+  "end": 25.62
+ },
+ {
+  "word": "ten",
+  "start": 25.62,
+  "end": 25.88
+ },
+ {
+  "word": "thousand",
+  "start": 25.88,
+  "end": 26.19
+ },
+ {
+  "word": "dollars",
+  "start": 26.19,
+  "end": 26.54
+ },
+ {
+  "word": "a",
+  "start": 26.54,
+  "end": 26.57
+ },
+ {
+  "word": "month",
+  "start": 26.57,
+  "end": 27.05
+ },
+ {
+  "word": "And",
+  "start": 27.4,
+  "end": 27.49
+ },
+ {
+  "word": "because",
+  "start": 27.49,
+  "end": 27.79
+ },
+ {
+  "word": "houses",
+  "start": 27.79,
+  "end": 28.15
+ },
+ {
+  "word": "on",
+  "start": 28.15,
+  "end": 28.24
+ },
+ {
+  "word": "the",
+  "start": 28.24,
+  "end": 28.31
+ },
+ {
+  "word": "same",
+  "start": 28.31,
+  "end": 28.59
+ },
+ {
+  "word": "street",
+  "start": 28.59,
+  "end": 28.92
+ },
+ {
+  "word": "sit",
+  "start": 28.92,
+  "end": 29.17
+ },
+ {
+  "word": "close",
+  "start": 29.17,
+  "end": 29.47
+ },
+ {
+  "word": "together",
+  "start": 29.47,
+  "end": 30.01
+ },
+ {
+  "word": "one",
+  "start": 30.41,
+  "end": 30.59
+ },
+ {
+  "word": "route",
+  "start": 30.59,
+  "end": 30.86
+ },
+ {
+  "word": "can",
+  "start": 30.86,
+  "end": 31.01
+ },
+ {
+  "word": "hit",
+  "start": 31.01,
+  "end": 31.16
+ },
+ {
+  "word": "a",
+  "start": 31.16,
+  "end": 31.22
+ },
+ {
+  "word": "dozen",
+  "start": 31.22,
+  "end": 31.56
+ },
+ {
+  "word": "yards",
+  "start": 31.56,
+  "end": 31.96
+ },
+ {
+  "word": "in",
+  "start": 31.96,
+  "end": 32.05
+ },
+ {
+  "word": "a",
+  "start": 32.05,
+  "end": 32.08
+ },
+ {
+  "word": "single",
+  "start": 32.08,
+  "end": 32.42
+ },
+ {
+  "word": "morning",
+  "start": 32.42,
+  "end": 32.87
+ },
+ {
+  "word": "The",
+  "start": 33.51,
+  "end": 33.57
+ },
+ {
+  "word": "startup",
+  "start": 33.57,
+  "end": 34.02
+ },
+ {
+  "word": "cost",
+  "start": 34.02,
+  "end": 34.41
+ },
+ {
+  "word": "is",
+  "start": 34.41,
+  "end": 34.53
+ },
+ {
+  "word": "tiny",
+  "start": 34.53,
+  "end": 34.97
+ },
+ {
+  "word": "A",
+  "start": 35.39,
+  "end": 35.46
+ },
+ {
+  "word": "scooper",
+  "start": 35.46,
+  "end": 36.18
+ },
+ {
+  "word": "bags",
+  "start": 36.18,
+  "end": 36.71
+ },
+ {
+  "word": "a",
+  "start": 36.92,
+  "end": 36.97
+ },
+ {
+  "word": "bucket",
+  "start": 36.97,
+  "end": 37.39
+ },
+ {
+  "word": "a",
+  "start": 37.67,
+  "end": 37.73
+ },
+ {
+  "word": "disinfectant",
+  "start": 37.73,
+  "end": 38.43
+ },
+ {
+  "word": "spray",
+  "start": 38.43,
+  "end": 38.74
+ },
+ {
+  "word": "for",
+  "start": 38.74,
+  "end": 38.89
+ },
+ {
+  "word": "your",
+  "start": 38.89,
+  "end": 39.02
+ },
+ {
+  "word": "boots",
+  "start": 39.02,
+  "end": 39.44
+ },
+ {
+  "word": "and",
+  "start": 39.44,
+  "end": 39.86
+ },
+ {
+  "word": "a",
+  "start": 39.86,
+  "end": 39.9
+ },
+ {
+  "word": "car",
+  "start": 39.9,
+  "end": 40.15
+ },
+ {
+  "word": "you",
+  "start": 40.15,
+  "end": 40.31
+ },
+ {
+  "word": "already",
+  "start": 40.31,
+  "end": 40.66
+ },
+ {
+  "word": "own",
+  "start": 40.66,
+  "end": 41.01
+ },
+ {
+  "word": "Finding",
+  "start": 41.6,
+  "end": 41.98
+ },
+ {
+  "word": "customers",
+  "start": 41.98,
+  "end": 42.53
+ },
+ {
+  "word": "is",
+  "start": 42.53,
+  "end": 42.61
+ },
+ {
+  "word": "simple",
+  "start": 42.61,
+  "end": 42.97
+ },
+ {
+  "word": "too",
+  "start": 42.97,
+  "end": 43.37
+ },
+ {
+  "word": "Door",
+  "start": 43.65,
+  "end": 43.86
+ },
+ {
+  "word": "hangers",
+  "start": 43.86,
+  "end": 44.26
+ },
+ {
+  "word": "in",
+  "start": 44.26,
+  "end": 44.35
+ },
+ {
+  "word": "neighbourhoods",
+  "start": 44.35,
+  "end": 44.89
+ },
+ {
+  "word": "full",
+  "start": 44.89,
+  "end": 45.06
+ },
+ {
+  "word": "of",
+  "start": 45.06,
+  "end": 45.14
+ },
+ {
+  "word": "dogs",
+  "start": 45.14,
+  "end": 45.71
+ },
+ {
+  "word": "Posts",
+  "start": 45.99,
+  "end": 46.48
+ },
+ {
+  "word": "in",
+  "start": 46.48,
+  "end": 46.63
+ },
+ {
+  "word": "local",
+  "start": 46.63,
+  "end": 46.91
+ },
+ {
+  "word": "community",
+  "start": 46.91,
+  "end": 47.35
+ },
+ {
+  "word": "groups",
+  "start": 47.35,
+  "end": 47.85
+ },
+ {
+  "word": "A",
+  "start": 48.28,
+  "end": 48.33
+ },
+ {
+  "word": "flyer",
+  "start": 48.33,
+  "end": 48.78
+ },
+ {
+  "word": "at",
+  "start": 48.78,
+  "end": 48.88
+ },
+ {
+  "word": "the",
+  "start": 48.88,
+  "end": 48.96
+ },
+ {
+  "word": "vet",
+  "start": 48.96,
+  "end": 49.51
+ },
+ {
+  "word": "or",
+  "start": 49.51,
+  "end": 49.62
+ },
+ {
+  "word": "the",
+  "start": 49.62,
+  "end": 49.72
+ },
+ {
+  "word": "dog",
+  "start": 49.72,
+  "end": 50.0
+ },
+ {
+  "word": "park",
+  "start": 50.0,
+  "end": 50.4
+ },
+ {
+  "word": "Picture",
+  "start": 50.95,
+  "end": 51.31
+ },
+ {
+  "word": "Danny's",
+  "start": 51.31,
+  "end": 51.78
+ },
+ {
+  "word": "Tuesday",
+  "start": 51.78,
+  "end": 52.41
+ },
+ {
+  "word": "Seven",
+  "start": 53.02,
+  "end": 53.37
+ },
+ {
+  "word": "a.m",
+  "start": 53.37,
+  "end": 53.87
+ },
+ {
+  "word": "first",
+  "start": 54.17,
+  "end": 54.53
+ },
+ {
+  "word": "yard",
+  "start": 54.53,
+  "end": 54.98
+ },
+ {
+  "word": "By",
+  "start": 55.67,
+  "end": 55.81
+ },
+ {
+  "word": "lunch",
+  "start": 55.81,
+  "end": 56.29
+ },
+ {
+  "word": "he's",
+  "start": 56.62,
+  "end": 56.79
+ },
+ {
+  "word": "done",
+  "start": 56.79,
+  "end": 56.99
+ },
+ {
+  "word": "twelve",
+  "start": 56.99,
+  "end": 57.33
+ },
+ {
+  "word": "houses",
+  "start": 57.33,
+  "end": 57.77
+ },
+ {
+  "word": "on",
+  "start": 57.77,
+  "end": 57.91
+ },
+ {
+  "word": "three",
+  "start": 57.91,
+  "end": 58.13
+ },
+ {
+  "word": "streets",
+  "start": 58.13,
+  "end": 58.74
+ },
+ {
+  "word": "and",
+  "start": 59.12,
+  "end": 59.24
+ },
+ {
+  "word": "he's",
+  "start": 59.24,
+  "end": 59.37
+ },
+ {
+  "word": "home",
+  "start": 59.37,
+  "end": 59.62
+ },
+ {
+  "word": "before",
+  "start": 59.62,
+  "end": 59.88
+ },
+ {
+  "word": "the",
+  "start": 59.88,
+  "end": 59.98
+ },
+ {
+  "word": "school",
+  "start": 59.98,
+  "end": 60.31
+ },
+ {
+  "word": "bus",
+  "start": 60.31,
+  "end": 60.76
+ },
+ {
+  "word": "And",
+  "start": 61.43,
+  "end": 61.58
+ },
+ {
+  "word": "because",
+  "start": 61.58,
+  "end": 61.9
+ },
+ {
+  "word": "customers",
+  "start": 61.9,
+  "end": 62.43
+ },
+ {
+  "word": "are",
+  "start": 62.43,
+  "end": 62.51
+ },
+ {
+  "word": "billed",
+  "start": 62.51,
+  "end": 62.78
+ },
+ {
+  "word": "automatically",
+  "start": 62.78,
+  "end": 63.54
+ },
+ {
+  "word": "he",
+  "start": 63.82,
+  "end": 63.9
+ },
+ {
+  "word": "doesn't",
+  "start": 63.9,
+  "end": 64.17
+ },
+ {
+  "word": "chase",
+  "start": 64.17,
+  "end": 64.46
+ },
+ {
+  "word": "anybody",
+  "start": 64.46,
+  "end": 64.83
+ },
+ {
+  "word": "for",
+  "start": 64.83,
+  "end": 64.97
+ },
+ {
+  "word": "money",
+  "start": 64.97,
+  "end": 65.32
+ },
+ {
+  "word": "The",
+  "start": 65.72,
+  "end": 65.8
+ },
+ {
+  "word": "payments",
+  "start": 65.8,
+  "end": 66.24
+ },
+ {
+  "word": "just",
+  "start": 66.24,
+  "end": 66.45
+ },
+ {
+  "word": "show",
+  "start": 66.45,
+  "end": 66.74
+ },
+ {
+  "word": "up",
+  "start": 66.74,
+  "end": 66.99
+ },
+ {
+  "word": "Pro",
+  "start": 67.56,
+  "end": 67.76
+ },
+ {
+  "word": "tip",
+  "start": 67.76,
+  "end": 68.12
+ },
+ {
+  "word": "offer",
+  "start": 68.51,
+  "end": 68.88
+ },
+ {
+  "word": "a",
+  "start": 68.88,
+  "end": 68.91
+ },
+ {
+  "word": "yard",
+  "start": 68.91,
+  "end": 69.4
+ },
+ {
+  "word": "deodorizer",
+  "start": 69.4,
+  "end": 69.68
+ },
+ {
+  "word": "or",
+  "start": 69.68,
+  "end": 69.79
+ },
+ {
+  "word": "sanitizing",
+  "start": 69.79,
+  "end": 70.84
+ },
+ {
+  "word": "spray",
+  "start": 70.84,
+  "end": 71.02
+ },
+ {
+  "word": "as",
+  "start": 71.02,
+  "end": 71.14
+ },
+ {
+  "word": "an",
+  "start": 71.14,
+  "end": 71.25
+ },
+ {
+  "word": "add-on",
+  "start": 71.86,
+  "end": 72.54
+ },
+ {
+  "word": "Same",
+  "start": 72.91,
+  "end": 73.17
+ },
+ {
+  "word": "visit",
+  "start": 73.17,
+  "end": 73.53
+ },
+ {
+  "word": "a",
+  "start": 73.91,
+  "end": 73.97
+ },
+ {
+  "word": "few",
+  "start": 73.97,
+  "end": 74.22
+ },
+ {
+  "word": "extra",
+  "start": 74.22,
+  "end": 74.47
+ },
+ {
+  "word": "dollars",
+  "start": 74.47,
+  "end": 74.78
+ },
+ {
+  "word": "per",
+  "start": 74.78,
+  "end": 74.97
+ },
+ {
+  "word": "house",
+  "start": 74.97,
+  "end": 75.43
+ },
+ {
+  "word": "every",
+  "start": 75.84,
+  "end": 76.07
+ },
+ {
+  "word": "week",
+  "start": 76.07,
+  "end": 76.42
+ },
+ {
+  "word": "The",
+  "start": 77.11,
+  "end": 77.18
+ },
+ {
+  "word": "catch",
+  "start": 77.18,
+  "end": 77.69
+ },
+ {
+  "word": "Customers",
+  "start": 78.03,
+  "end": 78.54
+ },
+ {
+  "word": "leave",
+  "start": 78.54,
+  "end": 78.85
+ },
+ {
+  "word": "One",
+  "start": 79.26,
+  "end": 79.52
+ },
+ {
+  "word": "source",
+  "start": 79.52,
+  "end": 79.89
+ },
+ {
+  "word": "estimates",
+  "start": 79.89,
+  "end": 80.39
+ },
+ {
+  "word": "churn",
+  "start": 80.39,
+  "end": 80.64
+ },
+ {
+  "word": "at",
+  "start": 80.64,
+  "end": 80.73
+ },
+ {
+  "word": "around",
+  "start": 80.73,
+  "end": 80.99
+ },
+ {
+  "word": "four",
+  "start": 80.99,
+  "end": 81.22
+ },
+ {
+  "word": "to",
+  "start": 81.22,
+  "end": 81.28
+ },
+ {
+  "word": "five",
+  "start": 81.28,
+  "end": 81.54
+ },
+ {
+  "word": "percent",
+  "start": 81.54,
+  "end": 81.89
+ },
+ {
+  "word": "a",
+  "start": 81.89,
+  "end": 81.92
+ },
+ {
+  "word": "month",
+  "start": 81.92,
+  "end": 82.35
+ },
+ {
+  "word": "People",
+  "start": 82.63,
+  "end": 82.89
+ },
+ {
+  "word": "move",
+  "start": 82.89,
+  "end": 83.3
+ },
+ {
+  "word": "Dogs",
+  "start": 83.68,
+  "end": 84.31
+ },
+ {
+  "word": "sadly",
+  "start": 84.55,
+  "end": 85.16
+ },
+ {
+  "word": "pass",
+  "start": 85.44,
+  "end": 85.71
+ },
+ {
+  "word": "away",
+  "start": 85.71,
+  "end": 86.07
+ },
+ {
+  "word": "So",
+  "start": 86.46,
+  "end": 86.58
+ },
+ {
+  "word": "you're",
+  "start": 86.58,
+  "end": 86.77
+ },
+ {
+  "word": "always",
+  "start": 86.77,
+  "end": 87.16
+ },
+ {
+  "word": "selling",
+  "start": 87.16,
+  "end": 87.64
+ },
+ {
+  "word": "One",
+  "start": 88.4,
+  "end": 88.59
+ },
+ {
+  "word": "worked",
+  "start": 88.59,
+  "end": 88.81
+ },
+ {
+  "word": "example",
+  "start": 88.81,
+  "end": 89.34
+ },
+ {
+  "word": "a",
+  "start": 89.79,
+  "end": 89.83
+ },
+ {
+  "word": "hundred",
+  "start": 89.83,
+  "end": 90.24
+ },
+ {
+  "word": "customers",
+  "start": 90.24,
+  "end": 90.83
+ },
+ {
+  "word": "every",
+  "start": 90.83,
+  "end": 91.13
+ },
+ {
+  "word": "other",
+  "start": 91.13,
+  "end": 91.3
+ },
+ {
+  "word": "week",
+  "start": 91.3,
+  "end": 91.67
+ },
+ {
+  "word": "at",
+  "start": 91.97,
+  "end": 92.12
+ },
+ {
+  "word": "fifty",
+  "start": 92.12,
+  "end": 92.47
+ },
+ {
+  "word": "dollars",
+  "start": 92.47,
+  "end": 92.82
+ },
+ {
+  "word": "each",
+  "start": 92.82,
+  "end": 93.15
+ },
+ {
+  "word": "is",
+  "start": 93.41,
+  "end": 93.56
+ },
+ {
+  "word": "five",
+  "start": 93.56,
+  "end": 93.82
+ },
+ {
+  "word": "thousand",
+  "start": 93.82,
+  "end": 94.14
+ },
+ {
+  "word": "a",
+  "start": 94.14,
+  "end": 94.17
+ },
+ {
+  "word": "month",
+  "start": 94.17,
+  "end": 94.58
+ },
+ {
+  "word": "And",
+  "start": 95.29,
+  "end": 95.48
+ },
+ {
+  "word": "one",
+  "start": 95.48,
+  "end": 95.73
+ },
+ {
+  "word": "pet",
+  "start": 95.73,
+  "end": 95.96
+ },
+ {
+  "word": "waste",
+  "start": 95.96,
+  "end": 96.26
+ },
+ {
+  "word": "company",
+  "start": 96.26,
+  "end": 96.69
+ },
+ {
+  "word": "listed",
+  "start": 96.69,
+  "end": 97.04
+ },
+ {
+  "word": "for",
+  "start": 97.04,
+  "end": 97.19
+ },
+ {
+  "word": "sale",
+  "start": 97.19,
+  "end": 97.65
+ },
+ {
+  "word": "was",
+  "start": 97.91,
+  "end": 98.08
+ },
+ {
+  "word": "doing",
+  "start": 98.08,
+  "end": 98.34
+ },
+ {
+  "word": "twenty-six",
+  "start": 98.34,
+  "end": 98.94
+ },
+ {
+  "word": "thousand",
+  "start": 98.94,
+  "end": 99.34
+ },
+ {
+  "word": "dollars",
+  "start": 99.34,
+  "end": 99.7
+ },
+ {
+  "word": "a",
+  "start": 99.7,
+  "end": 99.74
+ },
+ {
+  "word": "month",
+  "start": 99.74,
+  "end": 100.16
+ },
+ {
+  "word": "in",
+  "start": 100.39,
+  "end": 100.54
+ },
+ {
+  "word": "recurring",
+  "start": 100.54,
+  "end": 100.98
+ },
+ {
+  "word": "revenue",
+  "start": 100.98,
+  "end": 101.44
+ },
+ {
+  "word": "with",
+  "start": 101.64,
+  "end": 101.87
+ },
+ {
+  "word": "three",
+  "start": 101.87,
+  "end": 102.11
+ },
+ {
+  "word": "employees",
+  "start": 102.11,
+  "end": 102.74
+ },
+ {
+  "word": "and",
+  "start": 102.74,
+  "end": 102.9
+ },
+ {
+  "word": "three",
+  "start": 102.9,
+  "end": 103.14
+ },
+ {
+  "word": "vans",
+  "start": 103.14,
+  "end": 103.68
+ },
+ {
+  "word": "Danny's",
+  "start": 104.34,
+  "end": 104.75
+ },
+ {
+  "word": "scorecard",
+  "start": 104.75,
+  "end": 105.63
+ },
+ {
+  "word": "Startup",
+  "start": 105.92,
+  "end": 106.35
+ },
+ {
+  "word": "cost",
+  "start": 106.35,
+  "end": 106.92
+ },
+ {
+  "word": "almost",
+  "start": 107.19,
+  "end": 107.58
+ },
+ {
+  "word": "nothing",
+  "start": 107.58,
+  "end": 108.02
+ },
+ {
+  "word": "Gross",
+  "start": 108.47,
+  "end": 108.74
+ },
+ {
+  "word": "factor",
+  "start": 108.74,
+  "end": 109.3
+ },
+ {
+  "word": "high",
+  "start": 109.62,
+  "end": 110.04
+ },
+ {
+  "word": "Ten",
+  "start": 110.44,
+  "end": 110.68
+ },
+ {
+  "word": "thousand",
+  "start": 110.68,
+  "end": 111.05
+ },
+ {
+  "word": "a",
+  "start": 111.05,
+  "end": 111.08
+ },
+ {
+  "word": "month",
+  "start": 111.08,
+  "end": 111.53
+ },
+ {
+  "word": "doable",
+  "start": 111.92,
+  "end": 112.38
+ },
+ {
+  "word": "but",
+  "start": 112.76,
+  "end": 112.94
+ },
+ {
+  "word": "only",
+  "start": 112.94,
+  "end": 113.29
+ },
+ {
+  "word": "if",
+  "start": 113.29,
+  "end": 113.42
+ },
+ {
+  "word": "you",
+  "start": 113.42,
+  "end": 113.54
+ },
+ {
+  "word": "keep",
+  "start": 113.54,
+  "end": 113.8
+ },
+ {
+  "word": "selling",
+  "start": 113.8,
+  "end": 114.26
+ },
+ {
+  "word": "It",
+  "start": 114.99,
+  "end": 115.11
+ },
+ {
+  "word": "smells",
+  "start": 115.11,
+  "end": 115.72
+ },
+ {
+  "word": "But",
+  "start": 116.54,
+  "end": 116.89
+ },
+ {
+  "word": "the",
+  "start": 117.11,
+  "end": 117.27
+ },
+ {
+  "word": "payments",
+  "start": 117.27,
+  "end": 117.65
+ },
+ {
+  "word": "come",
+  "start": 117.65,
+  "end": 117.88
+ },
+ {
+  "word": "in",
+  "start": 117.88,
+  "end": 117.98
+ },
+ {
+  "word": "every",
+  "start": 117.98,
+  "end": 118.24
+ },
+ {
+  "word": "single",
+  "start": 118.24,
+  "end": 118.52
+ },
+ {
+  "word": "month",
+  "start": 118.52,
+  "end": 118.96
+ },
+ {
+  "word": "Number",
+  "start": 119.7,
+  "end": 119.96
+ },
+ {
+  "word": "two",
+  "start": 119.96,
+  "end": 120.28
+ },
+ {
+  "word": "Trash",
+  "start": 120.68,
+  "end": 121.02
+ },
+ {
+  "word": "can",
+  "start": 121.02,
+  "end": 121.3
+ },
+ {
+  "word": "cleaning",
+  "start": 121.3,
+  "end": 121.76
+ },
+ {
+  "word": "Open",
+  "start": 122.42,
+  "end": 122.66
+ },
+ {
+  "word": "your",
+  "start": 122.66,
+  "end": 122.77
+ },
+ {
+  "word": "trash",
+  "start": 122.77,
+  "end": 123.15
+ },
+ {
+  "word": "bin",
+  "start": 123.15,
+  "end": 123.34
+ },
+ {
+  "word": "in",
+  "start": 123.34,
+  "end": 123.45
+ },
+ {
+  "word": "July",
+  "start": 123.45,
+  "end": 123.88
+ },
+ {
+  "word": "and",
+  "start": 123.88,
+  "end": 124.21
+ },
+ {
+  "word": "you'll",
+  "start": 124.21,
+  "end": 124.41
+ },
+ {
+  "word": "understand",
+  "start": 124.41,
+  "end": 124.92
+ },
+ {
+  "word": "why",
+  "start": 124.92,
+  "end": 125.14
+ },
+ {
+  "word": "people",
+  "start": 125.14,
+  "end": 125.45
+ },
+ {
+  "word": "pay",
+  "start": 125.45,
+  "end": 125.67
+ },
+ {
+  "word": "for",
+  "start": 125.67,
+  "end": 125.82
+ },
+ {
+  "word": "this",
+  "start": 125.82,
+  "end": 126.19
+ },
+ {
+  "word": "A",
+  "start": 126.58,
+  "end": 126.66
+ },
+ {
+  "word": "truck",
+  "start": 126.66,
+  "end": 126.99
+ },
+ {
+  "word": "or",
+  "start": 126.99,
+  "end": 127.07
+ },
+ {
+  "word": "trailer",
+  "start": 127.07,
+  "end": 127.47
+ },
+ {
+  "word": "with",
+  "start": 127.47,
+  "end": 127.61
+ },
+ {
+  "word": "hot",
+  "start": 127.61,
+  "end": 127.84
+ },
+ {
+  "word": "water",
+  "start": 127.84,
+  "end": 128.19
+ },
+ {
+  "word": "and",
+  "start": 128.19,
+  "end": 128.28
+ },
+ {
+  "word": "a",
+  "start": 128.28,
+  "end": 128.31
+ },
+ {
+  "word": "pressure",
+  "start": 128.31,
+  "end": 128.65
+ },
+ {
+  "word": "wand",
+  "start": 128.65,
+  "end": 129.04
+ },
+ {
+  "word": "cleans",
+  "start": 129.04,
+  "end": 129.42
+ },
+ {
+  "word": "the",
+  "start": 129.42,
+  "end": 129.5
+ },
+ {
+  "word": "bin",
+  "start": 129.5,
+  "end": 129.77
+ },
+ {
+  "word": "right",
+  "start": 129.77,
+  "end": 129.94
+ },
+ {
+  "word": "at",
+  "start": 129.94,
+  "end": 130.03
+ },
+ {
+  "word": "the",
+  "start": 130.03,
+  "end": 130.11
+ },
+ {
+  "word": "curb",
+  "start": 130.11,
+  "end": 130.56
+ },
+ {
+  "word": "The",
+  "start": 131.3,
+  "end": 131.38
+ },
+ {
+  "word": "trick",
+  "start": 131.38,
+  "end": 131.68
+ },
+ {
+  "word": "is",
+  "start": 131.68,
+  "end": 131.83
+ },
+ {
+  "word": "timing",
+  "start": 131.83,
+  "end": 132.34
+ },
+ {
+  "word": "You",
+  "start": 133.15,
+  "end": 133.23
+ },
+ {
+  "word": "show",
+  "start": 133.23,
+  "end": 133.5
+ },
+ {
+  "word": "up",
+  "start": 133.5,
+  "end": 133.64
+ },
+ {
+  "word": "right",
+  "start": 133.64,
+  "end": 133.89
+ },
+ {
+  "word": "after",
+  "start": 133.89,
+  "end": 134.13
+ },
+ {
+  "word": "the",
+  "start": 134.13,
+  "end": 134.23
+ },
+ {
+  "word": "garbage",
+  "start": 134.23,
+  "end": 134.64
+ },
+ {
+  "word": "truck",
+  "start": 134.64,
+  "end": 135.01
+ },
+ {
+  "word": "when",
+  "start": 135.48,
+  "end": 135.59
+ },
+ {
+  "word": "the",
+  "start": 135.59,
+  "end": 135.66
+ },
+ {
+  "word": "bins",
+  "start": 135.66,
+  "end": 136.01
+ },
+ {
+  "word": "are",
+  "start": 136.01,
+  "end": 136.12
+ },
+ {
+  "word": "empty",
+  "start": 136.12,
+  "end": 136.6
+ },
+ {
+  "word": "and",
+  "start": 137.05,
+  "end": 137.19
+ },
+ {
+  "word": "already",
+  "start": 137.19,
+  "end": 137.54
+ },
+ {
+  "word": "sitting",
+  "start": 137.54,
+  "end": 137.89
+ },
+ {
+  "word": "at",
+  "start": 137.89,
+  "end": 137.98
+ },
+ {
+  "word": "the",
+  "start": 137.98,
+  "end": 138.06
+ },
+ {
+  "word": "curb",
+  "start": 138.06,
+  "end": 138.43
+ },
+ {
+  "word": "Danny's",
+  "start": 139.19,
+  "end": 139.52
+ },
+ {
+  "word": "morning",
+  "start": 139.52,
+  "end": 139.84
+ },
+ {
+  "word": "starts",
+  "start": 139.84,
+  "end": 140.14
+ },
+ {
+  "word": "at",
+  "start": 140.14,
+  "end": 140.22
+ },
+ {
+  "word": "six",
+  "start": 140.22,
+  "end": 140.51
+ },
+ {
+  "word": "thirty",
+  "start": 140.51,
+  "end": 140.93
+ },
+ {
+  "word": "The",
+  "start": 141.34,
+  "end": 141.42
+ },
+ {
+  "word": "garbage",
+  "start": 141.42,
+  "end": 141.81
+ },
+ {
+  "word": "truck",
+  "start": 141.81,
+  "end": 142.07
+ },
+ {
+  "word": "rolls",
+  "start": 142.07,
+  "end": 142.33
+ },
+ {
+  "word": "by",
+  "start": 142.33,
+  "end": 142.8
+ },
+ {
+  "word": "and",
+  "start": 143.08,
+  "end": 143.24
+ },
+ {
+  "word": "ten",
+  "start": 143.24,
+  "end": 143.44
+ },
+ {
+  "word": "minutes",
+  "start": 143.44,
+  "end": 143.72
+ },
+ {
+  "word": "later",
+  "start": 143.72,
+  "end": 144.02
+ },
+ {
+  "word": "he's",
+  "start": 144.02,
+  "end": 144.22
+ },
+ {
+  "word": "behind",
+  "start": 144.22,
+  "end": 144.6
+ },
+ {
+  "word": "it",
+  "start": 144.6,
+  "end": 144.79
+ },
+ {
+  "word": "cleaning",
+  "start": 145.05,
+  "end": 145.41
+ },
+ {
+  "word": "bin",
+  "start": 145.41,
+  "end": 145.69
+ },
+ {
+  "word": "after",
+  "start": 145.69,
+  "end": 145.94
+ },
+ {
+  "word": "bin",
+  "start": 145.94,
+  "end": 146.21
+ },
+ {
+  "word": "down",
+  "start": 146.21,
+  "end": 146.41
+ },
+ {
+  "word": "the",
+  "start": 146.41,
+  "end": 146.47
+ },
+ {
+  "word": "same",
+  "start": 146.47,
+  "end": 146.76
+ },
+ {
+  "word": "street",
+  "start": 146.76,
+  "end": 147.24
+ },
+ {
+  "word": "Prices",
+  "start": 147.85,
+  "end": 148.3
+ },
+ {
+  "word": "range",
+  "start": 148.3,
+  "end": 148.62
+ },
+ {
+  "word": "from",
+  "start": 148.62,
+  "end": 148.78
+ },
+ {
+  "word": "about",
+  "start": 148.78,
+  "end": 149.04
+ },
+ {
+  "word": "fifteen",
+  "start": 149.04,
+  "end": 149.59
+ },
+ {
+  "word": "to",
+  "start": 149.59,
+  "end": 149.7
+ },
+ {
+  "word": "thirty-five",
+  "start": 149.7,
+  "end": 150.27
+ },
+ {
+  "word": "dollars",
+  "start": 150.27,
+  "end": 150.64
+ },
+ {
+  "word": "per",
+  "start": 150.64,
+  "end": 150.78
+ },
+ {
+  "word": "bin",
+  "start": 150.78,
+  "end": 151.03
+ },
+ {
+  "word": "per",
+  "start": 151.03,
+  "end": 151.16
+ },
+ {
+  "word": "month",
+  "start": 151.16,
+  "end": 151.59
+ },
+ {
+  "word": "Most",
+  "start": 151.99,
+  "end": 152.28
+ },
+ {
+  "word": "operators",
+  "start": 152.28,
+  "end": 152.84
+ },
+ {
+  "word": "land",
+  "start": 152.84,
+  "end": 153.12
+ },
+ {
+  "word": "around",
+  "start": 153.12,
+  "end": 153.39
+ },
+ {
+  "word": "twenty-five",
+  "start": 153.39,
+  "end": 153.88
+ },
+ {
+  "word": "to",
+  "start": 153.88,
+  "end": 153.97
+ },
+ {
+  "word": "thirty",
+  "start": 153.97,
+  "end": 154.43
+ },
+ {
+  "word": "But",
+  "start": 154.99,
+  "end": 155.11
+ },
+ {
+  "word": "look",
+  "start": 155.11,
+  "end": 155.28
+ },
+ {
+  "word": "at",
+  "start": 155.28,
+  "end": 155.35
+ },
+ {
+  "word": "the",
+  "start": 155.35,
+  "end": 155.43
+ },
+ {
+  "word": "volume",
+  "start": 155.43,
+  "end": 155.95
+ },
+ {
+  "word": "To",
+  "start": 156.31,
+  "end": 156.4
+ },
+ {
+  "word": "reach",
+  "start": 156.4,
+  "end": 156.67
+ },
+ {
+  "word": "ten",
+  "start": 156.67,
+  "end": 156.9
+ },
+ {
+  "word": "thousand",
+  "start": 156.9,
+  "end": 157.25
+ },
+ {
+  "word": "a",
+  "start": 157.25,
+  "end": 157.28
+ },
+ {
+  "word": "month",
+  "start": 157.28,
+  "end": 157.58
+ },
+ {
+  "word": "at",
+  "start": 157.58,
+  "end": 157.66
+ },
+ {
+  "word": "those",
+  "start": 157.66,
+  "end": 157.85
+ },
+ {
+  "word": "prices",
+  "start": 157.85,
+  "end": 158.37
+ },
+ {
+  "word": "you",
+  "start": 158.59,
+  "end": 158.76
+ },
+ {
+  "word": "need",
+  "start": 158.76,
+  "end": 158.94
+ },
+ {
+  "word": "somewhere",
+  "start": 158.94,
+  "end": 159.32
+ },
+ {
+  "word": "around",
+  "start": 159.32,
+  "end": 159.61
+ },
+ {
+  "word": "three",
+  "start": 159.61,
+  "end": 159.86
+ },
+ {
+  "word": "hundred",
+  "start": 159.86,
+  "end": 160.19
+ },
+ {
+  "word": "to",
+  "start": 160.19,
+  "end": 160.26
+ },
+ {
+  "word": "four",
+  "start": 160.26,
+  "end": 160.5
+ },
+ {
+  "word": "hundred",
+  "start": 160.5,
+  "end": 160.74
+ },
+ {
+  "word": "bins",
+  "start": 160.74,
+  "end": 161.06
+ },
+ {
+  "word": "on",
+  "start": 161.06,
+  "end": 161.17
+ },
+ {
+  "word": "subscription",
+  "start": 161.17,
+  "end": 161.89
+ },
+ {
+  "word": "One",
+  "start": 162.52,
+  "end": 162.75
+ },
+ {
+  "word": "breakdown",
+  "start": 162.75,
+  "end": 163.23
+ },
+ {
+  "word": "found",
+  "start": 163.23,
+  "end": 163.55
+ },
+ {
+  "word": "that",
+  "start": 163.55,
+  "end": 163.66
+ },
+ {
+  "word": "a",
+  "start": 163.66,
+  "end": 163.69
+ },
+ {
+  "word": "hundred",
+  "start": 163.69,
+  "end": 164.12
+ },
+ {
+  "word": "customers",
+  "start": 164.12,
+  "end": 164.66
+ },
+ {
+  "word": "bring",
+  "start": 164.66,
+  "end": 164.92
+ },
+ {
+  "word": "in",
+  "start": 164.92,
+  "end": 165.02
+ },
+ {
+  "word": "about",
+  "start": 165.02,
+  "end": 165.25
+ },
+ {
+  "word": "thirty-five",
+  "start": 165.25,
+  "end": 165.75
+ },
+ {
+  "word": "hundred",
+  "start": 165.75,
+  "end": 166.01
+ },
+ {
+  "word": "dollars",
+  "start": 166.01,
+  "end": 166.33
+ },
+ {
+  "word": "a",
+  "start": 166.33,
+  "end": 166.37
+ },
+ {
+  "word": "month",
+  "start": 166.37,
+  "end": 166.72
+ },
+ {
+  "word": "but",
+  "start": 166.98,
+  "end": 167.15
+ },
+ {
+  "word": "only",
+  "start": 167.15,
+  "end": 167.35
+ },
+ {
+  "word": "five",
+  "start": 167.35,
+  "end": 167.72
+ },
+ {
+  "word": "hundred",
+  "start": 167.72,
+  "end": 168.04
+ },
+ {
+  "word": "to",
+  "start": 168.04,
+  "end": 168.18
+ },
+ {
+  "word": "a",
+  "start": 168.18,
+  "end": 168.22
+ },
+ {
+  "word": "thousand",
+  "start": 168.22,
+  "end": 168.7
+ },
+ {
+  "word": "is",
+  "start": 168.7,
+  "end": 168.83
+ },
+ {
+  "word": "left",
+  "start": 168.83,
+  "end": 169.09
+ },
+ {
+  "word": "after",
+  "start": 169.09,
+  "end": 169.35
+ },
+ {
+  "word": "costs",
+  "start": 169.35,
+  "end": 170.0
+ },
+ {
+  "word": "And",
+  "start": 170.76,
+  "end": 170.87
+ },
+ {
+  "word": "one",
+  "start": 170.87,
+  "end": 171.04
+ },
+ {
+  "word": "article",
+  "start": 171.04,
+  "end": 171.47
+ },
+ {
+  "word": "warns",
+  "start": 171.47,
+  "end": 171.9
+ },
+ {
+  "word": "that",
+  "start": 171.9,
+  "end": 172.02
+ },
+ {
+  "word": "many",
+  "start": 172.02,
+  "end": 172.25
+ },
+ {
+  "word": "people",
+  "start": 172.25,
+  "end": 172.53
+ },
+ {
+  "word": "who",
+  "start": 172.53,
+  "end": 172.63
+ },
+ {
+  "word": "try",
+  "start": 172.63,
+  "end": 172.96
+ },
+ {
+  "word": "it",
+  "start": 172.96,
+  "end": 173.1
+ },
+ {
+  "word": "end",
+  "start": 173.1,
+  "end": 173.26
+ },
+ {
+  "word": "up",
+  "start": 173.26,
+  "end": 173.37
+ },
+ {
+  "word": "selling",
+  "start": 173.37,
+  "end": 173.71
+ },
+ {
+  "word": "a",
+  "start": 173.71,
+  "end": 173.76
+ },
+ {
+  "word": "barely-used",
+  "start": 173.76,
+  "end": 174.57
+ },
+ {
+  "word": "thirty-thousand-dollar",
+  "start": 174.57,
+  "end": 175.63
+ },
+ {
+  "word": "rig",
+  "start": 175.63,
+  "end": 175.94
+ },
+ {
+  "word": "a",
+  "start": 175.94,
+  "end": 175.98
+ },
+ {
+  "word": "few",
+  "start": 175.98,
+  "end": 176.19
+ },
+ {
+  "word": "months",
+  "start": 176.19,
+  "end": 176.49
+ },
+ {
+  "word": "later",
+  "start": 176.49,
+  "end": 176.89
+ },
+ {
+  "word": "So",
+  "start": 177.55,
+  "end": 177.77
+ },
+ {
+  "word": "how",
+  "start": 177.77,
+  "end": 177.94
+ },
+ {
+  "word": "do",
+  "start": 177.94,
+  "end": 178.05
+ },
+ {
+  "word": "the",
+  "start": 178.05,
+  "end": 178.13
+ },
+ {
+  "word": "winners",
+  "start": 178.13,
+  "end": 178.44
+ },
+ {
+  "word": "do",
+  "start": 178.44,
+  "end": 178.67
+ },
+ {
+  "word": "it",
+  "start": 178.67,
+  "end": 178.85
+ },
+ {
+  "word": "They",
+  "start": 179.1,
+  "end": 179.25
+ },
+ {
+  "word": "sign",
+  "start": 179.25,
+  "end": 179.56
+ },
+ {
+  "word": "whole",
+  "start": 179.56,
+  "end": 179.76
+ },
+ {
+  "word": "neighbourhoods",
+  "start": 179.76,
+  "end": 180.43
+ },
+ {
+  "word": "Homeowner",
+  "start": 180.72,
+  "end": 181.14
+ },
+ {
+  "word": "associations",
+  "start": 181.14,
+  "end": 181.97
+ },
+ {
+  "word": "apartment",
+  "start": 181.97,
+  "end": 182.43
+ },
+ {
+  "word": "complexes",
+  "start": 182.43,
+  "end": 183.35
+ },
+ {
+  "word": "one",
+  "start": 183.35,
+  "end": 183.64
+ },
+ {
+  "word": "street",
+  "start": 183.64,
+  "end": 183.93
+ },
+ {
+  "word": "at",
+  "start": 183.93,
+  "end": 184.02
+ },
+ {
+  "word": "a",
+  "start": 184.02,
+  "end": 184.08
+ },
+ {
+  "word": "time",
+  "start": 184.08,
+  "end": 184.52
+ },
+ {
+  "word": "all",
+  "start": 184.86,
+  "end": 185.06
+ },
+ {
+  "word": "on",
+  "start": 185.06,
+  "end": 185.2
+ },
+ {
+  "word": "the",
+  "start": 185.2,
+  "end": 185.27
+ },
+ {
+  "word": "same",
+  "start": 185.27,
+  "end": 185.55
+ },
+ {
+  "word": "trash",
+  "start": 185.55,
+  "end": 185.89
+ },
+ {
+  "word": "day",
+  "start": 185.89,
+  "end": 186.16
+ },
+ {
+  "word": "Pro",
+  "start": 186.8,
+  "end": 186.98
+ },
+ {
+  "word": "tip",
+  "start": 186.98,
+  "end": 187.33
+ },
+ {
+  "word": "sell",
+  "start": 187.71,
+  "end": 187.98
+ },
+ {
+  "word": "an",
+  "start": 187.98,
+  "end": 188.09
+ },
+ {
+  "word": "annual",
+  "start": 188.09,
+  "end": 188.45
+ },
+ {
+  "word": "plan",
+  "start": 188.45,
+  "end": 188.9
+ },
+ {
+  "word": "paid",
+  "start": 189.2,
+  "end": 189.42
+ },
+ {
+  "word": "up",
+  "start": 189.42,
+  "end": 189.57
+ },
+ {
+  "word": "front",
+  "start": 189.57,
+  "end": 189.98
+ },
+ {
+  "word": "You",
+  "start": 190.6,
+  "end": 190.68
+ },
+ {
+  "word": "get",
+  "start": 190.68,
+  "end": 190.83
+ },
+ {
+  "word": "the",
+  "start": 190.83,
+  "end": 190.9
+ },
+ {
+  "word": "cash",
+  "start": 190.9,
+  "end": 191.2
+ },
+ {
+  "word": "early",
+  "start": 191.2,
+  "end": 191.64
+ },
+ {
+  "word": "and",
+  "start": 191.98,
+  "end": 192.07
+ },
+ {
+  "word": "the",
+  "start": 192.07,
+  "end": 192.13
+ },
+ {
+  "word": "customer",
+  "start": 192.13,
+  "end": 192.55
+ },
+ {
+  "word": "can't",
+  "start": 192.55,
+  "end": 192.82
+ },
+ {
+  "word": "quit",
+  "start": 192.82,
+  "end": 193.07
+ },
+ {
+  "word": "after",
+  "start": 193.07,
+  "end": 193.35
+ },
+ {
+  "word": "one",
+  "start": 193.35,
+  "end": 193.58
+ },
+ {
+  "word": "summer",
+  "start": 193.58,
+  "end": 193.94
+ },
+ {
+  "word": "Danny's",
+  "start": 194.62,
+  "end": 194.92
+ },
+ {
+  "word": "scorecard",
+  "start": 194.92,
+  "end": 195.6
+ },
+ {
+  "word": "Startup",
+  "start": 196.22,
+  "end": 197.01
+ },
+ {
+  "word": "medium",
+  "start": 197.01,
+  "end": 197.57
+ },
+ {
+  "word": "because",
+  "start": 197.81,
+  "end": 198.07
+ },
+ {
+  "word": "of",
+  "start": 198.07,
+  "end": 198.17
+ },
+ {
+  "word": "the",
+  "start": 198.17,
+  "end": 198.24
+ },
+ {
+  "word": "rig",
+  "start": 198.24,
+  "end": 198.63
+ },
+ {
+  "word": "Gross",
+  "start": 199.47,
+  "end": 199.78
+ },
+ {
+  "word": "factor",
+  "start": 199.78,
+  "end": 200.31
+ },
+ {
+  "word": "very",
+  "start": 201.1,
+  "end": 201.35
+ },
+ {
+  "word": "high",
+  "start": 201.35,
+  "end": 201.56
+ },
+ {
+  "word": "in",
+  "start": 201.56,
+  "end": 201.67
+ },
+ {
+  "word": "summer",
+  "start": 201.67,
+  "end": 202.12
+ },
+ {
+  "word": "Ten",
+  "start": 202.85,
+  "end": 203.05
+ },
+ {
+  "word": "thousand",
+  "start": 203.05,
+  "end": 203.41
+ },
+ {
+  "word": "a",
+  "start": 203.41,
+  "end": 203.44
+ },
+ {
+  "word": "month",
+  "start": 203.44,
+  "end": 203.85
+ },
+ {
+  "word": "hard",
+  "start": 204.52,
+  "end": 205.08
+ },
+ {
+  "word": "unless",
+  "start": 205.44,
+  "end": 205.74
+ },
+ {
+  "word": "you",
+  "start": 205.74,
+  "end": 205.83
+ },
+ {
+  "word": "build",
+  "start": 205.83,
+  "end": 206.05
+ },
+ {
+  "word": "serious",
+  "start": 206.05,
+  "end": 206.52
+ },
+ {
+  "word": "density",
+  "start": 206.52,
+  "end": 207.02
+ },
+ {
+  "word": "This",
+  "start": 207.74,
+  "end": 207.94
+ },
+ {
+  "word": "one",
+  "start": 207.94,
+  "end": 208.12
+ },
+ {
+  "word": "only",
+  "start": 208.12,
+  "end": 208.41
+ },
+ {
+  "word": "works",
+  "start": 208.41,
+  "end": 208.7
+ },
+ {
+  "word": "with",
+  "start": 208.7,
+  "end": 208.84
+ },
+ {
+  "word": "density",
+  "start": 208.84,
+  "end": 209.35
+ },
+ {
+  "word": "But",
+  "start": 209.77,
+  "end": 209.91
+ },
+ {
+  "word": "with",
+  "start": 209.91,
+  "end": 210.09
+ },
+ {
+  "word": "density",
+  "start": 210.09,
+  "end": 210.68
+ },
+ {
+  "word": "it's",
+  "start": 210.89,
+  "end": 211.06
+ },
+ {
+  "word": "real",
+  "start": 211.06,
+  "end": 211.35
+ },
+ {
+  "word": "recurring",
+  "start": 211.35,
+  "end": 211.82
+ },
+ {
+  "word": "money",
+  "start": 211.82,
+  "end": 212.16
+ },
+ {
+  "word": "Number",
+  "start": 212.91,
+  "end": 213.16
+ },
+ {
+  "word": "three",
+  "start": 213.16,
+  "end": 213.55
+ },
+ {
+  "word": "Pressure",
+  "start": 213.85,
+  "end": 214.2
+ },
+ {
+  "word": "washing",
+  "start": 214.2,
+  "end": 214.7
+ },
+ {
+  "word": "This",
+  "start": 215.37,
+  "end": 215.55
+ },
+ {
+  "word": "one",
+  "start": 215.55,
+  "end": 215.73
+ },
+ {
+  "word": "is",
+  "start": 215.73,
+  "end": 215.84
+ },
+ {
+  "word": "pure",
+  "start": 215.84,
+  "end": 216.1
+ },
+ {
+  "word": "satisfaction",
+  "start": 216.1,
+  "end": 216.96
+ },
+ {
+  "word": "A",
+  "start": 217.71,
+  "end": 217.78
+ },
+ {
+  "word": "black",
+  "start": 217.78,
+  "end": 218.07
+ },
+ {
+  "word": "driveway",
+  "start": 218.07,
+  "end": 218.72
+ },
+ {
+  "word": "one",
+  "start": 219.13,
+  "end": 219.29
+ },
+ {
+  "word": "stripe",
+  "start": 219.29,
+  "end": 219.64
+ },
+ {
+  "word": "at",
+  "start": 219.64,
+  "end": 219.71
+ },
+ {
+  "word": "a",
+  "start": 219.71,
+  "end": 219.76
+ },
+ {
+  "word": "time",
+  "start": 219.76,
+  "end": 220.21
+ },
+ {
+  "word": "turns",
+  "start": 220.62,
+  "end": 220.88
+ },
+ {
+  "word": "white",
+  "start": 220.88,
+  "end": 221.09
+ },
+ {
+  "word": "again",
+  "start": 221.09,
+  "end": 221.49
+ },
+ {
+  "word": "Houses",
+  "start": 222.14,
+  "end": 222.77
+ },
+ {
+  "word": "decks",
+  "start": 222.95,
+  "end": 223.44
+ },
+ {
+  "word": "fences",
+  "start": 223.68,
+  "end": 224.43
+ },
+ {
+  "word": "roofs",
+  "start": 224.62,
+  "end": 225.13
+ },
+ {
+  "word": "parking",
+  "start": 225.44,
+  "end": 225.83
+ },
+ {
+  "word": "lots",
+  "start": 225.83,
+  "end": 226.29
+ },
+ {
+  "word": "gas",
+  "start": 226.61,
+  "end": 226.88
+ },
+ {
+  "word": "stations",
+  "start": 226.88,
+  "end": 227.51
+ },
+ {
+  "word": "And",
+  "start": 228.2,
+  "end": 228.49
+ },
+ {
+  "word": "it",
+  "start": 228.49,
+  "end": 228.59
+ },
+ {
+  "word": "sells",
+  "start": 228.59,
+  "end": 228.93
+ },
+ {
+  "word": "itself",
+  "start": 228.93,
+  "end": 229.5
+ },
+ {
+  "word": "One",
+  "start": 229.87,
+  "end": 230.11
+ },
+ {
+  "word": "before",
+  "start": 230.11,
+  "end": 230.53
+ },
+ {
+  "word": "and",
+  "start": 230.53,
+  "end": 230.63
+ },
+ {
+  "word": "after",
+  "start": 230.63,
+  "end": 230.98
+ },
+ {
+  "word": "video",
+  "start": 230.98,
+  "end": 231.41
+ },
+ {
+  "word": "in",
+  "start": 231.41,
+  "end": 231.5
+ },
+ {
+  "word": "a",
+  "start": 231.5,
+  "end": 231.53
+ },
+ {
+  "word": "local",
+  "start": 231.53,
+  "end": 231.88
+ },
+ {
+  "word": "group",
+  "start": 231.88,
+  "end": 232.18
+ },
+ {
+  "word": "can",
+  "start": 232.18,
+  "end": 232.35
+ },
+ {
+  "word": "fill",
+  "start": 232.35,
+  "end": 232.58
+ },
+ {
+  "word": "your",
+  "start": 232.58,
+  "end": 232.7
+ },
+ {
+  "word": "calendar",
+  "start": 232.7,
+  "end": 233.17
+ },
+ {
+  "word": "for",
+  "start": 233.17,
+  "end": 233.39
+ },
+ {
+  "word": "a",
+  "start": 233.39,
+  "end": 233.42
+ },
+ {
+  "word": "week",
+  "start": 233.42,
+  "end": 233.77
+ },
+ {
+  "word": "Jobs",
+  "start": 234.44,
+  "end": 234.83
+ },
+ {
+  "word": "often",
+  "start": 234.83,
+  "end": 235.18
+ },
+ {
+  "word": "run",
+  "start": 235.18,
+  "end": 235.38
+ },
+ {
+  "word": "a",
+  "start": 235.38,
+  "end": 235.41
+ },
+ {
+  "word": "few",
+  "start": 235.41,
+  "end": 235.64
+ },
+ {
+  "word": "hundred",
+  "start": 235.64,
+  "end": 235.91
+ },
+ {
+  "word": "dollars",
+  "start": 235.91,
+  "end": 236.28
+ },
+ {
+  "word": "each",
+  "start": 236.28,
+  "end": 236.62
+ },
+ {
+  "word": "Land",
+  "start": 237.15,
+  "end": 237.46
+ },
+ {
+  "word": "around",
+  "start": 237.46,
+  "end": 237.76
+ },
+ {
+  "word": "one",
+  "start": 237.76,
+  "end": 237.94
+ },
+ {
+  "word": "solid",
+  "start": 237.94,
+  "end": 238.36
+ },
+ {
+  "word": "job",
+  "start": 238.36,
+  "end": 238.67
+ },
+ {
+  "word": "every",
+  "start": 238.67,
+  "end": 238.89
+ },
+ {
+  "word": "workday",
+  "start": 238.89,
+  "end": 239.49
+ },
+ {
+  "word": "and",
+  "start": 239.68,
+  "end": 239.83
+ },
+ {
+  "word": "ten",
+  "start": 239.83,
+  "end": 240.06
+ },
+ {
+  "word": "thousand",
+  "start": 240.06,
+  "end": 240.37
+ },
+ {
+  "word": "a",
+  "start": 240.37,
+  "end": 240.4
+ },
+ {
+  "word": "month",
+  "start": 240.4,
+  "end": 240.7
+ },
+ {
+  "word": "is",
+  "start": 240.7,
+  "end": 240.82
+ },
+ {
+  "word": "within",
+  "start": 240.82,
+  "end": 241.09
+ },
+ {
+  "word": "reach",
+  "start": 241.09,
+  "end": 241.51
+ },
+ {
+  "word": "But",
+  "start": 242.14,
+  "end": 242.27
+ },
+ {
+  "word": "here's",
+  "start": 242.27,
+  "end": 242.5
+ },
+ {
+  "word": "a",
+  "start": 242.5,
+  "end": 242.54
+ },
+ {
+  "word": "number",
+  "start": 242.54,
+  "end": 242.81
+ },
+ {
+  "word": "most",
+  "start": 242.81,
+  "end": 243.11
+ },
+ {
+  "word": "videos",
+  "start": 243.11,
+  "end": 243.5
+ },
+ {
+  "word": "skip",
+  "start": 243.5,
+  "end": 243.98
+ },
+ {
+  "word": "According",
+  "start": 244.61,
+  "end": 244.99
+ },
+ {
+  "word": "to",
+  "start": 244.99,
+  "end": 245.07
+ },
+ {
+  "word": "the",
+  "start": 245.07,
+  "end": 245.18
+ },
+ {
+  "word": "US",
+  "start": 245.18,
+  "end": 245.48
+ },
+ {
+  "word": "Census",
+  "start": 245.48,
+  "end": 246.16
+ },
+ {
+  "word": "the",
+  "start": 246.16,
+  "end": 246.47
+ },
+ {
+  "word": "average",
+  "start": 246.47,
+  "end": 246.88
+ },
+ {
+  "word": "pressure",
+  "start": 246.88,
+  "end": 247.2
+ },
+ {
+  "word": "washing",
+  "start": 247.2,
+  "end": 247.61
+ },
+ {
+  "word": "business",
+  "start": 247.61,
+  "end": 248.01
+ },
+ {
+  "word": "with",
+  "start": 248.01,
+  "end": 248.16
+ },
+ {
+  "word": "no",
+  "start": 248.16,
+  "end": 248.39
+ },
+ {
+  "word": "employees",
+  "start": 248.39,
+  "end": 248.97
+ },
+ {
+  "word": "took",
+  "start": 248.97,
+  "end": 249.18
+ },
+ {
+  "word": "in",
+  "start": 249.18,
+  "end": 249.29
+ },
+ {
+  "word": "forty",
+  "start": 249.29,
+  "end": 249.64
+ },
+ {
+  "word": "thousand",
+  "start": 249.64,
+  "end": 250.6
+ },
+ {
+  "word": "nine",
+  "start": 250.6,
+  "end": 250.84
+ },
+ {
+  "word": "hundred",
+  "start": 250.84,
+  "end": 251.14
+ },
+ {
+  "word": "and",
+  "start": 251.14,
+  "end": 251.23
+ },
+ {
+  "word": "fifteen",
+  "start": 251.23,
+  "end": 251.68
+ },
+ {
+  "word": "dollars",
+  "start": 251.68,
+  "end": 252.06
+ },
+ {
+  "word": "in",
+  "start": 252.06,
+  "end": 252.15
+ },
+ {
+  "word": "a",
+  "start": 252.15,
+  "end": 252.19
+ },
+ {
+  "word": "year",
+  "start": 252.19,
+  "end": 252.66
+ },
+ {
+  "word": "That's",
+  "start": 253.3,
+  "end": 253.5
+ },
+ {
+  "word": "under",
+  "start": 253.5,
+  "end": 253.75
+ },
+ {
+  "word": "thirty-five",
+  "start": 253.75,
+  "end": 254.38
+ },
+ {
+  "word": "hundred",
+  "start": 254.38,
+  "end": 254.69
+ },
+ {
+  "word": "a",
+  "start": 254.69,
+  "end": 254.73
+ },
+ {
+  "word": "month",
+  "start": 254.73,
+  "end": 255.2
+ },
+ {
+  "word": "Why",
+  "start": 255.81,
+  "end": 256.05
+ },
+ {
+  "word": "so",
+  "start": 256.05,
+  "end": 256.31
+ },
+ {
+  "word": "low",
+  "start": 256.31,
+  "end": 256.82
+ },
+ {
+  "word": "Many",
+  "start": 257.17,
+  "end": 257.46
+ },
+ {
+  "word": "are",
+  "start": 257.46,
+  "end": 257.54
+ },
+ {
+  "word": "part-time",
+  "start": 257.54,
+  "end": 258.21
+ },
+ {
+  "word": "Many",
+  "start": 258.63,
+  "end": 258.86
+ },
+ {
+  "word": "stop",
+  "start": 258.86,
+  "end": 259.19
+ },
+ {
+  "word": "in",
+  "start": 259.19,
+  "end": 259.28
+ },
+ {
+  "word": "winter",
+  "start": 259.28,
+  "end": 259.79
+ },
+ {
+  "word": "And",
+  "start": 260.14,
+  "end": 260.27
+ },
+ {
+  "word": "many",
+  "start": 260.27,
+  "end": 260.52
+ },
+ {
+  "word": "charge",
+  "start": 260.52,
+  "end": 260.91
+ },
+ {
+  "word": "too",
+  "start": 260.91,
+  "end": 261.07
+ },
+ {
+  "word": "little",
+  "start": 261.07,
+  "end": 261.47
+ },
+ {
+  "word": "because",
+  "start": 261.8,
+  "end": 262.07
+ },
+ {
+  "word": "anyone",
+  "start": 262.07,
+  "end": 262.45
+ },
+ {
+  "word": "can",
+  "start": 262.45,
+  "end": 262.63
+ },
+ {
+  "word": "buy",
+  "start": 262.63,
+  "end": 262.82
+ },
+ {
+  "word": "a",
+  "start": 262.82,
+  "end": 262.87
+ },
+ {
+  "word": "pressure",
+  "start": 262.87,
+  "end": 263.22
+ },
+ {
+  "word": "washer",
+  "start": 263.22,
+  "end": 263.65
+ },
+ {
+  "word": "at",
+  "start": 263.65,
+  "end": 263.74
+ },
+ {
+  "word": "the",
+  "start": 263.74,
+  "end": 263.82
+ },
+ {
+  "word": "hardware",
+  "start": 263.82,
+  "end": 264.19
+ },
+ {
+  "word": "store",
+  "start": 264.19,
+  "end": 264.58
+ },
+ {
+  "word": "The",
+  "start": 265.3,
+  "end": 265.38
+ },
+ {
+  "word": "ones",
+  "start": 265.38,
+  "end": 265.61
+ },
+ {
+  "word": "who",
+  "start": 265.61,
+  "end": 265.73
+ },
+ {
+  "word": "break",
+  "start": 265.73,
+  "end": 265.99
+ },
+ {
+  "word": "through",
+  "start": 265.99,
+  "end": 266.29
+ },
+ {
+  "word": "stop",
+  "start": 266.29,
+  "end": 266.64
+ },
+ {
+  "word": "chasing",
+  "start": 266.64,
+  "end": 267.09
+ },
+ {
+  "word": "one-off",
+  "start": 267.09,
+  "end": 267.4
+ },
+ {
+  "word": "driveways",
+  "start": 267.4,
+  "end": 268.23
+ },
+ {
+  "word": "and",
+  "start": 268.23,
+  "end": 268.37
+ },
+ {
+  "word": "start",
+  "start": 268.37,
+  "end": 268.65
+ },
+ {
+  "word": "signing",
+  "start": 268.65,
+  "end": 269.05
+ },
+ {
+  "word": "contracts",
+  "start": 269.05,
+  "end": 269.74
+ },
+ {
+  "word": "Restaurants",
+  "start": 270.03,
+  "end": 270.69
+ },
+ {
+  "word": "gas",
+  "start": 270.91,
+  "end": 271.17
+ },
+ {
+  "word": "stations",
+  "start": 271.17,
+  "end": 271.79
+ },
+ {
+  "word": "apartment",
+  "start": 272.03,
+  "end": 272.45
+ },
+ {
+  "word": "complexes",
+  "start": 272.45,
+  "end": 273.18
+ },
+ {
+  "word": "store",
+  "start": 273.35,
+  "end": 273.69
+ },
+ {
+  "word": "fronts",
+  "start": 273.69,
+  "end": 274.18
+ },
+ {
+  "word": "Same",
+  "start": 274.48,
+  "end": 274.77
+ },
+ {
+  "word": "buildings",
+  "start": 274.77,
+  "end": 275.32
+ },
+ {
+  "word": "every",
+  "start": 275.56,
+  "end": 275.8
+ },
+ {
+  "word": "month",
+  "start": 275.8,
+  "end": 276.19
+ },
+ {
+  "word": "And",
+  "start": 276.89,
+  "end": 277.06
+ },
+ {
+  "word": "they",
+  "start": 277.06,
+  "end": 277.18
+ },
+ {
+  "word": "add",
+  "start": 277.18,
+  "end": 277.46
+ },
+ {
+  "word": "services",
+  "start": 277.46,
+  "end": 278.2
+ },
+ {
+  "word": "Gutters",
+  "start": 278.88,
+  "end": 279.43
+ },
+ {
+  "word": "windows",
+  "start": 279.73,
+  "end": 280.37
+ },
+ {
+  "word": "soft",
+  "start": 280.74,
+  "end": 281.09
+ },
+ {
+  "word": "washing",
+  "start": 281.09,
+  "end": 281.45
+ },
+ {
+  "word": "roofs",
+  "start": 281.45,
+  "end": 281.88
+ },
+ {
+  "word": "Same",
+  "start": 282.27,
+  "end": 282.57
+ },
+ {
+  "word": "customer",
+  "start": 282.57,
+  "end": 283.13
+ },
+ {
+  "word": "bigger",
+  "start": 283.49,
+  "end": 283.74
+ },
+ {
+  "word": "ticket",
+  "start": 283.74,
+  "end": 284.07
+ },
+ {
+  "word": "A",
+  "start": 284.79,
+  "end": 284.86
+ },
+ {
+  "word": "day",
+  "start": 284.86,
+  "end": 285.07
+ },
+ {
+  "word": "for",
+  "start": 285.07,
+  "end": 285.21
+ },
+ {
+  "word": "Danny",
+  "start": 285.21,
+  "end": 285.5
+ },
+ {
+  "word": "looks",
+  "start": 285.5,
+  "end": 285.78
+ },
+ {
+  "word": "like",
+  "start": 285.78,
+  "end": 286.01
+ },
+ {
+  "word": "this",
+  "start": 286.01,
+  "end": 286.41
+ },
+ {
+  "word": "A",
+  "start": 287.11,
+  "end": 287.19
+ },
+ {
+  "word": "driveway",
+  "start": 287.19,
+  "end": 287.69
+ },
+ {
+  "word": "in",
+  "start": 287.69,
+  "end": 287.78
+ },
+ {
+  "word": "the",
+  "start": 287.78,
+  "end": 287.84
+ },
+ {
+  "word": "morning",
+  "start": 287.84,
+  "end": 288.35
+ },
+ {
+  "word": "a",
+  "start": 288.92,
+  "end": 288.98
+ },
+ {
+  "word": "gas",
+  "start": 288.98,
+  "end": 289.3
+ },
+ {
+  "word": "station",
+  "start": 289.3,
+  "end": 289.7
+ },
+ {
+  "word": "before",
+  "start": 289.7,
+  "end": 290.0
+ },
+ {
+  "word": "lunch",
+  "start": 290.0,
+  "end": 290.5
+ },
+ {
+  "word": "a",
+  "start": 291.02,
+  "end": 291.11
+ },
+ {
+  "word": "deck",
+  "start": 291.11,
+  "end": 291.41
+ },
+ {
+  "word": "in",
+  "start": 291.41,
+  "end": 291.5
+ },
+ {
+  "word": "the",
+  "start": 291.5,
+  "end": 291.62
+ },
+ {
+  "word": "afternoon",
+  "start": 291.62,
+  "end": 292.23
+ },
+ {
+  "word": "And",
+  "start": 292.9,
+  "end": 293.02
+ },
+ {
+  "word": "when",
+  "start": 293.02,
+  "end": 293.16
+ },
+ {
+  "word": "it",
+  "start": 293.16,
+  "end": 293.23
+ },
+ {
+  "word": "rains",
+  "start": 293.23,
+  "end": 293.81
+ },
+ {
+  "word": "he",
+  "start": 294.14,
+  "end": 294.26
+ },
+ {
+  "word": "does",
+  "start": 294.26,
+  "end": 294.49
+ },
+ {
+  "word": "nothing",
+  "start": 294.49,
+  "end": 294.89
+ },
+ {
+  "word": "but",
+  "start": 294.89,
+  "end": 295.03
+ },
+ {
+  "word": "answer",
+  "start": 295.03,
+  "end": 295.34
+ },
+ {
+  "word": "quotes",
+  "start": 295.34,
+  "end": 295.87
+ },
+ {
+  "word": "Pro",
+  "start": 296.54,
+  "end": 296.73
+ },
+ {
+  "word": "tip",
+  "start": 296.73,
+  "end": 297.1
+ },
+ {
+  "word": "ask",
+  "start": 297.79,
+  "end": 298.03
+ },
+ {
+  "word": "customers",
+  "start": 298.03,
+  "end": 298.54
+ },
+ {
+  "word": "to",
+  "start": 298.54,
+  "end": 298.65
+ },
+ {
+  "word": "text",
+  "start": 298.65,
+  "end": 298.98
+ },
+ {
+  "word": "a",
+  "start": 298.98,
+  "end": 299.03
+ },
+ {
+  "word": "photo",
+  "start": 299.03,
+  "end": 299.37
+ },
+ {
+  "word": "before",
+  "start": 299.37,
+  "end": 299.69
+ },
+ {
+  "word": "you",
+  "start": 299.69,
+  "end": 299.84
+ },
+ {
+  "word": "quote",
+  "start": 299.84,
+  "end": 300.26
+ },
+ {
+  "word": "You'll",
+  "start": 300.63,
+  "end": 300.76
+ },
+ {
+  "word": "price",
+  "start": 300.76,
+  "end": 301.1
+ },
+ {
+  "word": "better",
+  "start": 301.1,
+  "end": 301.53
+ },
+ {
+  "word": "and",
+  "start": 302.26,
+  "end": 302.64
+ },
+ {
+  "word": "you'll",
+  "start": 302.92,
+  "end": 303.04
+ },
+ {
+  "word": "stop",
+  "start": 303.04,
+  "end": 303.39
+ },
+ {
+  "word": "driving",
+  "start": 303.39,
+  "end": 303.78
+ },
+ {
+  "word": "across",
+  "start": 303.78,
+  "end": 304.17
+ },
+ {
+  "word": "town",
+  "start": 304.17,
+  "end": 304.46
+ },
+ {
+  "word": "for",
+  "start": 304.46,
+  "end": 304.6
+ },
+ {
+  "word": "jobs",
+  "start": 304.6,
+  "end": 304.94
+ },
+ {
+  "word": "you",
+  "start": 304.94,
+  "end": 305.03
+ },
+ {
+  "word": "don't",
+  "start": 305.03,
+  "end": 305.28
+ },
+ {
+  "word": "want",
+  "start": 305.28,
+  "end": 305.61
+ },
+ {
+  "word": "Danny's",
+  "start": 306.3,
+  "end": 306.61
+ },
+ {
+  "word": "scorecard",
+  "start": 306.61,
+  "end": 307.28
+ },
+ {
+  "word": "Startup",
+  "start": 308.1,
+  "end": 308.63
+ },
+ {
+  "word": "low",
+  "start": 309.26,
+  "end": 309.56
+ },
+ {
+  "word": "Gross",
+  "start": 310.37,
+  "end": 310.67
+ },
+ {
+  "word": "factor",
+  "start": 310.67,
+  "end": 311.12
+ },
+ {
+  "word": "low",
+  "start": 311.83,
+  "end": 312.19
+ },
+ {
+  "word": "finally",
+  "start": 312.45,
+  "end": 312.96
+ },
+ {
+  "word": "Ten",
+  "start": 313.61,
+  "end": 313.84
+ },
+ {
+  "word": "thousand",
+  "start": 313.84,
+  "end": 314.2
+ },
+ {
+  "word": "a",
+  "start": 314.2,
+  "end": 314.23
+ },
+ {
+  "word": "month",
+  "start": 314.23,
+  "end": 314.61
+ },
+ {
+  "word": "possible",
+  "start": 315.15,
+  "end": 315.64
+ },
+ {
+  "word": "but",
+  "start": 315.64,
+  "end": 315.79
+ },
+ {
+  "word": "only",
+  "start": 315.79,
+  "end": 316.09
+ },
+ {
+  "word": "with",
+  "start": 316.09,
+  "end": 316.25
+ },
+ {
+  "word": "contracts",
+  "start": 316.25,
+  "end": 316.87
+ },
+ {
+  "word": "and",
+  "start": 316.87,
+  "end": 317.04
+ },
+ {
+  "word": "fair",
+  "start": 317.04,
+  "end": 317.29
+ },
+ {
+  "word": "prices",
+  "start": 317.29,
+  "end": 317.85
+ },
+ {
+  "word": "Same",
+  "start": 318.58,
+  "end": 318.92
+ },
+ {
+  "word": "machine",
+  "start": 318.92,
+  "end": 319.5
+ },
+ {
+  "word": "Very",
+  "start": 319.75,
+  "end": 320.06
+ },
+ {
+  "word": "different",
+  "start": 320.06,
+  "end": 320.36
+ },
+ {
+  "word": "business",
+  "start": 320.36,
+  "end": 320.89
+ }
+]

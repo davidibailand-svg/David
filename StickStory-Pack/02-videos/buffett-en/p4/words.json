@@ -1,0 +1,5897 @@
+[
+ {
+  "word": "And",
+  "start": 0.09,
+  "end": 0.22
+ },
+ {
+  "word": "remember",
+  "start": 0.22,
+  "end": 0.54
+ },
+ {
+  "word": "the",
+  "start": 0.54,
+  "end": 0.63
+ },
+ {
+  "word": "boy",
+  "start": 0.63,
+  "end": 0.95
+ },
+ {
+  "word": "who",
+  "start": 0.95,
+  "end": 1.13
+ },
+ {
+  "word": "resold",
+  "start": 1.13,
+  "end": 1.6
+ },
+ {
+  "word": "bottles",
+  "start": 1.6,
+  "end": 2.01
+ },
+ {
+  "word": "of",
+  "start": 2.01,
+  "end": 2.09
+ },
+ {
+  "word": "Coca-Cola",
+  "start": 2.09,
+  "end": 2.75
+ },
+ {
+  "word": "In",
+  "start": 3.83,
+  "end": 3.95
+ },
+ {
+  "word": "nineteen",
+  "start": 3.95,
+  "end": 4.36
+ },
+ {
+  "word": "eighty-eight",
+  "start": 4.36,
+  "end": 5.03
+ },
+ {
+  "word": "Berkshire",
+  "start": 5.03,
+  "end": 5.47
+ },
+ {
+  "word": "Hathaway",
+  "start": 5.47,
+  "end": 5.95
+ },
+ {
+  "word": "started",
+  "start": 5.95,
+  "end": 6.33
+ },
+ {
+  "word": "buying",
+  "start": 6.33,
+  "end": 6.62
+ },
+ {
+  "word": "shares",
+  "start": 6.62,
+  "end": 7.09
+ },
+ {
+  "word": "of",
+  "start": 7.09,
+  "end": 7.17
+ },
+ {
+  "word": "Coca-Cola",
+  "start": 7.17,
+  "end": 7.79
+ },
+ {
+  "word": "It",
+  "start": 7.79,
+  "end": 7.86
+ },
+ {
+  "word": "invested",
+  "start": 8.32,
+  "end": 8.88
+ },
+ {
+  "word": "around",
+  "start": 8.88,
+  "end": 9.2
+ },
+ {
+  "word": "one",
+  "start": 9.2,
+  "end": 9.6
+ },
+ {
+  "word": "billion",
+  "start": 9.6,
+  "end": 10.1
+ },
+ {
+  "word": "dollars",
+  "start": 10.1,
+  "end": 10.74
+ },
+ {
+  "word": "and",
+  "start": 10.74,
+  "end": 11.12
+ },
+ {
+  "word": "over",
+  "start": 11.12,
+  "end": 11.37
+ },
+ {
+  "word": "time",
+  "start": 11.37,
+  "end": 11.81
+ },
+ {
+  "word": "came",
+  "start": 12.03,
+  "end": 12.26
+ },
+ {
+  "word": "to",
+  "start": 12.26,
+  "end": 12.36
+ },
+ {
+  "word": "own",
+  "start": 12.36,
+  "end": 12.59
+ },
+ {
+  "word": "four",
+  "start": 12.59,
+  "end": 12.98
+ },
+ {
+  "word": "hundred",
+  "start": 12.98,
+  "end": 13.42
+ },
+ {
+  "word": "million",
+  "start": 13.42,
+  "end": 13.9
+ },
+ {
+  "word": "shares",
+  "start": 13.9,
+  "end": 14.45
+ },
+ {
+  "word": "It",
+  "start": 14.86,
+  "end": 15.0
+ },
+ {
+  "word": "never",
+  "start": 15.0,
+  "end": 15.42
+ },
+ {
+  "word": "sold",
+  "start": 15.42,
+  "end": 15.8
+ },
+ {
+  "word": "a",
+  "start": 15.8,
+  "end": 15.86
+ },
+ {
+  "word": "single",
+  "start": 15.86,
+  "end": 16.36
+ },
+ {
+  "word": "one",
+  "start": 16.36,
+  "end": 16.67
+ },
+ {
+  "word": "and",
+  "start": 16.89,
+  "end": 17.02
+ },
+ {
+  "word": "over",
+  "start": 17.02,
+  "end": 17.19
+ },
+ {
+  "word": "the",
+  "start": 17.19,
+  "end": 17.29
+ },
+ {
+  "word": "years",
+  "start": 17.29,
+  "end": 17.72
+ },
+ {
+  "word": "that",
+  "start": 17.92,
+  "end": 18.12
+ },
+ {
+  "word": "investment",
+  "start": 18.12,
+  "end": 18.61
+ },
+ {
+  "word": "grew",
+  "start": 18.61,
+  "end": 18.88
+ },
+ {
+  "word": "to",
+  "start": 18.88,
+  "end": 18.97
+ },
+ {
+  "word": "be",
+  "start": 18.97,
+  "end": 19.09
+ },
+ {
+  "word": "worth",
+  "start": 19.09,
+  "end": 19.41
+ },
+ {
+  "word": "tens",
+  "start": 19.41,
+  "end": 19.96
+ },
+ {
+  "word": "of",
+  "start": 19.96,
+  "end": 20.06
+ },
+ {
+  "word": "billions",
+  "start": 20.06,
+  "end": 20.73
+ },
+ {
+  "word": "The",
+  "start": 21.18,
+  "end": 21.28
+ },
+ {
+  "word": "boy",
+  "start": 21.28,
+  "end": 21.52
+ },
+ {
+  "word": "who",
+  "start": 21.52,
+  "end": 21.63
+ },
+ {
+  "word": "made",
+  "start": 21.63,
+  "end": 21.79
+ },
+ {
+  "word": "a",
+  "start": 21.79,
+  "end": 21.84
+ },
+ {
+  "word": "few",
+  "start": 21.84,
+  "end": 22.11
+ },
+ {
+  "word": "cents",
+  "start": 22.11,
+  "end": 22.46
+ },
+ {
+  "word": "on",
+  "start": 22.46,
+  "end": 22.59
+ },
+ {
+  "word": "every",
+  "start": 22.59,
+  "end": 22.95
+ },
+ {
+  "word": "bottle",
+  "start": 22.95,
+  "end": 23.53
+ },
+ {
+  "word": "ended",
+  "start": 23.53,
+  "end": 23.77
+ },
+ {
+  "word": "up",
+  "start": 23.77,
+  "end": 23.94
+ },
+ {
+  "word": "as",
+  "start": 23.94,
+  "end": 24.07
+ },
+ {
+  "word": "one",
+  "start": 24.07,
+  "end": 24.2
+ },
+ {
+  "word": "of",
+  "start": 24.2,
+  "end": 24.28
+ },
+ {
+  "word": "the",
+  "start": 24.28,
+  "end": 24.35
+ },
+ {
+  "word": "company's",
+  "start": 24.35,
+  "end": 24.84
+ },
+ {
+  "word": "biggest",
+  "start": 24.84,
+  "end": 25.32
+ },
+ {
+  "word": "owners",
+  "start": 25.32,
+  "end": 25.76
+ },
+ {
+  "word": "The",
+  "start": 26.22,
+  "end": 26.37
+ },
+ {
+  "word": "empire",
+  "start": 26.37,
+  "end": 26.86
+ },
+ {
+  "word": "kept",
+  "start": 26.86,
+  "end": 27.24
+ },
+ {
+  "word": "growing",
+  "start": 27.24,
+  "end": 27.7
+ },
+ {
+  "word": "and",
+  "start": 27.99,
+  "end": 28.09
+ },
+ {
+  "word": "in",
+  "start": 28.09,
+  "end": 28.17
+ },
+ {
+  "word": "March",
+  "start": 28.17,
+  "end": 28.48
+ },
+ {
+  "word": "of",
+  "start": 28.48,
+  "end": 28.57
+ },
+ {
+  "word": "two",
+  "start": 28.57,
+  "end": 28.77
+ },
+ {
+  "word": "thousand",
+  "start": 28.77,
+  "end": 29.12
+ },
+ {
+  "word": "eight",
+  "start": 29.12,
+  "end": 29.43
+ },
+ {
+  "word": "the",
+  "start": 29.64,
+  "end": 29.8
+ },
+ {
+  "word": "unthinkable",
+  "start": 29.8,
+  "end": 30.53
+ },
+ {
+  "word": "happened",
+  "start": 30.53,
+  "end": 31.01
+ },
+ {
+  "word": "Forbes",
+  "start": 31.44,
+  "end": 31.87
+ },
+ {
+  "word": "magazine",
+  "start": 31.87,
+  "end": 32.39
+ },
+ {
+  "word": "named",
+  "start": 32.39,
+  "end": 32.66
+ },
+ {
+  "word": "him",
+  "start": 32.66,
+  "end": 32.84
+ },
+ {
+  "word": "the",
+  "start": 32.84,
+  "end": 32.92
+ },
+ {
+  "word": "richest",
+  "start": 32.92,
+  "end": 33.51
+ },
+ {
+  "word": "man",
+  "start": 33.51,
+  "end": 33.75
+ },
+ {
+  "word": "in",
+  "start": 33.75,
+  "end": 33.83
+ },
+ {
+  "word": "the",
+  "start": 33.83,
+  "end": 33.9
+ },
+ {
+  "word": "world",
+  "start": 33.9,
+  "end": 34.52
+ },
+ {
+  "word": "with",
+  "start": 34.66,
+  "end": 34.79
+ },
+ {
+  "word": "a",
+  "start": 34.79,
+  "end": 34.82
+ },
+ {
+  "word": "fortune",
+  "start": 34.82,
+  "end": 35.3
+ },
+ {
+  "word": "of",
+  "start": 35.3,
+  "end": 35.42
+ },
+ {
+  "word": "about",
+  "start": 35.42,
+  "end": 35.68
+ },
+ {
+  "word": "sixty-two",
+  "start": 35.68,
+  "end": 36.51
+ },
+ {
+  "word": "billion",
+  "start": 36.51,
+  "end": 37.11
+ },
+ {
+  "word": "dollars",
+  "start": 37.11,
+  "end": 37.65
+ },
+ {
+  "word": "He",
+  "start": 38.08,
+  "end": 38.22
+ },
+ {
+  "word": "passed",
+  "start": 38.22,
+  "end": 38.61
+ },
+ {
+  "word": "Bill",
+  "start": 38.61,
+  "end": 38.83
+ },
+ {
+  "word": "Gates",
+  "start": 38.83,
+  "end": 39.41
+ },
+ {
+  "word": "who",
+  "start": 39.41,
+  "end": 39.5
+ },
+ {
+  "word": "had",
+  "start": 39.5,
+  "end": 39.59
+ },
+ {
+  "word": "held",
+  "start": 39.59,
+  "end": 39.82
+ },
+ {
+  "word": "the",
+  "start": 39.82,
+  "end": 39.9
+ },
+ {
+  "word": "top",
+  "start": 39.9,
+  "end": 40.18
+ },
+ {
+  "word": "spot",
+  "start": 40.18,
+  "end": 40.52
+ },
+ {
+  "word": "for",
+  "start": 40.52,
+  "end": 40.64
+ },
+ {
+  "word": "thirteen",
+  "start": 40.64,
+  "end": 41.29
+ },
+ {
+  "word": "years",
+  "start": 41.29,
+  "end": 41.67
+ },
+ {
+  "word": "in",
+  "start": 41.67,
+  "end": 41.74
+ },
+ {
+  "word": "a",
+  "start": 41.74,
+  "end": 41.77
+ },
+ {
+  "word": "row",
+  "start": 41.77,
+  "end": 42.17
+ },
+ {
+  "word": "And",
+  "start": 42.7,
+  "end": 42.85
+ },
+ {
+  "word": "then",
+  "start": 42.85,
+  "end": 43.24
+ },
+ {
+  "word": "the",
+  "start": 43.24,
+  "end": 43.37
+ },
+ {
+  "word": "question",
+  "start": 43.37,
+  "end": 43.79
+ },
+ {
+  "word": "became",
+  "start": 43.79,
+  "end": 44.25
+ },
+ {
+  "word": "unavoidable",
+  "start": 44.25,
+  "end": 45.01
+ },
+ {
+  "word": "how",
+  "start": 45.45,
+  "end": 45.67
+ },
+ {
+  "word": "did",
+  "start": 45.67,
+  "end": 45.81
+ },
+ {
+  "word": "the",
+  "start": 45.81,
+  "end": 45.89
+ },
+ {
+  "word": "richest",
+  "start": 45.89,
+  "end": 46.43
+ },
+ {
+  "word": "man",
+  "start": 46.43,
+  "end": 46.69
+ },
+ {
+  "word": "in",
+  "start": 46.69,
+  "end": 46.77
+ },
+ {
+  "word": "the",
+  "start": 46.77,
+  "end": 46.84
+ },
+ {
+  "word": "world",
+  "start": 46.84,
+  "end": 47.35
+ },
+ {
+  "word": "live",
+  "start": 47.35,
+  "end": 47.78
+ },
+ {
+  "word": "Many",
+  "start": 48.36,
+  "end": 48.6
+ },
+ {
+  "word": "people",
+  "start": 48.6,
+  "end": 48.92
+ },
+ {
+  "word": "imagined",
+  "start": 48.92,
+  "end": 49.34
+ },
+ {
+  "word": "a",
+  "start": 49.34,
+  "end": 49.39
+ },
+ {
+  "word": "mansion",
+  "start": 49.39,
+  "end": 50.03
+ },
+ {
+  "word": "and",
+  "start": 50.03,
+  "end": 50.16
+ },
+ {
+  "word": "luxury",
+  "start": 50.16,
+  "end": 50.59
+ },
+ {
+  "word": "cars",
+  "start": 50.59,
+  "end": 51.08
+ },
+ {
+  "word": "But",
+  "start": 51.52,
+  "end": 51.68
+ },
+ {
+  "word": "no",
+  "start": 51.68,
+  "end": 52.15
+ },
+ {
+  "word": "he",
+  "start": 52.37,
+  "end": 52.56
+ },
+ {
+  "word": "was",
+  "start": 52.56,
+  "end": 52.71
+ },
+ {
+  "word": "still",
+  "start": 52.71,
+  "end": 53.1
+ },
+ {
+  "word": "in",
+  "start": 53.1,
+  "end": 53.17
+ },
+ {
+  "word": "the",
+  "start": 53.17,
+  "end": 53.25
+ },
+ {
+  "word": "same",
+  "start": 53.25,
+  "end": 53.63
+ },
+ {
+  "word": "house",
+  "start": 53.63,
+  "end": 54.0
+ },
+ {
+  "word": "still",
+  "start": 54.24,
+  "end": 54.56
+ },
+ {
+  "word": "driving",
+  "start": 54.56,
+  "end": 54.9
+ },
+ {
+  "word": "himself",
+  "start": 54.9,
+  "end": 55.26
+ },
+ {
+  "word": "to",
+  "start": 55.26,
+  "end": 55.37
+ },
+ {
+  "word": "the",
+  "start": 55.37,
+  "end": 55.51
+ },
+ {
+  "word": "office",
+  "start": 55.51,
+  "end": 56.0
+ },
+ {
+  "word": "and",
+  "start": 56.2,
+  "end": 56.32
+ },
+ {
+  "word": "many",
+  "start": 56.32,
+  "end": 56.52
+ },
+ {
+  "word": "mornings",
+  "start": 56.52,
+  "end": 57.03
+ },
+ {
+  "word": "he",
+  "start": 57.03,
+  "end": 57.19
+ },
+ {
+  "word": "stopped",
+  "start": 57.19,
+  "end": 57.53
+ },
+ {
+  "word": "at",
+  "start": 57.53,
+  "end": 57.6
+ },
+ {
+  "word": "the",
+  "start": 57.6,
+  "end": 57.67
+ },
+ {
+  "word": "McDonald's",
+  "start": 57.67,
+  "end": 58.21
+ },
+ {
+  "word": "drive-through",
+  "start": 58.21,
+  "end": 58.73
+ },
+ {
+  "word": "for",
+  "start": 58.73,
+  "end": 58.86
+ },
+ {
+  "word": "breakfast",
+  "start": 58.86,
+  "end": 59.39
+ },
+ {
+  "word": "In",
+  "start": 60.06,
+  "end": 60.16
+ },
+ {
+  "word": "the",
+  "start": 60.16,
+  "end": 60.24
+ },
+ {
+  "word": "two",
+  "start": 60.24,
+  "end": 60.44
+ },
+ {
+  "word": "thousand",
+  "start": 60.44,
+  "end": 60.81
+ },
+ {
+  "word": "seventeen",
+  "start": 60.81,
+  "end": 61.41
+ },
+ {
+  "word": "HBO",
+  "start": 61.41,
+  "end": 62.04
+ },
+ {
+  "word": "documentary",
+  "start": 62.04,
+  "end": 62.9
+ },
+ {
+  "word": "Becoming",
+  "start": 62.9,
+  "end": 63.5
+ },
+ {
+  "word": "Warren",
+  "start": 63.5,
+  "end": 63.9
+ },
+ {
+  "word": "Buffett",
+  "start": 63.9,
+  "end": 64.5
+ },
+ {
+  "word": "there's",
+  "start": 64.5,
+  "end": 64.68
+ },
+ {
+  "word": "a",
+  "start": 64.68,
+  "end": 64.72
+ },
+ {
+  "word": "wonderful",
+  "start": 64.72,
+  "end": 65.33
+ },
+ {
+  "word": "detail",
+  "start": 65.33,
+  "end": 65.81
+ },
+ {
+  "word": "his",
+  "start": 66.31,
+  "end": 66.48
+ },
+ {
+  "word": "breakfast",
+  "start": 66.48,
+  "end": 67.08
+ },
+ {
+  "word": "never",
+  "start": 67.08,
+  "end": 67.44
+ },
+ {
+  "word": "cost",
+  "start": 67.44,
+  "end": 67.82
+ },
+ {
+  "word": "more",
+  "start": 67.82,
+  "end": 68.04
+ },
+ {
+  "word": "than",
+  "start": 68.04,
+  "end": 68.21
+ },
+ {
+  "word": "three",
+  "start": 68.21,
+  "end": 68.53
+ },
+ {
+  "word": "dollars",
+  "start": 68.53,
+  "end": 69.0
+ },
+ {
+  "word": "and",
+  "start": 69.0,
+  "end": 69.12
+ },
+ {
+  "word": "seventeen",
+  "start": 69.12,
+  "end": 69.71
+ },
+ {
+  "word": "cents",
+  "start": 69.71,
+  "end": 70.16
+ },
+ {
+  "word": "His",
+  "start": 70.7,
+  "end": 70.86
+ },
+ {
+  "word": "wife",
+  "start": 70.86,
+  "end": 71.22
+ },
+ {
+  "word": "left",
+  "start": 71.22,
+  "end": 71.47
+ },
+ {
+  "word": "him",
+  "start": 71.47,
+  "end": 71.57
+ },
+ {
+  "word": "the",
+  "start": 71.57,
+  "end": 71.72
+ },
+ {
+  "word": "exact",
+  "start": 71.72,
+  "end": 72.2
+ },
+ {
+  "word": "change",
+  "start": 72.2,
+  "end": 72.66
+ },
+ {
+  "word": "in",
+  "start": 72.66,
+  "end": 72.73
+ },
+ {
+  "word": "a",
+  "start": 72.73,
+  "end": 72.76
+ },
+ {
+  "word": "little",
+  "start": 72.76,
+  "end": 73.05
+ },
+ {
+  "word": "cup",
+  "start": 73.05,
+  "end": 73.34
+ },
+ {
+  "word": "in",
+  "start": 73.34,
+  "end": 73.42
+ },
+ {
+  "word": "the",
+  "start": 73.42,
+  "end": 73.5
+ },
+ {
+  "word": "car",
+  "start": 73.5,
+  "end": 73.94
+ },
+ {
+  "word": "and",
+  "start": 74.19,
+  "end": 74.32
+ },
+ {
+  "word": "what",
+  "start": 74.32,
+  "end": 74.45
+ },
+ {
+  "word": "he",
+  "start": 74.45,
+  "end": 74.55
+ },
+ {
+  "word": "ordered",
+  "start": 74.55,
+  "end": 74.95
+ },
+ {
+  "word": "depended",
+  "start": 74.95,
+  "end": 75.4
+ },
+ {
+  "word": "on",
+  "start": 75.4,
+  "end": 75.53
+ },
+ {
+  "word": "how",
+  "start": 75.53,
+  "end": 75.73
+ },
+ {
+  "word": "the",
+  "start": 75.73,
+  "end": 75.8
+ },
+ {
+  "word": "market",
+  "start": 75.8,
+  "end": 76.21
+ },
+ {
+  "word": "was",
+  "start": 76.21,
+  "end": 76.38
+ },
+ {
+  "word": "doing",
+  "start": 76.38,
+  "end": 76.64
+ },
+ {
+  "word": "that",
+  "start": 76.64,
+  "end": 76.78
+ },
+ {
+  "word": "morning",
+  "start": 76.78,
+  "end": 77.11
+ },
+ {
+  "word": "If",
+  "start": 77.64,
+  "end": 77.75
+ },
+ {
+  "word": "the",
+  "start": 77.75,
+  "end": 77.82
+ },
+ {
+  "word": "market",
+  "start": 77.82,
+  "end": 78.13
+ },
+ {
+  "word": "was",
+  "start": 78.13,
+  "end": 78.33
+ },
+ {
+  "word": "up",
+  "start": 78.33,
+  "end": 78.61
+ },
+ {
+  "word": "he",
+  "start": 78.85,
+  "end": 78.96
+ },
+ {
+  "word": "treated",
+  "start": 78.96,
+  "end": 79.27
+ },
+ {
+  "word": "himself",
+  "start": 79.27,
+  "end": 79.71
+ },
+ {
+  "word": "to",
+  "start": 79.71,
+  "end": 79.83
+ },
+ {
+  "word": "the",
+  "start": 79.83,
+  "end": 79.93
+ },
+ {
+  "word": "three-seventeen",
+  "start": 79.93,
+  "end": 80.82
+ },
+ {
+  "word": "sandwich",
+  "start": 80.82,
+  "end": 81.37
+ },
+ {
+  "word": "if",
+  "start": 81.83,
+  "end": 81.95
+ },
+ {
+  "word": "it",
+  "start": 81.95,
+  "end": 82.02
+ },
+ {
+  "word": "was",
+  "start": 82.02,
+  "end": 82.19
+ },
+ {
+  "word": "down",
+  "start": 82.19,
+  "end": 82.6
+ },
+ {
+  "word": "he",
+  "start": 82.85,
+  "end": 82.96
+ },
+ {
+  "word": "settled",
+  "start": 82.96,
+  "end": 83.34
+ },
+ {
+  "word": "for",
+  "start": 83.34,
+  "end": 83.47
+ },
+ {
+  "word": "the",
+  "start": 83.47,
+  "end": 83.57
+ },
+ {
+  "word": "two-ninety-five",
+  "start": 83.57,
+  "end": 84.49
+ },
+ {
+  "word": "Now",
+  "start": 85.17,
+  "end": 85.45
+ },
+ {
+  "word": "to",
+  "start": 85.45,
+  "end": 85.67
+ },
+ {
+  "word": "be",
+  "start": 85.67,
+  "end": 85.82
+ },
+ {
+  "word": "fair",
+  "start": 85.82,
+  "end": 86.39
+ },
+ {
+  "word": "and",
+  "start": 86.39,
+  "end": 86.61
+ },
+ {
+  "word": "because",
+  "start": 86.61,
+  "end": 86.89
+ },
+ {
+  "word": "someone",
+  "start": 86.89,
+  "end": 87.23
+ },
+ {
+  "word": "is",
+  "start": 87.23,
+  "end": 87.38
+ },
+ {
+  "word": "definitely",
+  "start": 87.38,
+  "end": 87.94
+ },
+ {
+  "word": "going",
+  "start": 87.94,
+  "end": 88.15
+ },
+ {
+  "word": "to",
+  "start": 88.15,
+  "end": 88.24
+ },
+ {
+  "word": "mention",
+  "start": 88.24,
+  "end": 88.59
+ },
+ {
+  "word": "it",
+  "start": 88.59,
+  "end": 88.67
+ },
+ {
+  "word": "in",
+  "start": 88.67,
+  "end": 88.77
+ },
+ {
+  "word": "the",
+  "start": 88.77,
+  "end": 88.83
+ },
+ {
+  "word": "comments",
+  "start": 88.83,
+  "end": 89.4
+ },
+ {
+  "word": "Buffett",
+  "start": 89.89,
+  "end": 90.39
+ },
+ {
+  "word": "didn't",
+  "start": 90.39,
+  "end": 90.68
+ },
+ {
+  "word": "live",
+  "start": 90.68,
+  "end": 91.0
+ },
+ {
+  "word": "like",
+  "start": 91.0,
+  "end": 91.18
+ },
+ {
+  "word": "a",
+  "start": 91.18,
+  "end": 91.23
+ },
+ {
+  "word": "monk",
+  "start": 91.23,
+  "end": 91.67
+ },
+ {
+  "word": "For",
+  "start": 92.18,
+  "end": 92.31
+ },
+ {
+  "word": "decades",
+  "start": 92.31,
+  "end": 92.96
+ },
+ {
+  "word": "he",
+  "start": 92.96,
+  "end": 93.15
+ },
+ {
+  "word": "also",
+  "start": 93.15,
+  "end": 93.48
+ },
+ {
+  "word": "owned",
+  "start": 93.48,
+  "end": 93.69
+ },
+ {
+  "word": "a",
+  "start": 93.69,
+  "end": 93.72
+ },
+ {
+  "word": "vacation",
+  "start": 93.72,
+  "end": 94.29
+ },
+ {
+  "word": "home",
+  "start": 94.29,
+  "end": 94.55
+ },
+ {
+  "word": "in",
+  "start": 94.55,
+  "end": 94.64
+ },
+ {
+  "word": "Laguna",
+  "start": 94.64,
+  "end": 95.02
+ },
+ {
+  "word": "Beach",
+  "start": 95.02,
+  "end": 95.28
+ },
+ {
+  "word": "California",
+  "start": 95.28,
+  "end": 95.92
+ },
+ {
+  "word": "which",
+  "start": 96.23,
+  "end": 96.36
+ },
+ {
+  "word": "he",
+  "start": 96.36,
+  "end": 96.44
+ },
+ {
+  "word": "bought",
+  "start": 96.44,
+  "end": 96.69
+ },
+ {
+  "word": "in",
+  "start": 96.69,
+  "end": 96.79
+ },
+ {
+  "word": "nineteen",
+  "start": 96.79,
+  "end": 97.22
+ },
+ {
+  "word": "seventy-one",
+  "start": 97.22,
+  "end": 97.98
+ },
+ {
+  "word": "for",
+  "start": 97.98,
+  "end": 98.12
+ },
+ {
+  "word": "one",
+  "start": 98.12,
+  "end": 98.37
+ },
+ {
+  "word": "hundred",
+  "start": 98.37,
+  "end": 98.65
+ },
+ {
+  "word": "fifty",
+  "start": 98.65,
+  "end": 99.02
+ },
+ {
+  "word": "thousand",
+  "start": 99.02,
+  "end": 99.42
+ },
+ {
+  "word": "dollars",
+  "start": 99.42,
+  "end": 99.86
+ },
+ {
+  "word": "and",
+  "start": 100.11,
+  "end": 100.24
+ },
+ {
+  "word": "sold",
+  "start": 100.24,
+  "end": 100.62
+ },
+ {
+  "word": "in",
+  "start": 100.62,
+  "end": 100.72
+ },
+ {
+  "word": "two",
+  "start": 100.72,
+  "end": 100.92
+ },
+ {
+  "word": "thousand",
+  "start": 100.92,
+  "end": 101.27
+ },
+ {
+  "word": "eighteen",
+  "start": 101.27,
+  "end": 101.86
+ },
+ {
+  "word": "for",
+  "start": 101.86,
+  "end": 102.05
+ },
+ {
+  "word": "about",
+  "start": 102.05,
+  "end": 102.28
+ },
+ {
+  "word": "seven",
+  "start": 102.28,
+  "end": 102.65
+ },
+ {
+  "word": "and",
+  "start": 102.65,
+  "end": 102.76
+ },
+ {
+  "word": "a",
+  "start": 102.76,
+  "end": 102.79
+ },
+ {
+  "word": "half",
+  "start": 102.79,
+  "end": 103.09
+ },
+ {
+  "word": "million",
+  "start": 103.09,
+  "end": 103.59
+ },
+ {
+  "word": "He",
+  "start": 104.13,
+  "end": 104.26
+ },
+ {
+  "word": "enjoyed",
+  "start": 104.26,
+  "end": 104.63
+ },
+ {
+  "word": "his",
+  "start": 104.63,
+  "end": 104.8
+ },
+ {
+  "word": "comforts",
+  "start": 104.8,
+  "end": 105.41
+ },
+ {
+  "word": "but",
+  "start": 105.41,
+  "end": 105.7
+ },
+ {
+  "word": "his",
+  "start": 105.7,
+  "end": 105.85
+ },
+ {
+  "word": "home",
+  "start": 105.85,
+  "end": 106.3
+ },
+ {
+  "word": "the",
+  "start": 106.45,
+  "end": 106.55
+ },
+ {
+  "word": "place",
+  "start": 106.55,
+  "end": 106.83
+ },
+ {
+  "word": "he",
+  "start": 106.83,
+  "end": 106.96
+ },
+ {
+  "word": "always",
+  "start": 106.96,
+  "end": 107.37
+ },
+ {
+  "word": "came",
+  "start": 107.37,
+  "end": 107.58
+ },
+ {
+  "word": "back",
+  "start": 107.58,
+  "end": 107.8
+ },
+ {
+  "word": "to",
+  "start": 107.8,
+  "end": 108.11
+ },
+ {
+  "word": "was",
+  "start": 108.4,
+  "end": 108.59
+ },
+ {
+  "word": "Omaha",
+  "start": 108.59,
+  "end": 109.1
+ },
+ {
+  "word": "His",
+  "start": 109.91,
+  "end": 110.05
+ },
+ {
+  "word": "personal",
+  "start": 110.05,
+  "end": 110.49
+ },
+ {
+  "word": "life",
+  "start": 110.49,
+  "end": 110.78
+ },
+ {
+  "word": "wasn't",
+  "start": 110.78,
+  "end": 111.06
+ },
+ {
+  "word": "a",
+  "start": 111.06,
+  "end": 111.09
+ },
+ {
+  "word": "fairy",
+  "start": 111.09,
+  "end": 111.45
+ },
+ {
+  "word": "tale",
+  "start": 111.45,
+  "end": 111.76
+ },
+ {
+  "word": "either",
+  "start": 111.76,
+  "end": 112.05
+ },
+ {
+  "word": "Susan",
+  "start": 112.55,
+  "end": 113.1
+ },
+ {
+  "word": "the",
+  "start": 113.1,
+  "end": 113.28
+ },
+ {
+  "word": "great",
+  "start": 113.28,
+  "end": 113.64
+ },
+ {
+  "word": "love",
+  "start": 113.64,
+  "end": 113.89
+ },
+ {
+  "word": "of",
+  "start": 113.89,
+  "end": 113.99
+ },
+ {
+  "word": "his",
+  "start": 113.99,
+  "end": 114.18
+ },
+ {
+  "word": "youth",
+  "start": 114.18,
+  "end": 114.51
+ },
+ {
+  "word": "moved",
+  "start": 114.76,
+  "end": 115.01
+ },
+ {
+  "word": "to",
+  "start": 115.01,
+  "end": 115.09
+ },
+ {
+  "word": "California",
+  "start": 115.09,
+  "end": 115.78
+ },
+ {
+  "word": "to",
+  "start": 115.78,
+  "end": 115.91
+ },
+ {
+  "word": "pursue",
+  "start": 115.91,
+  "end": 116.35
+ },
+ {
+  "word": "her",
+  "start": 116.35,
+  "end": 116.48
+ },
+ {
+  "word": "dream",
+  "start": 116.48,
+  "end": 116.83
+ },
+ {
+  "word": "of",
+  "start": 116.83,
+  "end": 116.91
+ },
+ {
+  "word": "singing",
+  "start": 116.91,
+  "end": 117.34
+ },
+ {
+  "word": "They",
+  "start": 117.85,
+  "end": 117.95
+ },
+ {
+  "word": "never",
+  "start": 117.95,
+  "end": 118.29
+ },
+ {
+  "word": "divorced",
+  "start": 118.29,
+  "end": 118.84
+ },
+ {
+  "word": "and",
+  "start": 119.02,
+  "end": 119.15
+ },
+ {
+  "word": "they",
+  "start": 119.15,
+  "end": 119.22
+ },
+ {
+  "word": "stayed",
+  "start": 119.22,
+  "end": 119.57
+ },
+ {
+  "word": "married",
+  "start": 119.57,
+  "end": 119.94
+ },
+ {
+  "word": "until",
+  "start": 119.94,
+  "end": 120.23
+ },
+ {
+  "word": "her",
+  "start": 120.23,
+  "end": 120.36
+ },
+ {
+  "word": "death",
+  "start": 120.36,
+  "end": 120.74
+ },
+ {
+  "word": "in",
+  "start": 120.74,
+  "end": 120.84
+ },
+ {
+  "word": "two",
+  "start": 120.84,
+  "end": 121.02
+ },
+ {
+  "word": "thousand",
+  "start": 121.02,
+  "end": 121.38
+ },
+ {
+  "word": "four",
+  "start": 121.38,
+  "end": 121.79
+ },
+ {
+  "word": "Two",
+  "start": 122.29,
+  "end": 122.49
+ },
+ {
+  "word": "years",
+  "start": 122.49,
+  "end": 122.77
+ },
+ {
+  "word": "later",
+  "start": 122.77,
+  "end": 123.27
+ },
+ {
+  "word": "on",
+  "start": 123.27,
+  "end": 123.38
+ },
+ {
+  "word": "his",
+  "start": 123.38,
+  "end": 123.5
+ },
+ {
+  "word": "seventy-sixth",
+  "start": 123.5,
+  "end": 124.19
+ },
+ {
+  "word": "birthday",
+  "start": 124.19,
+  "end": 124.69
+ },
+ {
+  "word": "Warren",
+  "start": 125.02,
+  "end": 125.34
+ },
+ {
+  "word": "married",
+  "start": 125.34,
+  "end": 125.68
+ },
+ {
+  "word": "Astrid",
+  "start": 125.68,
+  "end": 126.17
+ },
+ {
+  "word": "Menks",
+  "start": 126.17,
+  "end": 126.64
+ },
+ {
+  "word": "his",
+  "start": 126.87,
+  "end": 127.01
+ },
+ {
+  "word": "companion",
+  "start": 127.01,
+  "end": 127.59
+ },
+ {
+  "word": "of",
+  "start": 127.59,
+  "end": 127.75
+ },
+ {
+  "word": "many",
+  "start": 127.75,
+  "end": 128.09
+ },
+ {
+  "word": "years",
+  "start": 128.09,
+  "end": 128.55
+ },
+ {
+  "word": "A",
+  "start": 129.15,
+  "end": 129.19
+ },
+ {
+  "word": "life",
+  "start": 129.19,
+  "end": 129.56
+ },
+ {
+  "word": "with",
+  "start": 129.56,
+  "end": 129.72
+ },
+ {
+  "word": "joys",
+  "start": 129.72,
+  "end": 130.54
+ },
+ {
+  "word": "with",
+  "start": 130.54,
+  "end": 130.71
+ },
+ {
+  "word": "losses",
+  "start": 130.71,
+  "end": 131.32
+ },
+ {
+  "word": "and",
+  "start": 131.55,
+  "end": 131.68
+ },
+ {
+  "word": "with",
+  "start": 131.68,
+  "end": 131.79
+ },
+ {
+  "word": "some",
+  "start": 131.79,
+  "end": 132.08
+ },
+ {
+  "word": "unconventional",
+  "start": 132.08,
+  "end": 132.78
+ },
+ {
+  "word": "choices",
+  "start": 132.78,
+  "end": 133.36
+ },
+ {
+  "word": "but",
+  "start": 133.36,
+  "end": 133.78
+ },
+ {
+  "word": "with",
+  "start": 133.78,
+  "end": 133.95
+ },
+ {
+  "word": "one",
+  "start": 133.95,
+  "end": 134.32
+ },
+ {
+  "word": "constant",
+  "start": 134.32,
+  "end": 134.9
+ },
+ {
+  "word": "the",
+  "start": 135.26,
+  "end": 135.36
+ },
+ {
+  "word": "same",
+  "start": 135.36,
+  "end": 135.8
+ },
+ {
+  "word": "house",
+  "start": 135.8,
+  "end": 136.22
+ },
+ {
+  "word": "on",
+  "start": 136.22,
+  "end": 136.38
+ },
+ {
+  "word": "Farnam",
+  "start": 136.38,
+  "end": 136.73
+ },
+ {
+  "word": "Street",
+  "start": 136.73,
+  "end": 137.1
+ },
+ {
+  "word": "It's",
+  "start": 137.81,
+  "end": 137.98
+ },
+ {
+  "word": "easy",
+  "start": 137.98,
+  "end": 138.23
+ },
+ {
+  "word": "to",
+  "start": 138.23,
+  "end": 138.33
+ },
+ {
+  "word": "think",
+  "start": 138.33,
+  "end": 138.6
+ },
+ {
+  "word": "Buffett",
+  "start": 138.6,
+  "end": 138.97
+ },
+ {
+  "word": "was",
+  "start": 138.97,
+  "end": 139.11
+ },
+ {
+  "word": "simply",
+  "start": 139.11,
+  "end": 139.5
+ },
+ {
+  "word": "cheap",
+  "start": 139.5,
+  "end": 139.99
+ },
+ {
+  "word": "He",
+  "start": 140.4,
+  "end": 140.53
+ },
+ {
+  "word": "even",
+  "start": 140.53,
+  "end": 140.75
+ },
+ {
+  "word": "said",
+  "start": 140.75,
+  "end": 140.98
+ },
+ {
+  "word": "so",
+  "start": 140.98,
+  "end": 141.14
+ },
+ {
+  "word": "himself",
+  "start": 141.14,
+  "end": 141.86
+ },
+ {
+  "word": "half",
+  "start": 141.86,
+  "end": 142.08
+ },
+ {
+  "word": "joking",
+  "start": 142.08,
+  "end": 142.54
+ },
+ {
+  "word": "But",
+  "start": 142.7,
+  "end": 142.99
+ },
+ {
+  "word": "I",
+  "start": 142.99,
+  "end": 143.1
+ },
+ {
+  "word": "think",
+  "start": 143.1,
+  "end": 143.33
+ },
+ {
+  "word": "that",
+  "start": 143.33,
+  "end": 143.48
+ },
+ {
+  "word": "falls",
+  "start": 143.48,
+  "end": 143.75
+ },
+ {
+  "word": "short",
+  "start": 143.75,
+  "end": 144.29
+ },
+ {
+  "word": "a",
+  "start": 144.72,
+  "end": 144.79
+ },
+ {
+  "word": "cheapskate",
+  "start": 144.79,
+  "end": 145.39
+ },
+ {
+  "word": "suffers",
+  "start": 145.39,
+  "end": 145.95
+ },
+ {
+  "word": "when",
+  "start": 145.95,
+  "end": 146.07
+ },
+ {
+  "word": "he",
+  "start": 146.07,
+  "end": 146.14
+ },
+ {
+  "word": "spends",
+  "start": 146.14,
+  "end": 146.78
+ },
+ {
+  "word": "and",
+  "start": 147.03,
+  "end": 147.23
+ },
+ {
+  "word": "Buffett",
+  "start": 147.23,
+  "end": 147.65
+ },
+ {
+  "word": "didn't",
+  "start": 147.65,
+  "end": 147.89
+ },
+ {
+  "word": "suffer",
+  "start": 147.89,
+  "end": 148.37
+ },
+ {
+  "word": "he",
+  "start": 148.64,
+  "end": 148.73
+ },
+ {
+  "word": "just",
+  "start": 148.73,
+  "end": 148.96
+ },
+ {
+  "word": "wasn't",
+  "start": 148.96,
+  "end": 149.38
+ },
+ {
+  "word": "interested",
+  "start": 149.38,
+  "end": 149.88
+ },
+ {
+  "word": "in",
+  "start": 149.88,
+  "end": 149.98
+ },
+ {
+  "word": "spending",
+  "start": 149.98,
+  "end": 150.38
+ },
+ {
+  "word": "on",
+  "start": 150.38,
+  "end": 150.52
+ },
+ {
+  "word": "things",
+  "start": 150.52,
+  "end": 150.82
+ },
+ {
+  "word": "that",
+  "start": 150.82,
+  "end": 150.97
+ },
+ {
+  "word": "wouldn't",
+  "start": 150.97,
+  "end": 151.31
+ },
+ {
+  "word": "make",
+  "start": 151.31,
+  "end": 151.5
+ },
+ {
+  "word": "him",
+  "start": 151.5,
+  "end": 151.61
+ },
+ {
+  "word": "any",
+  "start": 151.61,
+  "end": 151.76
+ },
+ {
+  "word": "happier",
+  "start": 151.76,
+  "end": 152.25
+ },
+ {
+  "word": "That",
+  "start": 152.7,
+  "end": 152.89
+ },
+ {
+  "word": "difference",
+  "start": 152.89,
+  "end": 153.31
+ },
+ {
+  "word": "may",
+  "start": 153.31,
+  "end": 153.49
+ },
+ {
+  "word": "seem",
+  "start": 153.49,
+  "end": 153.75
+ },
+ {
+  "word": "small",
+  "start": 153.75,
+  "end": 154.45
+ },
+ {
+  "word": "but",
+  "start": 154.45,
+  "end": 154.77
+ },
+ {
+  "word": "it",
+  "start": 154.77,
+  "end": 154.9
+ },
+ {
+  "word": "changes",
+  "start": 154.9,
+  "end": 155.48
+ },
+ {
+  "word": "everything",
+  "start": 155.56,
+  "end": 156.13
+ },
+ {
+  "word": "And",
+  "start": 156.63,
+  "end": 156.81
+ },
+ {
+  "word": "then",
+  "start": 156.81,
+  "end": 157.2
+ },
+ {
+  "word": "Buffett",
+  "start": 157.2,
+  "end": 157.65
+ },
+ {
+  "word": "made",
+  "start": 157.65,
+  "end": 157.88
+ },
+ {
+  "word": "the",
+  "start": 157.88,
+  "end": 157.94
+ },
+ {
+  "word": "most",
+  "start": 157.94,
+  "end": 158.18
+ },
+ {
+  "word": "surprising",
+  "start": 158.18,
+  "end": 158.91
+ },
+ {
+  "word": "decision",
+  "start": 158.91,
+  "end": 159.38
+ },
+ {
+  "word": "of",
+  "start": 159.38,
+  "end": 159.5
+ },
+ {
+  "word": "all",
+  "start": 159.5,
+  "end": 159.82
+ },
+ {
+  "word": "In",
+  "start": 160.29,
+  "end": 160.42
+ },
+ {
+  "word": "two",
+  "start": 160.42,
+  "end": 160.61
+ },
+ {
+  "word": "thousand",
+  "start": 160.61,
+  "end": 160.97
+ },
+ {
+  "word": "six",
+  "start": 160.97,
+  "end": 161.47
+ },
+ {
+  "word": "he",
+  "start": 161.58,
+  "end": 161.76
+ },
+ {
+  "word": "announced",
+  "start": 161.76,
+  "end": 162.13
+ },
+ {
+  "word": "that",
+  "start": 162.13,
+  "end": 162.25
+ },
+ {
+  "word": "he",
+  "start": 162.25,
+  "end": 162.38
+ },
+ {
+  "word": "would",
+  "start": 162.38,
+  "end": 162.53
+ },
+ {
+  "word": "give",
+  "start": 162.53,
+  "end": 162.71
+ },
+ {
+  "word": "away",
+  "start": 162.71,
+  "end": 163.02
+ },
+ {
+  "word": "the",
+  "start": 163.02,
+  "end": 163.14
+ },
+ {
+  "word": "vast",
+  "start": 163.14,
+  "end": 163.63
+ },
+ {
+  "word": "majority",
+  "start": 163.63,
+  "end": 164.22
+ },
+ {
+  "word": "of",
+  "start": 164.22,
+  "end": 164.29
+ },
+ {
+  "word": "his",
+  "start": 164.29,
+  "end": 164.45
+ },
+ {
+  "word": "fortune",
+  "start": 164.45,
+  "end": 164.92
+ },
+ {
+  "word": "mainly",
+  "start": 165.18,
+  "end": 165.58
+ },
+ {
+  "word": "to",
+  "start": 165.58,
+  "end": 165.71
+ },
+ {
+  "word": "the",
+  "start": 165.71,
+  "end": 165.8
+ },
+ {
+  "word": "Bill",
+  "start": 165.8,
+  "end": 166.14
+ },
+ {
+  "word": "and",
+  "start": 166.14,
+  "end": 166.23
+ },
+ {
+  "word": "Melinda",
+  "start": 166.23,
+  "end": 166.57
+ },
+ {
+  "word": "Gates",
+  "start": 166.57,
+  "end": 166.88
+ },
+ {
+  "word": "Foundation",
+  "start": 166.88,
+  "end": 167.54
+ },
+ {
+  "word": "and",
+  "start": 167.54,
+  "end": 167.81
+ },
+ {
+  "word": "to",
+  "start": 167.81,
+  "end": 167.93
+ },
+ {
+  "word": "his",
+  "start": 167.93,
+  "end": 168.1
+ },
+ {
+  "word": "family's",
+  "start": 168.1,
+  "end": 168.51
+ },
+ {
+  "word": "foundations",
+  "start": 168.51,
+  "end": 169.16
+ },
+ {
+  "word": "And",
+  "start": 169.57,
+  "end": 169.73
+ },
+ {
+  "word": "in",
+  "start": 169.73,
+  "end": 169.84
+ },
+ {
+  "word": "two",
+  "start": 169.84,
+  "end": 170.02
+ },
+ {
+  "word": "thousand",
+  "start": 170.02,
+  "end": 170.41
+ },
+ {
+  "word": "ten",
+  "start": 170.41,
+  "end": 170.87
+ },
+ {
+  "word": "together",
+  "start": 170.96,
+  "end": 171.36
+ },
+ {
+  "word": "with",
+  "start": 171.36,
+  "end": 171.54
+ },
+ {
+  "word": "Bill",
+  "start": 171.54,
+  "end": 171.85
+ },
+ {
+  "word": "and",
+  "start": 171.85,
+  "end": 171.94
+ },
+ {
+  "word": "Melinda",
+  "start": 171.94,
+  "end": 172.26
+ },
+ {
+  "word": "Gates",
+  "start": 172.26,
+  "end": 172.74
+ },
+ {
+  "word": "he",
+  "start": 172.84,
+  "end": 173.01
+ },
+ {
+  "word": "launched",
+  "start": 173.01,
+  "end": 173.47
+ },
+ {
+  "word": "the",
+  "start": 173.47,
+  "end": 173.62
+ },
+ {
+  "word": "Giving",
+  "start": 173.62,
+  "end": 174.08
+ },
+ {
+  "word": "Pledge",
+  "start": 174.08,
+  "end": 174.56
+ },
+ {
+  "word": "a",
+  "start": 174.86,
+  "end": 174.92
+ },
+ {
+  "word": "promise",
+  "start": 174.92,
+  "end": 175.48
+ },
+ {
+  "word": "in",
+  "start": 175.48,
+  "end": 175.62
+ },
+ {
+  "word": "which",
+  "start": 175.62,
+  "end": 175.83
+ },
+ {
+  "word": "billionaires",
+  "start": 175.83,
+  "end": 176.51
+ },
+ {
+  "word": "commit",
+  "start": 176.51,
+  "end": 176.84
+ },
+ {
+  "word": "to",
+  "start": 176.84,
+  "end": 176.95
+ },
+ {
+  "word": "giving",
+  "start": 176.95,
+  "end": 177.26
+ },
+ {
+  "word": "away",
+  "start": 177.26,
+  "end": 177.58
+ },
+ {
+  "word": "most",
+  "start": 177.58,
+  "end": 177.98
+ },
+ {
+  "word": "of",
+  "start": 177.98,
+  "end": 178.07
+ },
+ {
+  "word": "their",
+  "start": 178.07,
+  "end": 178.2
+ },
+ {
+  "word": "wealth",
+  "start": 178.2,
+  "end": 178.62
+ },
+ {
+  "word": "Buffett's",
+  "start": 179.06,
+  "end": 179.54
+ },
+ {
+  "word": "own",
+  "start": 179.54,
+  "end": 179.8
+ },
+ {
+  "word": "pledge",
+  "start": 179.8,
+  "end": 180.16
+ },
+ {
+  "word": "went",
+  "start": 180.16,
+  "end": 180.4
+ },
+ {
+  "word": "even",
+  "start": 180.4,
+  "end": 180.65
+ },
+ {
+  "word": "further",
+  "start": 180.65,
+  "end": 181.2
+ },
+ {
+  "word": "He",
+  "start": 181.6,
+  "end": 181.74
+ },
+ {
+  "word": "wrote",
+  "start": 181.74,
+  "end": 182.01
+ },
+ {
+  "word": "that",
+  "start": 182.01,
+  "end": 182.14
+ },
+ {
+  "word": "more",
+  "start": 182.14,
+  "end": 182.34
+ },
+ {
+  "word": "than",
+  "start": 182.34,
+  "end": 182.59
+ },
+ {
+  "word": "ninety-nine",
+  "start": 182.59,
+  "end": 183.21
+ },
+ {
+  "word": "percent",
+  "start": 183.21,
+  "end": 183.63
+ },
+ {
+  "word": "of",
+  "start": 183.63,
+  "end": 183.7
+ },
+ {
+  "word": "his",
+  "start": 183.7,
+  "end": 183.86
+ },
+ {
+  "word": "wealth",
+  "start": 183.86,
+  "end": 184.19
+ },
+ {
+  "word": "would",
+  "start": 184.19,
+  "end": 184.34
+ },
+ {
+  "word": "go",
+  "start": 184.34,
+  "end": 184.51
+ },
+ {
+  "word": "to",
+  "start": 184.51,
+  "end": 184.58
+ },
+ {
+  "word": "philanthropy",
+  "start": 184.58,
+  "end": 185.31
+ },
+ {
+  "word": "during",
+  "start": 185.52,
+  "end": 185.82
+ },
+ {
+  "word": "his",
+  "start": 185.82,
+  "end": 185.97
+ },
+ {
+  "word": "lifetime",
+  "start": 185.97,
+  "end": 186.58
+ },
+ {
+  "word": "or",
+  "start": 186.58,
+  "end": 186.92
+ },
+ {
+  "word": "after",
+  "start": 186.92,
+  "end": 187.23
+ },
+ {
+  "word": "his",
+  "start": 187.23,
+  "end": 187.37
+ },
+ {
+  "word": "death",
+  "start": 187.37,
+  "end": 187.72
+ },
+ {
+  "word": "Think",
+  "start": 188.08,
+  "end": 188.36
+ },
+ {
+  "word": "about",
+  "start": 188.36,
+  "end": 188.64
+ },
+ {
+  "word": "it",
+  "start": 188.64,
+  "end": 188.89
+ },
+ {
+  "word": "he",
+  "start": 189.22,
+  "end": 189.35
+ },
+ {
+  "word": "spent",
+  "start": 189.35,
+  "end": 189.63
+ },
+ {
+  "word": "his",
+  "start": 189.63,
+  "end": 189.77
+ },
+ {
+  "word": "whole",
+  "start": 189.77,
+  "end": 190.17
+ },
+ {
+  "word": "life",
+  "start": 190.17,
+  "end": 190.58
+ },
+ {
+  "word": "building",
+  "start": 190.58,
+  "end": 190.94
+ },
+ {
+  "word": "one",
+  "start": 190.94,
+  "end": 191.06
+ },
+ {
+  "word": "of",
+  "start": 191.06,
+  "end": 191.14
+ },
+ {
+  "word": "the",
+  "start": 191.14,
+  "end": 191.21
+ },
+ {
+  "word": "largest",
+  "start": 191.21,
+  "end": 191.82
+ },
+ {
+  "word": "fortunes",
+  "start": 191.82,
+  "end": 192.27
+ },
+ {
+  "word": "in",
+  "start": 192.27,
+  "end": 192.33
+ },
+ {
+  "word": "history",
+  "start": 192.33,
+  "end": 192.96
+ },
+ {
+  "word": "only",
+  "start": 193.21,
+  "end": 193.46
+ },
+ {
+  "word": "to",
+  "start": 193.46,
+  "end": 193.55
+ },
+ {
+  "word": "give",
+  "start": 193.55,
+  "end": 193.76
+ },
+ {
+  "word": "almost",
+  "start": 193.76,
+  "end": 194.24
+ },
+ {
+  "word": "all",
+  "start": 194.24,
+  "end": 194.59
+ },
+ {
+  "word": "of",
+  "start": 194.59,
+  "end": 194.69
+ },
+ {
+  "word": "it",
+  "start": 194.69,
+  "end": 194.76
+ },
+ {
+  "word": "away",
+  "start": 194.76,
+  "end": 195.21
+ },
+ {
+  "word": "For",
+  "start": 195.69,
+  "end": 195.82
+ },
+ {
+  "word": "Buffett",
+  "start": 195.82,
+  "end": 196.44
+ },
+ {
+  "word": "money",
+  "start": 196.44,
+  "end": 196.73
+ },
+ {
+  "word": "was",
+  "start": 196.73,
+  "end": 196.93
+ },
+ {
+  "word": "never",
+  "start": 196.93,
+  "end": 197.31
+ },
+ {
+  "word": "about",
+  "start": 197.31,
+  "end": 197.54
+ },
+ {
+  "word": "showing",
+  "start": 197.54,
+  "end": 197.93
+ },
+ {
+  "word": "off",
+  "start": 197.93,
+  "end": 198.28
+ },
+ {
+  "word": "It",
+  "start": 198.62,
+  "end": 198.7
+ },
+ {
+  "word": "was",
+  "start": 198.7,
+  "end": 198.85
+ },
+ {
+  "word": "a",
+  "start": 198.85,
+  "end": 198.89
+ },
+ {
+  "word": "game",
+  "start": 198.89,
+  "end": 199.29
+ },
+ {
+  "word": "he",
+  "start": 199.29,
+  "end": 199.45
+ },
+ {
+  "word": "loved",
+  "start": 199.45,
+  "end": 200.07
+ },
+ {
+  "word": "a",
+  "start": 200.28,
+  "end": 200.36
+ },
+ {
+  "word": "tool",
+  "start": 200.36,
+  "end": 200.88
+ },
+ {
+  "word": "and",
+  "start": 201.12,
+  "end": 201.5
+ },
+ {
+  "word": "in",
+  "start": 201.5,
+  "end": 201.64
+ },
+ {
+  "word": "the",
+  "start": 201.64,
+  "end": 201.78
+ },
+ {
+  "word": "end",
+  "start": 201.78,
+  "end": 202.3
+ },
+ {
+  "word": "something",
+  "start": 202.3,
+  "end": 202.67
+ },
+ {
+  "word": "to",
+  "start": 202.67,
+  "end": 202.73
+ },
+ {
+  "word": "give",
+  "start": 202.73,
+  "end": 202.93
+ },
+ {
+  "word": "back",
+  "start": 202.93,
+  "end": 203.28
+ },
+ {
+  "word": "The",
+  "start": 203.76,
+  "end": 203.88
+ },
+ {
+  "word": "years",
+  "start": 203.88,
+  "end": 204.28
+ },
+ {
+  "word": "went",
+  "start": 204.28,
+  "end": 204.49
+ },
+ {
+  "word": "by",
+  "start": 204.49,
+  "end": 204.86
+ },
+ {
+  "word": "On",
+  "start": 205.35,
+  "end": 205.46
+ },
+ {
+  "word": "November",
+  "start": 205.46,
+  "end": 205.84
+ },
+ {
+  "word": "twenty-eighth",
+  "start": 205.84,
+  "end": 206.47
+ },
+ {
+  "word": "twenty",
+  "start": 206.47,
+  "end": 206.79
+ },
+ {
+  "word": "twenty-three",
+  "start": 206.79,
+  "end": 207.51
+ },
+ {
+  "word": "Charlie",
+  "start": 207.67,
+  "end": 208.03
+ },
+ {
+  "word": "Munger",
+  "start": 208.03,
+  "end": 208.4
+ },
+ {
+  "word": "died",
+  "start": 208.4,
+  "end": 208.76
+ },
+ {
+  "word": "at",
+  "start": 208.76,
+  "end": 208.86
+ },
+ {
+  "word": "ninety-nine",
+  "start": 208.86,
+  "end": 209.63
+ },
+ {
+  "word": "just",
+  "start": 209.85,
+  "end": 210.07
+ },
+ {
+  "word": "one",
+  "start": 210.07,
+  "end": 210.39
+ },
+ {
+  "word": "month",
+  "start": 210.39,
+  "end": 210.67
+ },
+ {
+  "word": "short",
+  "start": 210.67,
+  "end": 211.04
+ },
+ {
+  "word": "of",
+  "start": 211.04,
+  "end": 211.1
+ },
+ {
+  "word": "his",
+  "start": 211.1,
+  "end": 211.26
+ },
+ {
+  "word": "hundredth",
+  "start": 211.26,
+  "end": 211.65
+ },
+ {
+  "word": "birthday",
+  "start": 211.65,
+  "end": 212.13
+ },
+ {
+  "word": "Buffett",
+  "start": 212.6,
+  "end": 212.95
+ },
+ {
+  "word": "released",
+  "start": 212.95,
+  "end": 213.38
+ },
+ {
+  "word": "a",
+  "start": 213.38,
+  "end": 213.44
+ },
+ {
+  "word": "very",
+  "start": 213.44,
+  "end": 213.85
+ },
+ {
+  "word": "short",
+  "start": 213.85,
+  "end": 214.16
+ },
+ {
+  "word": "statement",
+  "start": 214.16,
+  "end": 214.68
+ },
+ {
+  "word": "Berkshire",
+  "start": 215.1,
+  "end": 215.57
+ },
+ {
+  "word": "Hathaway",
+  "start": 215.57,
+  "end": 216.1
+ },
+ {
+  "word": "could",
+  "start": 216.1,
+  "end": 216.32
+ },
+ {
+  "word": "not",
+  "start": 216.32,
+  "end": 216.59
+ },
+ {
+  "word": "have",
+  "start": 216.59,
+  "end": 216.71
+ },
+ {
+  "word": "been",
+  "start": 216.71,
+  "end": 216.91
+ },
+ {
+  "word": "built",
+  "start": 216.91,
+  "end": 217.16
+ },
+ {
+  "word": "to",
+  "start": 217.16,
+  "end": 217.31
+ },
+ {
+  "word": "its",
+  "start": 217.31,
+  "end": 217.44
+ },
+ {
+  "word": "present",
+  "start": 217.44,
+  "end": 217.82
+ },
+ {
+  "word": "status",
+  "start": 217.82,
+  "end": 218.31
+ },
+ {
+  "word": "without",
+  "start": 218.31,
+  "end": 218.59
+ },
+ {
+  "word": "Charlie's",
+  "start": 218.59,
+  "end": 219.06
+ },
+ {
+  "word": "inspiration",
+  "start": 219.06,
+  "end": 219.86
+ },
+ {
+  "word": "wisdom",
+  "start": 220.01,
+  "end": 220.65
+ },
+ {
+  "word": "and",
+  "start": 220.65,
+  "end": 220.87
+ },
+ {
+  "word": "participation",
+  "start": 220.87,
+  "end": 221.67
+ },
+ {
+  "word": "After",
+  "start": 222.15,
+  "end": 222.46
+ },
+ {
+  "word": "almost",
+  "start": 222.46,
+  "end": 222.76
+ },
+ {
+  "word": "sixty",
+  "start": 222.76,
+  "end": 223.23
+ },
+ {
+  "word": "years",
+  "start": 223.23,
+  "end": 223.6
+ },
+ {
+  "word": "together",
+  "start": 223.6,
+  "end": 224.1
+ },
+ {
+  "word": "Warren",
+  "start": 224.26,
+  "end": 224.64
+ },
+ {
+  "word": "lost",
+  "start": 224.64,
+  "end": 225.04
+ },
+ {
+  "word": "his",
+  "start": 225.04,
+  "end": 225.17
+ },
+ {
+  "word": "partner",
+  "start": 225.17,
+  "end": 225.68
+ },
+ {
+  "word": "the",
+  "start": 225.95,
+  "end": 226.02
+ },
+ {
+  "word": "man",
+  "start": 226.02,
+  "end": 226.3
+ },
+ {
+  "word": "with",
+  "start": 226.3,
+  "end": 226.47
+ },
+ {
+  "word": "whom",
+  "start": 226.47,
+  "end": 226.7
+ },
+ {
+  "word": "he",
+  "start": 226.7,
+  "end": 226.81
+ },
+ {
+  "word": "had",
+  "start": 226.81,
+  "end": 226.92
+ },
+ {
+  "word": "shared",
+  "start": 226.92,
+  "end": 227.36
+ },
+ {
+  "word": "every",
+  "start": 227.36,
+  "end": 227.75
+ },
+ {
+  "word": "important",
+  "start": 227.75,
+  "end": 228.21
+ },
+ {
+  "word": "decision",
+  "start": 228.21,
+  "end": 228.75
+ },
+ {
+  "word": "every",
+  "start": 229.05,
+  "end": 229.33
+ },
+ {
+  "word": "success",
+  "start": 229.33,
+  "end": 230.04
+ },
+ {
+  "word": "and",
+  "start": 230.17,
+  "end": 230.46
+ },
+ {
+  "word": "every",
+  "start": 230.46,
+  "end": 230.78
+ },
+ {
+  "word": "mistake",
+  "start": 230.78,
+  "end": 231.31
+ },
+ {
+  "word": "And",
+  "start": 231.81,
+  "end": 231.94
+ },
+ {
+  "word": "still",
+  "start": 231.94,
+  "end": 232.45
+ },
+ {
+  "word": "he",
+  "start": 232.64,
+  "end": 232.75
+ },
+ {
+  "word": "kept",
+  "start": 232.75,
+  "end": 233.04
+ },
+ {
+  "word": "going",
+  "start": 233.04,
+  "end": 233.44
+ },
+ {
+  "word": "and",
+  "start": 233.83,
+  "end": 233.95
+ },
+ {
+  "word": "he",
+  "start": 233.95,
+  "end": 234.01
+ },
+ {
+  "word": "kept",
+  "start": 234.01,
+  "end": 234.31
+ },
+ {
+  "word": "coming",
+  "start": 234.31,
+  "end": 234.58
+ },
+ {
+  "word": "home",
+  "start": 234.58,
+  "end": 234.9
+ },
+ {
+  "word": "to",
+  "start": 234.9,
+  "end": 235.01
+ },
+ {
+  "word": "the",
+  "start": 235.01,
+  "end": 235.12
+ },
+ {
+  "word": "same",
+  "start": 235.12,
+  "end": 235.52
+ },
+ {
+  "word": "house",
+  "start": 235.52,
+  "end": 235.89
+ },
+ {
+  "word": "as",
+  "start": 235.89,
+  "end": 236.03
+ },
+ {
+  "word": "always",
+  "start": 236.03,
+  "end": 236.52
+ },
+ {
+  "word": "On",
+  "start": 237.01,
+  "end": 237.17
+ },
+ {
+  "word": "January",
+  "start": 237.17,
+  "end": 237.65
+ },
+ {
+  "word": "first",
+  "start": 237.65,
+  "end": 238.08
+ },
+ {
+  "word": "twenty",
+  "start": 238.08,
+  "end": 238.38
+ },
+ {
+  "word": "twenty-six",
+  "start": 238.38,
+  "end": 239.09
+ },
+ {
+  "word": "Greg",
+  "start": 239.23,
+  "end": 239.55
+ },
+ {
+  "word": "Abel",
+  "start": 239.55,
+  "end": 239.92
+ },
+ {
+  "word": "took",
+  "start": 239.92,
+  "end": 240.14
+ },
+ {
+  "word": "over",
+  "start": 240.14,
+  "end": 240.45
+ },
+ {
+  "word": "as",
+  "start": 240.45,
+  "end": 240.61
+ },
+ {
+  "word": "chief",
+  "start": 240.61,
+  "end": 240.88
+ },
+ {
+  "word": "executive",
+  "start": 240.88,
+  "end": 241.47
+ },
+ {
+  "word": "of",
+  "start": 241.47,
+  "end": 241.57
+ },
+ {
+  "word": "Berkshire",
+  "start": 241.57,
+  "end": 241.94
+ },
+ {
+  "word": "Hathaway",
+  "start": 241.94,
+  "end": 242.45
+ },
+ {
+  "word": "And",
+  "start": 242.9,
+  "end": 243.02
+ },
+ {
+  "word": "on",
+  "start": 243.02,
+  "end": 243.13
+ },
+ {
+  "word": "December",
+  "start": 243.13,
+  "end": 243.57
+ },
+ {
+  "word": "first",
+  "start": 243.57,
+  "end": 243.97
+ },
+ {
+  "word": "twenty",
+  "start": 243.97,
+  "end": 244.22
+ },
+ {
+  "word": "twenty-six",
+  "start": 244.22,
+  "end": 244.9
+ },
+ {
+  "word": "the",
+  "start": 245.1,
+  "end": 245.19
+ },
+ {
+  "word": "company",
+  "start": 245.19,
+  "end": 245.6
+ },
+ {
+  "word": "announced",
+  "start": 245.6,
+  "end": 245.98
+ },
+ {
+  "word": "that",
+  "start": 245.98,
+  "end": 246.11
+ },
+ {
+  "word": "Warren",
+  "start": 246.11,
+  "end": 246.52
+ },
+ {
+  "word": "Buffett",
+  "start": 246.52,
+  "end": 246.87
+ },
+ {
+  "word": "had",
+  "start": 246.87,
+  "end": 247.01
+ },
+ {
+  "word": "passed",
+  "start": 247.01,
+  "end": 247.42
+ },
+ {
+  "word": "away",
+  "start": 247.42,
+  "end": 247.7
+ },
+ {
+  "word": "peacefully",
+  "start": 247.7,
+  "end": 248.41
+ },
+ {
+  "word": "at",
+  "start": 248.57,
+  "end": 248.71
+ },
+ {
+  "word": "the",
+  "start": 248.71,
+  "end": 248.87
+ },
+ {
+  "word": "age",
+  "start": 248.87,
+  "end": 249.17
+ },
+ {
+  "word": "of",
+  "start": 249.17,
+  "end": 249.29
+ },
+ {
+  "word": "ninety-six",
+  "start": 249.29,
+  "end": 250.14
+ },
+ {
+  "word": "Greg",
+  "start": 250.64,
+  "end": 250.92
+ },
+ {
+  "word": "Abel",
+  "start": 250.92,
+  "end": 251.23
+ },
+ {
+  "word": "said",
+  "start": 251.23,
+  "end": 251.53
+ },
+ {
+  "word": "that",
+  "start": 251.53,
+  "end": 251.65
+ },
+ {
+  "word": "history",
+  "start": 251.65,
+  "end": 252.13
+ },
+ {
+  "word": "will",
+  "start": 252.13,
+  "end": 252.32
+ },
+ {
+  "word": "remember",
+  "start": 252.32,
+  "end": 252.77
+ },
+ {
+  "word": "him",
+  "start": 252.77,
+  "end": 253.06
+ },
+ {
+  "word": "as",
+  "start": 253.06,
+  "end": 253.24
+ },
+ {
+  "word": "the",
+  "start": 253.24,
+  "end": 253.32
+ },
+ {
+  "word": "greatest",
+  "start": 253.32,
+  "end": 253.9
+ },
+ {
+  "word": "investor",
+  "start": 253.9,
+  "end": 254.5
+ },
+ {
+  "word": "of",
+  "start": 254.5,
+  "end": 254.63
+ },
+ {
+  "word": "all",
+  "start": 254.63,
+  "end": 254.98
+ },
+ {
+  "word": "time",
+  "start": 254.98,
+  "end": 255.4
+ },
+ {
+  "word": "And",
+  "start": 255.87,
+  "end": 255.99
+ },
+ {
+  "word": "in",
+  "start": 255.99,
+  "end": 256.09
+ },
+ {
+  "word": "Omaha",
+  "start": 256.09,
+  "end": 256.63
+ },
+ {
+  "word": "the",
+  "start": 256.8,
+  "end": 256.88
+ },
+ {
+  "word": "city",
+  "start": 256.88,
+  "end": 257.2
+ },
+ {
+  "word": "he",
+  "start": 257.2,
+  "end": 257.33
+ },
+ {
+  "word": "never",
+  "start": 257.33,
+  "end": 257.7
+ },
+ {
+  "word": "wanted",
+  "start": 257.7,
+  "end": 257.96
+ },
+ {
+  "word": "to",
+  "start": 257.96,
+  "end": 258.05
+ },
+ {
+  "word": "leave",
+  "start": 258.05,
+  "end": 258.48
+ },
+ {
+  "word": "the",
+  "start": 258.71,
+  "end": 258.81
+ },
+ {
+  "word": "mayor",
+  "start": 258.81,
+  "end": 259.15
+ },
+ {
+  "word": "said",
+  "start": 259.15,
+  "end": 259.45
+ },
+ {
+  "word": "the",
+  "start": 259.45,
+  "end": 259.51
+ },
+ {
+  "word": "loss",
+  "start": 259.51,
+  "end": 259.93
+ },
+ {
+  "word": "is",
+  "start": 259.93,
+  "end": 260.12
+ },
+ {
+  "word": "felt",
+  "start": 260.12,
+  "end": 260.42
+ },
+ {
+  "word": "across",
+  "start": 260.42,
+  "end": 260.87
+ },
+ {
+  "word": "the",
+  "start": 260.87,
+  "end": 260.99
+ },
+ {
+  "word": "entire",
+  "start": 260.99,
+  "end": 261.56
+ },
+ {
+  "word": "city",
+  "start": 261.56,
+  "end": 261.97
+ },
+ {
+  "word": "Let's",
+  "start": 262.46,
+  "end": 262.64
+ },
+ {
+  "word": "go",
+  "start": 262.64,
+  "end": 262.75
+ },
+ {
+  "word": "back",
+  "start": 262.75,
+  "end": 262.97
+ },
+ {
+  "word": "to",
+  "start": 262.97,
+  "end": 263.06
+ },
+ {
+  "word": "the",
+  "start": 263.06,
+  "end": 263.15
+ },
+ {
+  "word": "question",
+  "start": 263.15,
+  "end": 263.59
+ },
+ {
+  "word": "from",
+  "start": 263.59,
+  "end": 263.76
+ },
+ {
+  "word": "the",
+  "start": 263.76,
+  "end": 263.83
+ },
+ {
+  "word": "beginning",
+  "start": 263.83,
+  "end": 264.35
+ },
+ {
+  "word": "why",
+  "start": 264.76,
+  "end": 264.99
+ },
+ {
+  "word": "did",
+  "start": 264.99,
+  "end": 265.12
+ },
+ {
+  "word": "the",
+  "start": 265.12,
+  "end": 265.19
+ },
+ {
+  "word": "richest",
+  "start": 265.19,
+  "end": 265.73
+ },
+ {
+  "word": "man",
+  "start": 265.73,
+  "end": 265.96
+ },
+ {
+  "word": "in",
+  "start": 265.96,
+  "end": 266.04
+ },
+ {
+  "word": "the",
+  "start": 266.04,
+  "end": 266.11
+ },
+ {
+  "word": "world",
+  "start": 266.11,
+  "end": 266.59
+ },
+ {
+  "word": "live",
+  "start": 266.59,
+  "end": 266.76
+ },
+ {
+  "word": "in",
+  "start": 266.76,
+  "end": 266.84
+ },
+ {
+  "word": "the",
+  "start": 266.84,
+  "end": 266.91
+ },
+ {
+  "word": "same",
+  "start": 266.91,
+  "end": 267.3
+ },
+ {
+  "word": "house",
+  "start": 267.3,
+  "end": 267.69
+ },
+ {
+  "word": "since",
+  "start": 267.69,
+  "end": 267.92
+ },
+ {
+  "word": "nineteen",
+  "start": 267.92,
+  "end": 268.29
+ },
+ {
+  "word": "fifty-eight",
+  "start": 268.29,
+  "end": 268.88
+ },
+ {
+  "word": "In",
+  "start": 269.34,
+  "end": 269.46
+ },
+ {
+  "word": "that",
+  "start": 269.46,
+  "end": 269.64
+ },
+ {
+  "word": "BBC",
+  "start": 269.64,
+  "end": 270.19
+ },
+ {
+  "word": "interview",
+  "start": 270.19,
+  "end": 270.78
+ },
+ {
+  "word": "after",
+  "start": 270.78,
+  "end": 271.06
+ },
+ {
+  "word": "saying",
+  "start": 271.06,
+  "end": 271.37
+ },
+ {
+  "word": "he",
+  "start": 271.37,
+  "end": 271.48
+ },
+ {
+  "word": "was",
+  "start": 271.48,
+  "end": 271.65
+ },
+ {
+  "word": "happy",
+  "start": 271.65,
+  "end": 271.98
+ },
+ {
+  "word": "there",
+  "start": 271.98,
+  "end": 272.31
+ },
+ {
+  "word": "Buffett",
+  "start": 272.46,
+  "end": 272.82
+ },
+ {
+  "word": "added",
+  "start": 272.82,
+  "end": 273.12
+ },
+ {
+  "word": "something",
+  "start": 273.12,
+  "end": 273.57
+ },
+ {
+  "word": "that",
+  "start": 273.57,
+  "end": 273.81
+ },
+ {
+  "word": "to",
+  "start": 273.81,
+  "end": 274.04
+ },
+ {
+  "word": "me",
+  "start": 274.04,
+  "end": 274.53
+ },
+ {
+  "word": "is",
+  "start": 274.62,
+  "end": 274.73
+ },
+ {
+  "word": "the",
+  "start": 274.73,
+  "end": 274.82
+ },
+ {
+  "word": "key",
+  "start": 274.82,
+  "end": 275.23
+ },
+ {
+  "word": "to",
+  "start": 275.23,
+  "end": 275.36
+ },
+ {
+  "word": "everything",
+  "start": 275.51,
+  "end": 276.09
+ },
+ {
+  "word": "That's",
+  "start": 276.58,
+  "end": 276.82
+ },
+ {
+  "word": "just",
+  "start": 276.82,
+  "end": 277.02
+ },
+ {
+  "word": "me",
+  "start": 277.02,
+  "end": 277.38
+ },
+ {
+  "word": "I",
+  "start": 277.72,
+  "end": 277.82
+ },
+ {
+  "word": "don't",
+  "start": 277.82,
+  "end": 277.95
+ },
+ {
+  "word": "equate",
+  "start": 277.95,
+  "end": 278.32
+ },
+ {
+  "word": "what",
+  "start": 278.32,
+  "end": 278.48
+ },
+ {
+  "word": "I",
+  "start": 278.48,
+  "end": 278.56
+ },
+ {
+  "word": "spend",
+  "start": 278.56,
+  "end": 279.06
+ },
+ {
+  "word": "with",
+  "start": 279.06,
+  "end": 279.24
+ },
+ {
+  "word": "how",
+  "start": 279.24,
+  "end": 279.4
+ },
+ {
+  "word": "much",
+  "start": 279.4,
+  "end": 279.61
+ },
+ {
+  "word": "I'm",
+  "start": 279.61,
+  "end": 279.73
+ },
+ {
+  "word": "going",
+  "start": 279.73,
+  "end": 279.93
+ },
+ {
+  "word": "to",
+  "start": 279.93,
+  "end": 280.04
+ },
+ {
+  "word": "enjoy",
+  "start": 280.04,
+  "end": 280.36
+ },
+ {
+  "word": "something",
+  "start": 280.36,
+  "end": 280.79
+ },
+ {
+  "word": "And",
+  "start": 280.95,
+  "end": 281.17
+ },
+ {
+  "word": "on",
+  "start": 281.17,
+  "end": 281.32
+ },
+ {
+  "word": "another",
+  "start": 281.32,
+  "end": 281.66
+ },
+ {
+  "word": "occasion",
+  "start": 281.66,
+  "end": 282.19
+ },
+ {
+  "word": "talking",
+  "start": 282.19,
+  "end": 282.6
+ },
+ {
+  "word": "to",
+  "start": 282.6,
+  "end": 282.67
+ },
+ {
+  "word": "CNBC",
+  "start": 282.67,
+  "end": 283.5
+ },
+ {
+  "word": "he",
+  "start": 283.7,
+  "end": 283.84
+ },
+ {
+  "word": "put",
+  "start": 283.84,
+  "end": 284.04
+ },
+ {
+  "word": "it",
+  "start": 284.04,
+  "end": 284.16
+ },
+ {
+  "word": "in",
+  "start": 284.16,
+  "end": 284.27
+ },
+ {
+  "word": "the",
+  "start": 284.27,
+  "end": 284.34
+ },
+ {
+  "word": "simplest",
+  "start": 284.34,
+  "end": 284.9
+ },
+ {
+  "word": "way",
+  "start": 284.9,
+  "end": 285.07
+ },
+ {
+  "word": "possible",
+  "start": 285.07,
+  "end": 285.65
+ },
+ {
+  "word": "I'm",
+  "start": 286.18,
+  "end": 286.35
+ },
+ {
+  "word": "warm",
+  "start": 286.35,
+  "end": 286.56
+ },
+ {
+  "word": "in",
+  "start": 286.56,
+  "end": 286.62
+ },
+ {
+  "word": "the",
+  "start": 286.62,
+  "end": 286.69
+ },
+ {
+  "word": "winter",
+  "start": 286.69,
+  "end": 287.16
+ },
+ {
+  "word": "I'm",
+  "start": 287.32,
+  "end": 287.45
+ },
+ {
+  "word": "cool",
+  "start": 287.45,
+  "end": 287.82
+ },
+ {
+  "word": "in",
+  "start": 287.82,
+  "end": 287.88
+ },
+ {
+  "word": "the",
+  "start": 287.88,
+  "end": 287.95
+ },
+ {
+  "word": "summer",
+  "start": 287.95,
+  "end": 288.37
+ },
+ {
+  "word": "I",
+  "start": 288.75,
+  "end": 288.84
+ },
+ {
+  "word": "can't",
+  "start": 288.84,
+  "end": 289.1
+ },
+ {
+  "word": "imagine",
+  "start": 289.1,
+  "end": 289.55
+ },
+ {
+  "word": "a",
+  "start": 289.55,
+  "end": 289.59
+ },
+ {
+  "word": "better",
+  "start": 289.59,
+  "end": 289.85
+ },
+ {
+  "word": "house",
+  "start": 289.85,
+  "end": 290.3
+ },
+ {
+  "word": "But",
+  "start": 290.84,
+  "end": 291.0
+ },
+ {
+  "word": "I",
+  "start": 291.0,
+  "end": 291.15
+ },
+ {
+  "word": "believe",
+  "start": 291.15,
+  "end": 291.49
+ },
+ {
+  "word": "the",
+  "start": 291.49,
+  "end": 291.57
+ },
+ {
+  "word": "real",
+  "start": 291.57,
+  "end": 291.98
+ },
+ {
+  "word": "reason",
+  "start": 291.98,
+  "end": 292.36
+ },
+ {
+  "word": "goes",
+  "start": 292.36,
+  "end": 292.62
+ },
+ {
+  "word": "even",
+  "start": 292.62,
+  "end": 292.98
+ },
+ {
+  "word": "deeper",
+  "start": 292.98,
+  "end": 293.52
+ },
+ {
+  "word": "and",
+  "start": 293.84,
+  "end": 293.93
+ },
+ {
+  "word": "it",
+  "start": 293.93,
+  "end": 294.0
+ },
+ {
+  "word": "has",
+  "start": 294.0,
+  "end": 294.23
+ },
+ {
+  "word": "to",
+  "start": 294.23,
+  "end": 294.31
+ },
+ {
+  "word": "do",
+  "start": 294.31,
+  "end": 294.49
+ },
+ {
+  "word": "with",
+  "start": 294.49,
+  "end": 294.61
+ },
+ {
+  "word": "that",
+  "start": 294.61,
+  "end": 294.76
+ },
+ {
+  "word": "eleven-year-old",
+  "start": 294.76,
+  "end": 295.48
+ },
+ {
+  "word": "boy",
+  "start": 295.48,
+  "end": 295.84
+ },
+ {
+  "word": "who",
+  "start": 295.84,
+  "end": 295.98
+ },
+ {
+  "word": "sold",
+  "start": 295.98,
+  "end": 296.35
+ },
+ {
+  "word": "his",
+  "start": 296.35,
+  "end": 296.46
+ },
+ {
+  "word": "shares",
+  "start": 296.46,
+  "end": 296.92
+ },
+ {
+  "word": "too",
+  "start": 296.92,
+  "end": 297.13
+ },
+ {
+  "word": "soon",
+  "start": 297.13,
+  "end": 297.58
+ },
+ {
+  "word": "Buffett",
+  "start": 298.1,
+  "end": 298.5
+ },
+ {
+  "word": "understood",
+  "start": 298.5,
+  "end": 299.32
+ },
+ {
+  "word": "like",
+  "start": 299.32,
+  "end": 299.49
+ },
+ {
+  "word": "no",
+  "start": 299.49,
+  "end": 299.73
+ },
+ {
+  "word": "one",
+  "start": 299.73,
+  "end": 299.89
+ },
+ {
+  "word": "else",
+  "start": 299.89,
+  "end": 300.31
+ },
+ {
+  "word": "an",
+  "start": 300.43,
+  "end": 300.52
+ },
+ {
+  "word": "idea",
+  "start": 300.52,
+  "end": 300.85
+ },
+ {
+  "word": "most",
+  "start": 300.85,
+  "end": 301.24
+ },
+ {
+  "word": "of",
+  "start": 301.24,
+  "end": 301.34
+ },
+ {
+  "word": "us",
+  "start": 301.34,
+  "end": 301.46
+ },
+ {
+  "word": "struggle",
+  "start": 301.46,
+  "end": 301.83
+ },
+ {
+  "word": "to",
+  "start": 301.83,
+  "end": 301.99
+ },
+ {
+  "word": "accept",
+  "start": 301.99,
+  "end": 302.47
+ },
+ {
+  "word": "the",
+  "start": 302.99,
+  "end": 303.08
+ },
+ {
+  "word": "money",
+  "start": 303.08,
+  "end": 303.32
+ },
+ {
+  "word": "you",
+  "start": 303.32,
+  "end": 303.5
+ },
+ {
+  "word": "don't",
+  "start": 303.5,
+  "end": 303.78
+ },
+ {
+  "word": "spend",
+  "start": 303.78,
+  "end": 304.29
+ },
+ {
+  "word": "doesn't",
+  "start": 304.29,
+  "end": 304.6
+ },
+ {
+  "word": "disappear",
+  "start": 304.6,
+  "end": 305.31
+ },
+ {
+  "word": "it",
+  "start": 305.59,
+  "end": 305.69
+ },
+ {
+  "word": "keeps",
+  "start": 305.69,
+  "end": 306.02
+ },
+ {
+  "word": "working",
+  "start": 306.02,
+  "end": 306.57
+ },
+ {
+  "word": "and",
+  "start": 306.68,
+  "end": 306.8
+ },
+ {
+  "word": "it",
+  "start": 306.8,
+  "end": 306.88
+ },
+ {
+  "word": "keeps",
+  "start": 306.88,
+  "end": 307.2
+ },
+ {
+  "word": "growing",
+  "start": 307.2,
+  "end": 307.76
+ },
+ {
+  "word": "It's",
+  "start": 308.39,
+  "end": 308.54
+ },
+ {
+  "word": "estimated",
+  "start": 308.54,
+  "end": 309.09
+ },
+ {
+  "word": "that",
+  "start": 309.09,
+  "end": 309.21
+ },
+ {
+  "word": "the",
+  "start": 309.21,
+  "end": 309.29
+ },
+ {
+  "word": "vast",
+  "start": 309.29,
+  "end": 309.72
+ },
+ {
+  "word": "majority",
+  "start": 309.72,
+  "end": 310.24
+ },
+ {
+  "word": "of",
+  "start": 310.24,
+  "end": 310.32
+ },
+ {
+  "word": "his",
+  "start": 310.32,
+  "end": 310.52
+ },
+ {
+  "word": "fortune",
+  "start": 310.52,
+  "end": 310.93
+ },
+ {
+  "word": "was",
+  "start": 310.93,
+  "end": 311.13
+ },
+ {
+  "word": "made",
+  "start": 311.13,
+  "end": 311.38
+ },
+ {
+  "word": "after",
+  "start": 311.38,
+  "end": 311.78
+ },
+ {
+  "word": "he",
+  "start": 311.78,
+  "end": 311.89
+ },
+ {
+  "word": "turned",
+  "start": 311.89,
+  "end": 312.16
+ },
+ {
+  "word": "fifty",
+  "start": 312.16,
+  "end": 312.64
+ },
+ {
+  "word": "Not",
+  "start": 313.12,
+  "end": 313.29
+ },
+ {
+  "word": "because",
+  "start": 313.29,
+  "end": 313.56
+ },
+ {
+  "word": "he",
+  "start": 313.56,
+  "end": 313.62
+ },
+ {
+  "word": "got",
+  "start": 313.62,
+  "end": 313.8
+ },
+ {
+  "word": "smarter",
+  "start": 313.8,
+  "end": 314.3
+ },
+ {
+  "word": "at",
+  "start": 314.3,
+  "end": 314.38
+ },
+ {
+  "word": "that",
+  "start": 314.38,
+  "end": 314.58
+ },
+ {
+  "word": "age",
+  "start": 314.58,
+  "end": 314.95
+ },
+ {
+  "word": "but",
+  "start": 314.95,
+  "end": 315.17
+ },
+ {
+  "word": "because",
+  "start": 315.17,
+  "end": 315.5
+ },
+ {
+  "word": "he",
+  "start": 315.5,
+  "end": 315.59
+ },
+ {
+  "word": "had",
+  "start": 315.59,
+  "end": 315.77
+ },
+ {
+  "word": "the",
+  "start": 315.77,
+  "end": 315.85
+ },
+ {
+  "word": "patience",
+  "start": 315.85,
+  "end": 316.45
+ },
+ {
+  "word": "to",
+  "start": 316.45,
+  "end": 316.55
+ },
+ {
+  "word": "let",
+  "start": 316.55,
+  "end": 316.76
+ },
+ {
+  "word": "time",
+  "start": 316.76,
+  "end": 317.2
+ },
+ {
+  "word": "do",
+  "start": 317.2,
+  "end": 317.36
+ },
+ {
+  "word": "its",
+  "start": 317.36,
+  "end": 317.47
+ },
+ {
+  "word": "work",
+  "start": 317.47,
+  "end": 317.83
+ },
+ {
+  "word": "Every",
+  "start": 318.41,
+  "end": 318.76
+ },
+ {
+  "word": "dollar",
+  "start": 318.76,
+  "end": 319.13
+ },
+ {
+  "word": "he",
+  "start": 319.13,
+  "end": 319.27
+ },
+ {
+  "word": "didn't",
+  "start": 319.27,
+  "end": 319.58
+ },
+ {
+  "word": "spend",
+  "start": 319.58,
+  "end": 319.93
+ },
+ {
+  "word": "on",
+  "start": 319.93,
+  "end": 320.05
+ },
+ {
+  "word": "a",
+  "start": 320.05,
+  "end": 320.09
+ },
+ {
+  "word": "mansion",
+  "start": 320.09,
+  "end": 320.65
+ },
+ {
+  "word": "was",
+  "start": 320.65,
+  "end": 320.86
+ },
+ {
+  "word": "a",
+  "start": 320.86,
+  "end": 320.91
+ },
+ {
+  "word": "dollar",
+  "start": 320.91,
+  "end": 321.37
+ },
+ {
+  "word": "that",
+  "start": 321.37,
+  "end": 321.52
+ },
+ {
+  "word": "kept",
+  "start": 321.52,
+  "end": 321.77
+ },
+ {
+  "word": "multiplying",
+  "start": 321.77,
+  "end": 322.52
+ },
+ {
+  "word": "for",
+  "start": 322.52,
+  "end": 322.68
+ },
+ {
+  "word": "decades",
+  "start": 322.68,
+  "end": 323.39
+ },
+ {
+  "word": "On",
+  "start": 323.91,
+  "end": 324.04
+ },
+ {
+  "word": "top",
+  "start": 324.04,
+  "end": 324.27
+ },
+ {
+  "word": "of",
+  "start": 324.27,
+  "end": 324.34
+ },
+ {
+  "word": "that",
+  "start": 324.34,
+  "end": 324.58
+ },
+ {
+  "word": "Buffett",
+  "start": 324.58,
+  "end": 325.15
+ },
+ {
+  "word": "didn't",
+  "start": 325.15,
+  "end": 325.48
+ },
+ {
+  "word": "need",
+  "start": 325.48,
+  "end": 325.69
+ },
+ {
+  "word": "a",
+  "start": 325.69,
+  "end": 325.74
+ },
+ {
+  "word": "bigger",
+  "start": 325.74,
+  "end": 326.12
+ },
+ {
+  "word": "house",
+  "start": 326.12,
+  "end": 326.51
+ },
+ {
+  "word": "to",
+  "start": 326.51,
+  "end": 326.6
+ },
+ {
+  "word": "feel",
+  "start": 326.6,
+  "end": 326.85
+ },
+ {
+  "word": "bigger",
+  "start": 326.85,
+  "end": 327.26
+ },
+ {
+  "word": "He",
+  "start": 327.66,
+  "end": 327.82
+ },
+ {
+  "word": "already",
+  "start": 327.82,
+  "end": 328.17
+ },
+ {
+  "word": "had",
+  "start": 328.17,
+  "end": 328.51
+ },
+ {
+  "word": "what",
+  "start": 328.51,
+  "end": 328.66
+ },
+ {
+  "word": "made",
+  "start": 328.66,
+  "end": 328.84
+ },
+ {
+  "word": "him",
+  "start": 328.84,
+  "end": 328.94
+ },
+ {
+  "word": "happy",
+  "start": 328.94,
+  "end": 329.38
+ },
+ {
+  "word": "a",
+  "start": 329.75,
+  "end": 329.81
+ },
+ {
+  "word": "family",
+  "start": 329.81,
+  "end": 330.29
+ },
+ {
+  "word": "that",
+  "start": 330.29,
+  "end": 330.4
+ },
+ {
+  "word": "grew",
+  "start": 330.4,
+  "end": 330.65
+ },
+ {
+  "word": "up",
+  "start": 330.65,
+  "end": 330.77
+ },
+ {
+  "word": "there",
+  "start": 330.77,
+  "end": 331.15
+ },
+ {
+  "word": "a",
+  "start": 331.29,
+  "end": 331.38
+ },
+ {
+  "word": "job",
+  "start": 331.38,
+  "end": 331.75
+ },
+ {
+  "word": "he",
+  "start": 331.75,
+  "end": 331.88
+ },
+ {
+  "word": "loved",
+  "start": 331.88,
+  "end": 332.38
+ },
+ {
+  "word": "a",
+  "start": 332.51,
+  "end": 332.59
+ },
+ {
+  "word": "friend",
+  "start": 332.59,
+  "end": 332.94
+ },
+ {
+  "word": "to",
+  "start": 332.94,
+  "end": 333.0
+ },
+ {
+  "word": "share",
+  "start": 333.0,
+  "end": 333.3
+ },
+ {
+  "word": "it",
+  "start": 333.3,
+  "end": 333.36
+ },
+ {
+  "word": "with",
+  "start": 333.36,
+  "end": 333.69
+ },
+ {
+  "word": "and",
+  "start": 333.92,
+  "end": 334.05
+ },
+ {
+  "word": "a",
+  "start": 334.05,
+  "end": 334.08
+ },
+ {
+  "word": "city",
+  "start": 334.08,
+  "end": 334.53
+ },
+ {
+  "word": "he",
+  "start": 334.53,
+  "end": 334.66
+ },
+ {
+  "word": "belonged",
+  "start": 334.66,
+  "end": 335.06
+ },
+ {
+  "word": "to",
+  "start": 335.06,
+  "end": 335.28
+ },
+ {
+  "word": "For",
+  "start": 335.87,
+  "end": 336.04
+ },
+ {
+  "word": "him",
+  "start": 336.04,
+  "end": 336.48
+ },
+ {
+  "word": "wealth",
+  "start": 336.64,
+  "end": 336.94
+ },
+ {
+  "word": "wasn't",
+  "start": 336.94,
+  "end": 337.3
+ },
+ {
+  "word": "what",
+  "start": 337.3,
+  "end": 337.44
+ },
+ {
+  "word": "he",
+  "start": 337.44,
+  "end": 337.54
+ },
+ {
+  "word": "could",
+  "start": 337.54,
+  "end": 337.67
+ },
+ {
+  "word": "show",
+  "start": 337.67,
+  "end": 338.16
+ },
+ {
+  "word": "It",
+  "start": 338.46,
+  "end": 338.54
+ },
+ {
+  "word": "was",
+  "start": 338.54,
+  "end": 338.76
+ },
+ {
+  "word": "everything",
+  "start": 338.76,
+  "end": 339.33
+ },
+ {
+  "word": "he",
+  "start": 339.33,
+  "end": 339.49
+ },
+ {
+  "word": "didn't",
+  "start": 339.49,
+  "end": 339.86
+ },
+ {
+  "word": "need",
+  "start": 339.86,
+  "end": 340.27
+ },
+ {
+  "word": "When",
+  "start": 340.85,
+  "end": 340.97
+ },
+ {
+  "word": "he",
+  "start": 340.97,
+  "end": 341.08
+ },
+ {
+  "word": "bought",
+  "start": 341.08,
+  "end": 341.33
+ },
+ {
+  "word": "that",
+  "start": 341.33,
+  "end": 341.52
+ },
+ {
+  "word": "house",
+  "start": 341.52,
+  "end": 341.93
+ },
+ {
+  "word": "Buffett",
+  "start": 341.93,
+  "end": 342.41
+ },
+ {
+  "word": "didn't",
+  "start": 342.41,
+  "end": 342.7
+ },
+ {
+  "word": "have",
+  "start": 342.7,
+  "end": 342.92
+ },
+ {
+  "word": "the",
+  "start": 342.92,
+  "end": 343.01
+ },
+ {
+  "word": "fortune",
+  "start": 343.01,
+  "end": 343.46
+ },
+ {
+  "word": "he",
+  "start": 343.46,
+  "end": 343.56
+ },
+ {
+  "word": "would",
+  "start": 343.56,
+  "end": 343.71
+ },
+ {
+  "word": "have",
+  "start": 343.71,
+  "end": 343.91
+ },
+ {
+  "word": "later",
+  "start": 343.91,
+  "end": 344.31
+ },
+ {
+  "word": "He",
+  "start": 344.83,
+  "end": 344.93
+ },
+ {
+  "word": "was",
+  "start": 344.93,
+  "end": 345.11
+ },
+ {
+  "word": "a",
+  "start": 345.11,
+  "end": 345.16
+ },
+ {
+  "word": "young",
+  "start": 345.16,
+  "end": 345.41
+ },
+ {
+  "word": "man",
+  "start": 345.41,
+  "end": 345.73
+ },
+ {
+  "word": "with",
+  "start": 345.73,
+  "end": 345.88
+ },
+ {
+  "word": "a",
+  "start": 345.88,
+  "end": 345.93
+ },
+ {
+  "word": "growing",
+  "start": 345.93,
+  "end": 346.39
+ },
+ {
+  "word": "family",
+  "start": 346.39,
+  "end": 346.99
+ },
+ {
+  "word": "who",
+  "start": 346.99,
+  "end": 347.11
+ },
+ {
+  "word": "bought",
+  "start": 347.11,
+  "end": 347.35
+ },
+ {
+  "word": "a",
+  "start": 347.35,
+  "end": 347.38
+ },
+ {
+  "word": "house",
+  "start": 347.38,
+  "end": 347.76
+ },
+ {
+  "word": "that",
+  "start": 347.76,
+  "end": 347.9
+ },
+ {
+  "word": "fit",
+  "start": 347.9,
+  "end": 348.17
+ },
+ {
+  "word": "his",
+  "start": 348.17,
+  "end": 348.37
+ },
+ {
+  "word": "life",
+  "start": 348.37,
+  "end": 348.76
+ },
+ {
+  "word": "And",
+  "start": 349.29,
+  "end": 349.42
+ },
+ {
+  "word": "when",
+  "start": 349.42,
+  "end": 349.52
+ },
+ {
+  "word": "he",
+  "start": 349.52,
+  "end": 349.62
+ },
+ {
+  "word": "became",
+  "start": 349.62,
+  "end": 349.97
+ },
+ {
+  "word": "a",
+  "start": 349.97,
+  "end": 350.01
+ },
+ {
+  "word": "billionaire",
+  "start": 350.01,
+  "end": 350.7
+ },
+ {
+  "word": "he",
+  "start": 350.88,
+  "end": 350.99
+ },
+ {
+  "word": "simply",
+  "start": 350.99,
+  "end": 351.34
+ },
+ {
+  "word": "saw",
+  "start": 351.34,
+  "end": 351.58
+ },
+ {
+  "word": "no",
+  "start": 351.58,
+  "end": 351.89
+ },
+ {
+  "word": "reason",
+  "start": 351.89,
+  "end": 352.3
+ },
+ {
+  "word": "to",
+  "start": 352.3,
+  "end": 352.4
+ },
+ {
+  "word": "change",
+  "start": 352.4,
+  "end": 352.78
+ },
+ {
+  "word": "something",
+  "start": 352.78,
+  "end": 353.16
+ },
+ {
+  "word": "that",
+  "start": 353.16,
+  "end": 353.31
+ },
+ {
+  "word": "already",
+  "start": 353.31,
+  "end": 353.67
+ },
+ {
+  "word": "worked",
+  "start": 353.67,
+  "end": 354.11
+ },
+ {
+  "word": "It",
+  "start": 354.65,
+  "end": 354.74
+ },
+ {
+  "word": "wasn't",
+  "start": 354.74,
+  "end": 355.05
+ },
+ {
+  "word": "a",
+  "start": 355.05,
+  "end": 355.09
+ },
+ {
+  "word": "pose",
+  "start": 355.09,
+  "end": 355.68
+ },
+ {
+  "word": "or",
+  "start": 355.68,
+  "end": 355.82
+ },
+ {
+  "word": "an",
+  "start": 355.82,
+  "end": 355.9
+ },
+ {
+  "word": "image",
+  "start": 355.9,
+  "end": 356.24
+ },
+ {
+  "word": "strategy",
+  "start": 356.24,
+  "end": 356.87
+ },
+ {
+  "word": "it",
+  "start": 357.11,
+  "end": 357.18
+ },
+ {
+  "word": "was",
+  "start": 357.18,
+  "end": 357.38
+ },
+ {
+  "word": "consistency",
+  "start": 357.38,
+  "end": 358.31
+ },
+ {
+  "word": "And",
+  "start": 358.88,
+  "end": 359.01
+ },
+ {
+  "word": "maybe",
+  "start": 359.01,
+  "end": 359.33
+ },
+ {
+  "word": "that's",
+  "start": 359.33,
+  "end": 359.67
+ },
+ {
+  "word": "the",
+  "start": 359.67,
+  "end": 359.75
+ },
+ {
+  "word": "lesson",
+  "start": 359.75,
+  "end": 360.09
+ },
+ {
+  "word": "he",
+  "start": 360.09,
+  "end": 360.22
+ },
+ {
+  "word": "leaves",
+  "start": 360.22,
+  "end": 360.54
+ },
+ {
+  "word": "us",
+  "start": 360.54,
+  "end": 360.79
+ },
+ {
+  "word": "We",
+  "start": 361.34,
+  "end": 361.5
+ },
+ {
+  "word": "live",
+  "start": 361.5,
+  "end": 361.68
+ },
+ {
+  "word": "in",
+  "start": 361.68,
+  "end": 361.75
+ },
+ {
+  "word": "a",
+  "start": 361.75,
+  "end": 361.79
+ },
+ {
+  "word": "world",
+  "start": 361.79,
+  "end": 362.17
+ },
+ {
+  "word": "where",
+  "start": 362.17,
+  "end": 362.45
+ },
+ {
+  "word": "everything",
+  "start": 362.45,
+  "end": 362.97
+ },
+ {
+  "word": "pushes",
+  "start": 362.97,
+  "end": 363.43
+ },
+ {
+  "word": "us",
+  "start": 363.43,
+  "end": 363.59
+ },
+ {
+  "word": "to",
+  "start": 363.59,
+  "end": 363.69
+ },
+ {
+  "word": "prove",
+  "start": 363.69,
+  "end": 364.16
+ },
+ {
+  "word": "that",
+  "start": 364.16,
+  "end": 364.27
+ },
+ {
+  "word": "we",
+  "start": 364.27,
+  "end": 364.4
+ },
+ {
+  "word": "have",
+  "start": 364.4,
+  "end": 364.67
+ },
+ {
+  "word": "more",
+  "start": 364.67,
+  "end": 365.09
+ },
+ {
+  "word": "a",
+  "start": 365.51,
+  "end": 365.57
+ },
+ {
+  "word": "newer",
+  "start": 365.57,
+  "end": 365.86
+ },
+ {
+  "word": "car",
+  "start": 365.86,
+  "end": 366.43
+ },
+ {
+  "word": "a",
+  "start": 366.55,
+  "end": 366.62
+ },
+ {
+  "word": "bigger",
+  "start": 366.62,
+  "end": 366.9
+ },
+ {
+  "word": "house",
+  "start": 366.9,
+  "end": 367.4
+ },
+ {
+  "word": "a",
+  "start": 367.61,
+  "end": 367.66
+ },
+ {
+  "word": "more",
+  "start": 367.66,
+  "end": 367.86
+ },
+ {
+  "word": "expensive",
+  "start": 367.86,
+  "end": 368.35
+ },
+ {
+  "word": "phone",
+  "start": 368.35,
+  "end": 368.75
+ },
+ {
+  "word": "And",
+  "start": 369.3,
+  "end": 369.4
+ },
+ {
+  "word": "very",
+  "start": 369.4,
+  "end": 369.69
+ },
+ {
+  "word": "often",
+  "start": 369.69,
+  "end": 370.11
+ },
+ {
+  "word": "the",
+  "start": 370.11,
+  "end": 370.32
+ },
+ {
+  "word": "things",
+  "start": 370.32,
+  "end": 370.66
+ },
+ {
+  "word": "we",
+  "start": 370.66,
+  "end": 370.8
+ },
+ {
+  "word": "buy",
+  "start": 370.8,
+  "end": 371.06
+ },
+ {
+  "word": "to",
+  "start": 371.06,
+  "end": 371.15
+ },
+ {
+  "word": "feel",
+  "start": 371.15,
+  "end": 371.4
+ },
+ {
+  "word": "free",
+  "start": 371.4,
+  "end": 371.98
+ },
+ {
+  "word": "end",
+  "start": 371.98,
+  "end": 372.17
+ },
+ {
+  "word": "up",
+  "start": 372.17,
+  "end": 372.29
+ },
+ {
+  "word": "being",
+  "start": 372.29,
+  "end": 372.55
+ },
+ {
+  "word": "exactly",
+  "start": 372.55,
+  "end": 373.23
+ },
+ {
+  "word": "what",
+  "start": 373.23,
+  "end": 373.4
+ },
+ {
+  "word": "forces",
+  "start": 373.4,
+  "end": 373.93
+ },
+ {
+  "word": "us",
+  "start": 373.93,
+  "end": 374.09
+ },
+ {
+  "word": "to",
+  "start": 374.09,
+  "end": 374.18
+ },
+ {
+  "word": "keep",
+  "start": 374.18,
+  "end": 374.49
+ },
+ {
+  "word": "working",
+  "start": 374.49,
+  "end": 374.87
+ },
+ {
+  "word": "to",
+  "start": 374.87,
+  "end": 374.94
+ },
+ {
+  "word": "pay",
+  "start": 374.94,
+  "end": 375.16
+ },
+ {
+  "word": "for",
+  "start": 375.16,
+  "end": 375.38
+ },
+ {
+  "word": "them",
+  "start": 375.38,
+  "end": 375.57
+ },
+ {
+  "word": "Maybe",
+  "start": 376.14,
+  "end": 376.38
+ },
+ {
+  "word": "the",
+  "start": 376.38,
+  "end": 376.47
+ },
+ {
+  "word": "question",
+  "start": 376.47,
+  "end": 376.94
+ },
+ {
+  "word": "isn't",
+  "start": 376.94,
+  "end": 377.23
+ },
+ {
+  "word": "why",
+  "start": 377.23,
+  "end": 377.61
+ },
+ {
+  "word": "Warren",
+  "start": 377.61,
+  "end": 378.02
+ },
+ {
+  "word": "Buffett",
+  "start": 378.02,
+  "end": 378.35
+ },
+ {
+  "word": "never",
+  "start": 378.35,
+  "end": 378.6
+ },
+ {
+  "word": "moved",
+  "start": 378.6,
+  "end": 379.17
+ },
+ {
+  "word": "but",
+  "start": 379.17,
+  "end": 379.46
+ },
+ {
+  "word": "why",
+  "start": 379.46,
+  "end": 379.71
+ },
+ {
+  "word": "we",
+  "start": 379.71,
+  "end": 379.87
+ },
+ {
+  "word": "feel",
+  "start": 379.87,
+  "end": 380.16
+ },
+ {
+  "word": "like",
+  "start": 380.16,
+  "end": 380.34
+ },
+ {
+  "word": "we",
+  "start": 380.34,
+  "end": 380.46
+ },
+ {
+  "word": "need",
+  "start": 380.46,
+  "end": 380.79
+ },
+ {
+  "word": "to",
+  "start": 380.79,
+  "end": 381.07
+ },
+ {
+  "word": "So",
+  "start": 381.66,
+  "end": 381.92
+ },
+ {
+  "word": "tell",
+  "start": 381.92,
+  "end": 382.16
+ },
+ {
+  "word": "me",
+  "start": 382.16,
+  "end": 382.25
+ },
+ {
+  "word": "in",
+  "start": 382.25,
+  "end": 382.33
+ },
+ {
+  "word": "the",
+  "start": 382.33,
+  "end": 382.41
+ },
+ {
+  "word": "comments",
+  "start": 382.41,
+  "end": 382.98
+ },
+ {
+  "word": "if",
+  "start": 383.28,
+  "end": 383.4
+ },
+ {
+  "word": "you",
+  "start": 383.4,
+  "end": 383.58
+ },
+ {
+  "word": "had",
+  "start": 383.58,
+  "end": 383.8
+ },
+ {
+  "word": "billions",
+  "start": 383.8,
+  "end": 384.35
+ },
+ {
+  "word": "of",
+  "start": 384.35,
+  "end": 384.43
+ },
+ {
+  "word": "dollars",
+  "start": 384.43,
+  "end": 385.03
+ },
+ {
+  "word": "would",
+  "start": 385.17,
+  "end": 385.33
+ },
+ {
+  "word": "you",
+  "start": 385.33,
+  "end": 385.46
+ },
+ {
+  "word": "stay",
+  "start": 385.46,
+  "end": 385.75
+ },
+ {
+  "word": "in",
+  "start": 385.75,
+  "end": 385.82
+ },
+ {
+  "word": "your",
+  "start": 385.82,
+  "end": 385.95
+ },
+ {
+  "word": "house",
+  "start": 385.95,
+  "end": 386.4
+ },
+ {
+  "word": "or",
+  "start": 386.76,
+  "end": 386.96
+ },
+ {
+  "word": "move",
+  "start": 386.96,
+  "end": 387.21
+ },
+ {
+  "word": "into",
+  "start": 387.21,
+  "end": 387.44
+ },
+ {
+  "word": "a",
+  "start": 387.44,
+  "end": 387.49
+ },
+ {
+  "word": "mansion",
+  "start": 387.49,
+  "end": 387.92
+ },
+ {
+  "word": "And",
+  "start": 388.49,
+  "end": 388.6
+ },
+ {
+  "word": "if",
+  "start": 388.6,
+  "end": 388.7
+ },
+ {
+  "word": "this",
+  "start": 388.7,
+  "end": 388.89
+ },
+ {
+  "word": "story",
+  "start": 388.89,
+  "end": 389.19
+ },
+ {
+  "word": "got",
+  "start": 389.19,
+  "end": 389.37
+ },
+ {
+  "word": "you",
+  "start": 389.37,
+  "end": 389.48
+ },
+ {
+  "word": "thinking",
+  "start": 389.48,
+  "end": 390.02
+ },
+ {
+  "word": "subscribe",
+  "start": 390.14,
+  "end": 390.86
+ },
+ {
+  "word": "because",
+  "start": 391.09,
+  "end": 391.41
+ },
+ {
+  "word": "here",
+  "start": 391.41,
+  "end": 391.65
+ },
+ {
+  "word": "we",
+  "start": 391.65,
+  "end": 391.81
+ },
+ {
+  "word": "keep",
+  "start": 391.81,
+  "end": 392.07
+ },
+ {
+  "word": "telling",
+  "start": 392.07,
+  "end": 392.4
+ },
+ {
+  "word": "the",
+  "start": 392.4,
+  "end": 392.46
+ },
+ {
+  "word": "stories",
+  "start": 392.46,
+  "end": 392.94
+ },
+ {
+  "word": "behind",
+  "start": 392.94,
+  "end": 393.37
+ },
+ {
+  "word": "the",
+  "start": 393.37,
+  "end": 393.44
+ },
+ {
+  "word": "people",
+  "start": 393.44,
+  "end": 393.83
+ },
+ {
+  "word": "who",
+  "start": 393.83,
+  "end": 393.97
+ },
+ {
+  "word": "changed",
+  "start": 393.97,
+  "end": 394.44
+ },
+ {
+  "word": "the",
+  "start": 394.44,
+  "end": 394.51
+ },
+ {
+  "word": "world",
+  "start": 394.51,
+  "end": 395.08
+ }
+]

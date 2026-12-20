@@ -1,0 +1,492 @@
+{
+ "duration": 131.34,
+ "cues": [
+  {
+   "t": 0.0,
+   "name": "roomtone",
+   "gain": -34,
+   "loop": true
+  },
+  {
+   "t": 0.244,
+   "name": "pop",
+   "gain": -22,
+   "pan": 0
+  },
+  {
+   "t": 4.415,
+   "name": "boom",
+   "gain": -14,
+   "pan": 0
+  },
+  {
+   "t": 6.563,
+   "name": "thud",
+   "gain": -17,
+   "pan": 0
+  },
+  {
+   "t": 6.677,
+   "name": "marker",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 7.685,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 7.932,
+   "name": "pop",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 10.586,
+   "name": "thud",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 10.758,
+   "name": "whoosh",
+   "gain": -24,
+   "pan": 0
+  },
+  {
+   "t": 11.702,
+   "name": "thud",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 11.748,
+   "name": "whoosh",
+   "gain": -24,
+   "pan": 0
+  },
+  {
+   "t": 12.443,
+   "name": "thud",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 12.746,
+   "name": "whoosh",
+   "gain": -24,
+   "pan": 0
+  },
+  {
+   "t": 13.565,
+   "name": "thud",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 13.613,
+   "name": "whoosh",
+   "gain": -24,
+   "pan": 0
+  },
+  {
+   "t": 14.516,
+   "name": "thud",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 14.609,
+   "name": "whoosh",
+   "gain": -24,
+   "pan": 0
+  },
+  {
+   "t": 15.583,
+   "name": "thud",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 15.597,
+   "name": "whoosh",
+   "gain": -24,
+   "pan": 0
+  },
+  {
+   "t": 18.075,
+   "name": "womp",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 19.895,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 20.159,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 23.74,
+   "name": "swoosh_up",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 25.183,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 28.28,
+   "name": "swoosh_up",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 28.798,
+   "name": "boom",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 32.681,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 36.131,
+   "name": "powerup",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 36.131,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 39.279,
+   "name": "powerup",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 39.279,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 42.47,
+   "name": "powerup",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 42.47,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 45.602,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 47.692,
+   "name": "thud",
+   "gain": -16,
+   "pan": 0
+  },
+  {
+   "t": 47.717,
+   "name": "marker",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 52.884,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 53.902,
+   "name": "swoosh_up",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 57.613,
+   "name": "boom",
+   "gain": -13,
+   "pan": 0
+  },
+  {
+   "t": 58.547,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 62.958,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 66.21,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 69.832,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 73.604,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 77.736,
+   "name": "marker",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 78.858,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 82.712,
+   "name": "pop",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 82.931,
+   "name": "boom",
+   "gain": -14,
+   "pan": 0
+  },
+  {
+   "t": 85.593,
+   "name": "pop",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 86.313,
+   "name": "error",
+   "gain": -18,
+   "pan": 0
+  },
+  {
+   "t": 86.807,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 87.162,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 87.651,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 88.311,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 88.784,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 90.455,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 91.407,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 92.283,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 92.907,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 93.761,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 95.129,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 95.691,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 96.596,
+   "name": "pop",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 96.596,
+   "name": "sparkle",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 97.459,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 97.669,
+   "name": "whoosh",
+   "gain": -22,
+   "pan": 0
+  },
+  {
+   "t": 101.161,
+   "name": "powerup",
+   "gain": -19,
+   "pan": 0
+  },
+  {
+   "t": 103.017,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 105.757,
+   "name": "whoosh",
+   "gain": -17,
+   "pan": 0.5
+  },
+  {
+   "t": 107.334,
+   "name": "sparkle",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 111.06,
+   "name": "whip",
+   "gain": -15,
+   "pan": 0
+  },
+  {
+   "t": 111.991,
+   "name": "blip",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 112.045,
+   "name": "blip",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 112.229,
+   "name": "blip",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 112.579,
+   "name": "pop",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 112.667,
+   "name": "blip",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 113.026,
+   "name": "blip",
+   "gain": -23,
+   "pan": 0
+  },
+  {
+   "t": 114.951,
+   "name": "pop",
+   "gain": -20,
+   "pan": 0
+  },
+  {
+   "t": 116.637,
+   "name": "sparkle",
+   "gain": -21,
+   "pan": 0
+  },
+  {
+   "t": 118.167,
+   "name": "swoosh_up",
+   "gain": -17,
+   "pan": 0
+  },
+  {
+   "t": 118.5,
+   "name": "swoosh_up",
+   "gain": -24,
+   "pan": 0
+  }
+ ],
+ "ticks": []
+}

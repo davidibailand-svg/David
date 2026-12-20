@@ -1,0 +1,103 @@
+   0.00-   2.88  So far, we've talked about personalizing objects.
+   3.24-   8.92  Now we're changing gears, because the next group of machines works with something people consum
+   9.26-   9.74  food.
+  10.39-  15.25  And here, a factor shows up that didn't exist in the previous group, which is permits.
+  15.72-  20.98  Every state has what are called cottage food laws, which allow certain foods made at home to be
+  20.98-  26.32  but usually only the ones that don't need refrigeration, like baked goods, candy, or jams.
+  26.67-  34.11  Each state has its own rules, sales limits, and labeling requirements, so it's a part of the bu
+  34.86-  35.78  Number eleven:
+  36.01-  37.47  the cotton candy machine.
+  37.92-  40.51  It has one of the most ironic stories on this list:
+  40.80-  42.86  it was co-invented by a dentist.
+  43.23-  48.46  In eighteen ninety-seven, William Morrison, a dentist from Nashville, and candy maker John C.
+  48.46-  53.89  Wharton created an electric machine that spun melted sugar through a head full of tiny holes.
+  54.21-  58.63  As it came out, the sugar cooled in the air and formed incredibly thin threads.
+  58.97-  61.11  They introduced it at the nineteen-oh-four St.
+  61.11-  65.35  Louis World's Fair under the name "fairy floss," at twenty-five cents a box
+  65.54-  67.43  about half the price of admission to the fair
+  67.73-  72.95  and according to the most widely cited records, they sold around sixty-eight thousand boxes.
+  73.34-  75.45  The principle is exactly the same today.
+  75.74-  82.24  A commercial-style machine costs between one hundred and two hundred fifty dollars, and a servi
+  82.60-  84.98  That's what makes it attractive at parties and fairs:
+  85.21-  90.87  the main ingredient is almost free, and what people are really paying for is the show of watchi
+  91.65-  92.46  Number twelve:
+  92.71-  94.14  the shaved ice machine.
+  94.57-  99.11  It's similar in terms of cost, because the main ingredient is frozen water and a bit of syrup
+  99.32- 104.45  so between ice, syrup, and cup, the cost per serving usually stays under fifty cents.
+ 104.78- 110.70  Countertop machines cost between sixty and one hundred fifty dollars, and what defines the qual
+ 110.99- 115.09  a blade that shaves the block into fine, fluffy flakes, not chunks.
+ 115.44- 118.01  But this business has a partner nobody controls:
+ 118.26- 118.90  the weather.
+ 119.25- 122.61  In the summer months, and at outdoor events, it sells very well
+ 122.88- 126.40  and on a cold or rainy weekend, it might sell almost nothing.
+ 126.62- 137.20  That's why people in the shaved ice business usually pair it with another product, or focus on 
+ 138.55- 139.67  Number thirteen:
+ 139.96- 141.15  the popcorn machine.
+ 141.67- 147.05  If you saw our video on how movie theaters make money, you already know why this machine is on 
+ 147.42- 151.49  Popcorn is one of the highest-margin products in the entire food industry:
+ 151.92- 158.25  a handful of kernels, a little oil and salt cost pennies, and at a theater, they sell for sever
+ 158.69- 160.98  That same logic applies to a small machine.
+ 161.46- 163.42  And the machine has its own history.
+ 163.85- 178.76  In eighteen ninety-three, at the World's Columbian Exposition in Chicago, Charles Cretors showe
+ 179.21- 188.04  Today, a cart-style machine with an eight-ounce kettle costs between eighty and one hundred fif
+ 188.47- 191.30  the smell and the show do a big part of the selling.
+ 192.29- 193.34  Number fourteen:
+ 193.62- 195.03  the bubble waffle maker.
+ 195.50- 198.14  The bubble waffle comes from the streets of Hong Kong.
+ 198.59- 199.95  The "gai daan jai"
+ 200.15- 202.40  which roughly translates to "little eggs"
+ 202.68- 212.60  appeared, according to the best-known stories, around the nineteen-fifties, and one of the most
+ 213.04- 219.59  They cooked the batter in bubble-shaped iron molds over charcoal, and it became one of the city
+ 220.10- 223.34  Decades later, it took off in other countries for a different reason:
+ 223.73- 225.16  it looks great in a photo.
+ 225.61- 237.11  Rolled into a cone and filled with ice cream, fruit, or chocolate, it's a product people photog
+ 237.57- 243.80  The waffle maker costs between sixty and one hundred fifty dollars, and the batter per serving 
+ 244.85- 245.88  Number fifteen:
+ 246.17- 247.46  the mini donut machine.
+ 248.02- 257.76  It drops rings of batter straight into hot oil, flips them, and pushes them out golden, which m
+ 257.97- 266.19  Manual countertop versions start around one hundred to two hundred dollars, and automatic ones,
+ 266.59- 269.81  Here, the cost almost nobody mentions is the oil.
+ 270.17- 277.29  A fryer needs quite a lot of oil to run, and that oil breaks down with use, changes flavor, and
+ 277.67- 286.46  That expense, which doesn't show up in the "flour plus sugar" math, is one of the reasons real-
+ 286.83- 287.72  Number sixteen:
+ 288.15- 288.94  the crepe maker.
+ 289.35- 297.40  It's a cast-iron disc that holds an even temperature, and with a wooden spreader you lay down a
+ 297.73- 307.78  Commercial versions cost between one hundred and two hundred dollars, and the cost of flour, eg
+ 308.13- 310.59  The interesting part here is the production ceiling.
+ 310.93- 319.90  Between spreading the batter, filling it, folding it, and serving it, a single vendor with one 
+ 320.27- 324.87  That means revenue has a very clear physical limit, no matter how long the line is
+ 325.20- 329.47  which is why busy stands end up adding a second crepe maker, and a second person.
+ 329.81- 330.74  Number seventeen:
+ 331.20- 332.34  the food dehydrator.
+ 332.72- 337.62  It looks like a boring machine, but it has some of the most misleading math on the whole list.
+ 337.95- 341.34  It works by moving warm air at a low temperature for hours
+ 341.59- 343.38  eight to twelve hours for many fruits
+ 343.68- 345.96  to pull out the water without cooking the food.
+ 346.31- 349.56  And since fruit is mostly water, the yield is very low:
+ 349.94- 356.47  according to reference tables, a pound of fresh apples or mango ends up as only about two and a
+ 356.81- 363.94  So when someone says dried fruit sells for a lot per pound, the right comparison isn't against 
+ 364.31- 369.06  it's six or seven pounds, plus the electricity for many hours of running the machine.
+ 369.44- 372.04  In exchange, the product has a real advantage:
+ 372.37- 376.30  it lasts for months in a well-sealed bag, and doesn't need refrigeration.
+ 376.65- 379.98  Tray dehydrators cost between seventy and two hundred dollars.
+ 380.35- 381.18  Number eighteen:
+ 381.69- 383.74  vacuum sealers and impulse sealers.
+ 384.15- 389.57  The sealer is another one of those machines that doesn't produce anything, but changes what a p
+ 389.70- 390.99  There are two main types.
+ 391.35- 398.23  An impulse sealer has a bar that heats up for just an instant, melts the plastic, and closes th
+ 398.56- 400.89  it costs between thirty and sixty dollars.
+ 401.25- 406.76  A vacuum sealer also pulls the air out before sealing, and costs roughly fifty to one hundred f
+ 407.06- 409.16  Removing the air has a direct effect:
+ 409.50- 415.04  less oxygen means many foods take longer to oxidize or go stale, which extends their shelf life
+ 415.41- 428.42  For a small producer of coffee, nuts, or snacks, the difference between a product that lasts a 
+ 429.03- 429.92  Number nineteen:
+ 430.28- 431.62  the edible ink printer.
+ 432.04- 439.52  It works like any inkjet printer, except its cartridges contain food-safe coloring, and instead
+ 439.87- 443.28  The image is placed on top of the cake and blends into the icing.
+ 443.60- 449.06  Bundles that include the printer, ink, and sheets cost roughly three hundred to five hundred do
+ 449.50- 452.78  And here, the business has the same trap as home printers:
+ 453.11- 455.32  the expense is in what gets used up.
+ 455.63- 462.74  Each frosting sheet costs between one and two dollars, and edible ink cartridges can cost twent
+ 463.04- 471.56  Based on calculations bakers have shared in industry forums, between ink and sheet, each printe
+ 471.90- 480.47  That's still small compared to what people pay for a photo cake, but it explains why this machi
+ 480.71- 484.69  because the ink can also dry out if the printer sits unused for too long.

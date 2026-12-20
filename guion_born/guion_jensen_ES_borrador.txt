@@ -1,0 +1,114 @@
+¿Y SI HUBIERAS NACIDO COMO JENSEN HUANG? | NVIDIA
+Guion en español (Latinoamérica) — borrador para revisión (2026-12-07)
+Formato: biografía en segunda persona, capítulos por etapa, contador de EDAD en pantalla. Duración estimada: 16–17 min.
+
+[APERTURA — EN FRÍO]
+Si hubieras nacido como Jensen Huang, a los nueve años limpiarías baños en un internado de Kentucky al que llegaste por error. A los quince lavarías platos en un Denny's. A los treinta fundarías una empresa en la mesa de otro Denny's, la verías quedarse con seis meses de vida, y décadas después dirigirías la primera compañía de la historia en valer cinco billones de dólares. Y todo empieza con un diccionario y diez palabras al día.
+
+Pero ahora mismo eres un bebé en Tainan, en el sur de Taiwán. Sin chips, sin empresa y sin saber todavía una sola palabra de inglés.
+
+[PRÓLOGO · TAINAN] — EDAD 0
+Naces el 17 de febrero de 1963 y te llaman Jen-Hsun. Tu padre es ingeniero químico y tu madre es maestra. Es una familia de clase media que, como tantas en el Taiwán de esa época, mide el futuro de sus hijos en libros, exámenes y disciplina.
+
+El Taiwán donde naces todavía no es la potencia tecnológica que conocemos hoy. Las computadoras personales no existen, y la empresa que con los años va a fabricar los chips más avanzados del mundo, TSMC, ni siquiera se ha fundado; eso va a pasar hasta 1987. Pero guarda ese nombre, porque muchos años después esa empresa taiwanesa va a fabricar los chips que tú diseñes. El niño que nace en Tainan va a terminar conectado con su isla de una forma que nadie puede imaginar en 1963.
+
+Durante tus primeros años, tu mundo es pequeño: tu casa, tus padres y tu hermano mayor, que va a ser tu compañero en casi todo lo que viene. Y lo que viene es mucho, porque tus padres ya están pensando en algo bastante más grande que Tainan.
+
+[CAPÍTULO I · TAILANDIA] — EDAD 5
+Cuando tienes unos cinco años, la familia se muda a Tailandia por el trabajo de tu padre. Otro país, otro idioma y otra comida, y tú todavía eres demasiado pequeño para entender por qué cambiaron de casa.
+
+Lo que sí entiendes es la rutina que tu madre inventa en casa. Ella no habla inglés, pero tiene un diccionario y una idea fija: que tú y tu hermano lo aprendan, porque está convencida de que su futuro va a estar en Estados Unidos. Así que cada día abre el diccionario, escoge diez palabras al azar y les pide que las deletreen y expliquen qué significan. Diez palabras, todos los días, enseñadas por una mujer que no podría sostener una conversación en ese idioma.
+
+Lo interesante es lo que esa rutina te enseña sin que te des cuenta: que algo que parece imposible se puede partir en pedazos pequeños y atacar uno por uno. Años después vas a contar esta historia en entrevistas, y vas a decir que la pregunta que mejor resume tu forma de pensar, y la de la empresa que vas a construir, es muy sencilla: "¿qué tan difícil puede ser?". Recuerda esas diez palabras al día.
+
+Pero la Tailandia de esos años no es un lugar tranquilo. La región vive la tensión de la guerra de Vietnam y el país pasa por una etapa de inestabilidad política, y tus padres toman una decisión que va a cambiar tu vida: mandar a sus dos hijos a Estados Unidos, solos, mientras ellos se quedan para juntar el dinero y los papeles necesarios para alcanzarlos después.
+
+[CAPÍTULO II · KENTUCKY] — EDAD 9
+Tienes nueve años cuando aterrizas en Estados Unidos con tu hermano. El plan es vivir con un tío en Tacoma, en el estado de Washington, pero tu tío tiene otra idea: buscarles un internado. Encuentra uno en el campo de Kentucky, en un pueblo diminuto llamado Oneida, y lo elige pensando que es una escuela prestigiosa.
+
+No lo es. El Oneida Baptist Institute es una escuela religiosa que, en esos años, recibe a muchos chicos con problemas de conducta; en la práctica, para ti es lo más parecido a un reformatorio. Tú eres el más pequeño, casi no hablas inglés y tu compañero de cuarto tiene diecisiete años. Según lo has contado tú mismo, es el chico más rudo de toda la escuela.
+
+Y aun así, ahí pasa algo curioso. Según se ha contado muchas veces, tu compañero de cuarto no sabe leer bien, así que tú le ayudas con la lectura, y a cambio él te enseña a hacer ejercicio con pesas. El niño de nueve años y el chico de diecisiete terminan haciendo un trato que les sirve a los dos.
+
+Mientras tanto, cada estudiante tiene una tarea, y a ti te toca limpiar los baños de la escuela todos los días. Tu hermano, que es mayor, va a otra escuela cercana y trabaja en una granja de tabaco. Son años duros para dos niños que están solos en un país que no conocen.
+
+Pero aquí viene lo que casi nadie espera. Décadas después, cuando te pregunten por esa etapa, vas a decir que te encantó estar ahí, y que ese lugar te hizo más fuerte. Frente a un auditorio lleno de estudiantes, vas a bromear con que has limpiado más baños que todos ellos juntos. Y cuando ya seas multimillonario, vas a donar dos millones de dólares a esa misma escuela para construir un edificio nuevo, que va a llevar tu apellido: Huang Hall. Recuerda esos baños.
+
+Unos dos años después de tu llegada, tus padres por fin consiguen venir a Estados Unidos. Se dan cuenta de dónde han estado viviendo sus hijos y los sacan de Oneida. Esta vez, la familia se queda junta.
+
+[CAPÍTULO III · OREGON] — EDAD 15
+La familia se instala en Oregon, en las afueras de Portland. Ahí entras a la preparatoria Aloha, y te va tan bien en la escuela que te adelantan dos grados. Vas a terminar la preparatoria a los dieciséis, antes que el resto de tu generación.
+
+A los quince consigues tu primer trabajo: en un Denny's, esa cadena de restaurantes familiares que abre a cualquier hora. Empiezas lavando platos, luego te pasan a recoger mesas y después a mesero. Es un trabajo de turnos largos, clientes con prisa y platos que nunca dejan de llegar.
+
+Años después vas a decir que ese trabajo te enseñó cosas que ninguna universidad te dio: a no sentirte por encima de ninguna tarea, a mantener la calma cuando todo se llena al mismo tiempo, y a hablar con desconocidos aunque seas tímido. Para alguien que va a pasar la mitad de su vida convenciendo a clientes, inversionistas y empleados, no es un detalle menor. Recuerda el Denny's, porque vas a volver a uno en el momento más importante de tu vida.
+
+[CAPÍTULO IV · EL INGENIERO] — EDAD 17
+Pasan los años, y el niño que llegó a Kentucky sin hablar inglés ya no existe. Ahora entras a la Universidad Estatal de Oregon a estudiar ingeniería eléctrica. En tu primer año, en el laboratorio de fundamentos, te toca una compañera llamada Lori Mills. Cinco años después, se casan, y con el tiempo tienen dos hijos.
+
+Te gradúas en 1984 y te vas al lugar donde están pasando las cosas: Silicon Valley, en California. Primero trabajas diseñando microprocesadores en AMD, y después pasas a LSI Logic, una empresa de chips donde vas subiendo hasta dirigir un área de diseño. Ahí aprendes algo que casi ningún ingeniero joven ve de cerca: cómo se vende un chip, cómo se habla con un cliente y cómo se convierte una idea técnica en un negocio.
+
+Mientras tanto, estudias una maestría en ingeniería eléctrica en Stanford, de noche y a ratos, entre el trabajo y la familia. Te toma ocho años terminarla, y te titulas en 1992.
+
+Tienes casi treinta años, un buen sueldo, una familia y un futuro estable. Y estás a punto de cambiarlo todo por una idea que, en ese momento, a mucha gente le parece un mercado de juguete: los chips para videojuegos.
+
+[PAUSA — CTA]
+Una pausa rápida. Si te está gustando este formato de vivir la vida de alguien desde que nace, escríbeme en los comentarios a qué CEO o fundador quieres que hagamos nacer en el próximo video. El nombre con más likes es el siguiente. Y si quieres que sigan llegando estas historias, suscríbete; es lo que más nos ayuda a seguir haciéndolas.
+
+[CAPÍTULO V · LA MESA DEL DENNY'S] — EDAD 30
+1993. ¿Recuerdas el Denny's donde lavabas platos? Ahora estás sentado en otro, pero esta vez como cliente. Te reúnes con dos ingenieros, Chris Malachowsky y Curtis Priem, en un Denny's del este de San José. Ahí, entre cafés y platos de desayuno, hablan durante horas de una apuesta: que las computadoras personales van a necesitar un chip dedicado solo a los gráficos, y que los videojuegos en 3D van a ser la puerta de entrada a ese mercado.
+
+En ese momento, los gráficos de una computadora los hace casi todos el procesador principal, y hacerlo bien es lentísimo. Tu idea es que un chip especializado puede hacer ese trabajo muchísimo más rápido. Y los videojuegos son el cliente perfecto para empezar, porque los jugadores siempre quieren más realismo y están dispuestos a pagar por él.
+
+El 5 de abril de 1993 fundan la empresa. Según se ha reportado, arrancan con unos cuarenta mil dólares de su propio dinero, y después consiguen el apoyo de inversionistas de capital de riesgo como Sequoia. Al principio sus archivos llevan las letras NV, de "next version", y de ahí sale el nombre final, que suena parecido a "invidia", la palabra en latín para la envidia. NVIDIA. Y tú, a los treinta años, te conviertes en su director general.
+
+El problema es que no son los únicos con esa idea. En esos años aparecen decenas de empresas que quieren fabricar chips de gráficos, y casi todas van a desaparecer. Treinta años después, ese Denny's va a tener una placa en la mesa donde todo empezó. Pero en 1993 nadie sabe si NVIDIA va a sobrevivir siquiera un par de años.
+
+[CAPÍTULO VI · SEIS MESES DE VIDA] — EDAD 32
+Su primer chip, el NV1, sale en 1995, y es un fracaso. Usa una forma de dibujar gráficos en 3D que el resto de la industria decide no seguir, y casi nadie lo compra.
+
+Además, NVIDIA tiene un contrato con Sega para desarrollar el chip gráfico de su siguiente consola. Pero tú te das cuenta de que la tecnología que eligieron es la equivocada, y de que seguir por ese camino puede hundir a las dos empresas. Así que haces algo muy difícil: vas con el presidente de Sega en Estados Unidos, Shoichiro Irimajiri, le explicas que NVIDIA no puede terminar el proyecto, y le pides que, aun así, les pague lo pendiente como una inversión en la empresa. Según tu propio relato, le adviertes que lo más probable es que ese dinero se pierda.
+
+Irimajiri dice que sí. Sega invierte cinco millones de dólares en NVIDIA. Y tú vas a contar después que, con ese dinero, a la empresa le quedaban unos seis meses de vida.
+
+Seis meses para acertar. Esta vez el equipo deja de pelear contra la industria y diseña un chip que sigue los estándares que todos los demás están usando: el RIVA 128. Sale en 1997 y se vende muy bien, tanto que salva a la empresa justo cuando el dinero se estaba acabando.
+
+Años después, Sega va a vender sus acciones de NVIDIA por unos quince millones de dólares, tres veces lo que invirtió. Parece un buen negocio, hasta que uno piensa en cuánto valdrían esas acciones hoy. Y en 2024, ya con NVIDIA convertida en gigante, vas a agradecerle públicamente a Sega y a Irimajiri por haber confiado en ti cuando nadie más lo hacía.
+
+[CAPÍTULO VII · EL CHIP QUE LO CAMBIÓ TODO] — EDAD 35
+En enero de 1999, NVIDIA sale a la bolsa. Ese mismo año lanzan la GeForce 256, y la empresa la presenta con un nombre nuevo: GPU, unidad de procesamiento gráfico. Al año siguiente, Microsoft elige a NVIDIA para fabricar el chip gráfico de su primera consola, el Xbox. Durante años, para el mundo, NVIDIA va a ser eso: la marca de las tarjetas de video de los gamers.
+
+Pero tú ves algo más. Una GPU no hace un cálculo enorme a la vez; hace miles de cálculos pequeños al mismo tiempo. Y eso no solo sirve para dibujar explosiones en un videojuego, sino también para simular el clima, analizar moléculas o procesar enormes cantidades de datos.
+
+Así que en 2006, NVIDIA lanza CUDA, una plataforma que permite a cualquier programador usar esas tarjetas para hacer cálculos que no tienen nada que ver con los videojuegos. Y aquí está la parte que mucha gente no ve: CUDA no es un chip, es software. Es la herramienta que hace que científicos y programadores se acostumbren a trabajar con chips de NVIDIA, y una vez que todo su código está escrito así, cambiarse a otra marca les cuesta muchísimo.
+
+Durante años, esa apuesta parece un gasto que no se paga, y en Wall Street muchos no entienden por qué una empresa de tarjetas para juegos invierte tanto en algo así. Hasta 2012. Ese año, un estudiante de la Universidad de Toronto, Alex Krizhevsky, junto con su equipo, entrena una red neuronal usando dos tarjetas de video NVIDIA para videojuegos, y gana por mucho una competencia mundial de reconocimiento de imágenes. Ese modelo, llamado AlexNet, se vuelve un parteaguas, y los investigadores de inteligencia artificial descubren que tus chips para gamers son justo lo que necesitaban.
+
+Cuatro años después, en 2016, tú mismo entregas la primera supercomputadora de inteligencia artificial de NVIDIA, la DGX-1, a un laboratorio pequeño que casi nadie conoce todavía. Se llama OpenAI.
+
+[CAPÍTULO VIII · LA FIEBRE] — EDAD 59
+Noviembre de 2022. OpenAI lanza ChatGPT, entrenado con miles de GPUs de NVIDIA, y en pocos meses todas las grandes empresas tecnológicas quieren lo mismo: tus chips. Para entrenar estos modelos se necesitan centros de datos enormes, y en el corazón de casi todos hay tarjetas de NVIDIA corriendo con CUDA. La apuesta que durante años parecía un gasto se convierte en la ventaja más difícil de copiar de toda la industria.
+
+El 30 de mayo de 2023, NVIDIA se convierte en la primera empresa de chips en valer un billón de dólares, es decir, un millón de millones. Y eso apenas es el principio. El 9 de julio de 2025 se convierte en la primera empresa de la historia en valer cuatro billones de dólares. Y el 29 de octubre de ese mismo año, en la primera en llegar a cinco billones.
+
+Para ponerlo en perspectiva: la empresa que nació en la mesa de un restaurante con cuarenta mil dólares llega a valer más que la economía completa de casi cualquier país del mundo, si se compara con su producto interno bruto de un año.
+
+A esas alturas eres reconocible en cualquier parte, con tu chaqueta de cuero negra en cada presentación. Pero cuando te preguntan si volverías a fundar una empresa, tu respuesta sorprende a todos. En una entrevista de 2023 dices que nadie en su sano juicio lo haría, que tú no lo harías, y que el verdadero superpoder de un emprendedor es no saber lo difícil que va a ser.
+
+Es la misma idea de las diez palabras al día, vista desde el otro lado: si de niño hubieras pensado en todo el diccionario, quizá nunca habrías empezado.
+
+[CAPÍTULO IX · 2026] — EDAD 63
+En marzo de 2026, en la conferencia anual de NVIDIA para desarrolladores, presentas la siguiente generación de su plataforma de inteligencia artificial: Vera Rubin, que reúne setenta y dos de sus nuevos chips Rubin en un solo bastidor de servidores. Y la empresa habla de una demanda de alrededor de un billón de dólares en sus chips de las generaciones Blackwell y Rubin hasta 2027.
+
+Ese mismo año, en otra entrevista, te vuelven a preguntar si fundarías NVIDIA otra vez sabiendo todo lo que viene. Y vuelves a contestar lo mismo: "absolutamente no". No porque te arrepientas de lo que construiste, sino porque, si hubieras sabido lo difícil que iba a ser, quizá nunca te habrías atrevido a empezar.
+
+[CIERRE]
+Dos vidas. En una, eres un niño de nueve años que limpia baños en un internado de Kentucky, ayuda a leer a su compañero de cuarto y, años después, lava platos en un Denny's. En la otra, diriges la empresa que fabrica el corazón de la inteligencia artificial del planeta.
+
+Entre una y otra hay un chip que fracasó, un contrato que tuviste que cancelar, seis meses de vida, una apuesta por un software que durante años nadie entendió y un estudiante en Toronto que usó tarjetas para videojuegos de una forma que nadie había imaginado.
+
+Y todo empezó en una casa de Tailandia, con una madre que no hablaba inglés, un diccionario y diez palabras al día. ¿Qué tan difícil puede ser?
+
+No está mal para un niño que llegó a Kentucky sin hablar inglés y al que le tocó limpiar los baños. Perdiste dinero, estuviste a seis meses de cerrar y apostaste años a algo que nadie entendía, y aun así seguiste.
+
+Así que dime en los comentarios: si supieras todo lo que viene, ¿fundarías NVIDIA? Y ¿a quién hacemos nacer en el próximo video?

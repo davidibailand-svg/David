@@ -1,0 +1,562 @@
+[
+ {
+  "word": "Comprar",
+  "start": 0.18,
+  "end": 0.61
+ },
+ {
+  "word": "las",
+  "start": 0.61,
+  "end": 0.79
+ },
+ {
+  "word": "m\u00e1quinas",
+  "start": 0.79,
+  "end": 1.31
+ },
+ {
+  "word": "tampoco",
+  "start": 1.31,
+  "end": 1.97
+ },
+ {
+  "word": "es",
+  "start": 1.97,
+  "end": 2.12
+ },
+ {
+  "word": "imposible",
+  "start": 2.12,
+  "end": 2.86
+ },
+ {
+  "word": "Seg\u00fan",
+  "start": 3.22,
+  "end": 3.61
+ },
+ {
+  "word": "gu\u00edas",
+  "start": 3.61,
+  "end": 3.88
+ },
+ {
+  "word": "del",
+  "start": 3.88,
+  "end": 4.04
+ },
+ {
+  "word": "sector",
+  "start": 4.04,
+  "end": 4.43
+ },
+ {
+  "word": "en",
+  "start": 4.43,
+  "end": 4.55
+ },
+ {
+  "word": "Estados",
+  "start": 4.55,
+  "end": 4.99
+ },
+ {
+  "word": "Unidos",
+  "start": 4.99,
+  "end": 5.48
+ },
+ {
+  "word": "una",
+  "start": 5.61,
+  "end": 5.84
+ },
+ {
+  "word": "aspiradora",
+  "start": 5.84,
+  "end": 6.42
+ },
+ {
+  "word": "b\u00e1sica",
+  "start": 6.42,
+  "end": 6.96
+ },
+ {
+  "word": "empieza",
+  "start": 6.96,
+  "end": 7.52
+ },
+ {
+  "word": "en",
+  "start": 7.52,
+  "end": 7.64
+ },
+ {
+  "word": "unos",
+  "start": 7.64,
+  "end": 7.94
+ },
+ {
+  "word": "ochocientos",
+  "start": 7.94,
+  "end": 8.69
+ },
+ {
+  "word": "d\u00f3lares",
+  "start": 8.69,
+  "end": 9.27
+ },
+ {
+  "word": "y",
+  "start": 9.44,
+  "end": 9.55
+ },
+ {
+  "word": "una",
+  "start": 9.55,
+  "end": 9.71
+ },
+ {
+  "word": "m\u00e1quina",
+  "start": 9.71,
+  "end": 10.09
+ },
+ {
+  "word": "combinada",
+  "start": 10.09,
+  "end": 10.68
+ },
+ {
+  "word": "de",
+  "start": 10.68,
+  "end": 10.83
+ },
+ {
+  "word": "aire",
+  "start": 10.83,
+  "end": 11.12
+ },
+ {
+  "word": "y",
+  "start": 11.12,
+  "end": 11.23
+ },
+ {
+  "word": "aspiradora",
+  "start": 11.23,
+  "end": 11.97
+ },
+ {
+  "word": "puede",
+  "start": 12.12,
+  "end": 12.36
+ },
+ {
+  "word": "pasar",
+  "start": 12.36,
+  "end": 12.76
+ },
+ {
+  "word": "de",
+  "start": 12.76,
+  "end": 12.87
+ },
+ {
+  "word": "cuatro",
+  "start": 12.87,
+  "end": 13.21
+ },
+ {
+  "word": "mil",
+  "start": 13.21,
+  "end": 13.58
+ },
+ {
+  "word": "En",
+  "start": 14.03,
+  "end": 14.14
+ },
+ {
+  "word": "Latinoam\u00e9rica",
+  "start": 14.14,
+  "end": 15.05
+ },
+ {
+  "word": "hay",
+  "start": 15.05,
+  "end": 15.2
+ },
+ {
+  "word": "que",
+  "start": 15.2,
+  "end": 15.33
+ },
+ {
+  "word": "sumarle",
+  "start": 15.33,
+  "end": 15.86
+ },
+ {
+  "word": "la",
+  "start": 15.86,
+  "end": 15.99
+ },
+ {
+  "word": "importaci\u00f3n",
+  "start": 15.99,
+  "end": 16.81
+ },
+ {
+  "word": "o",
+  "start": 16.92,
+  "end": 17.0
+ },
+ {
+  "word": "comprarlas",
+  "start": 17.0,
+  "end": 17.73
+ },
+ {
+  "word": "a",
+  "start": 17.73,
+  "end": 17.82
+ },
+ {
+  "word": "distribuidores",
+  "start": 17.82,
+  "end": 18.62
+ },
+ {
+  "word": "locales",
+  "start": 18.62,
+  "end": 19.28
+ },
+ {
+  "word": "y",
+  "start": 19.44,
+  "end": 19.53
+ },
+ {
+  "word": "muchas",
+  "start": 19.53,
+  "end": 19.91
+ },
+ {
+  "word": "personas",
+  "start": 19.91,
+  "end": 20.45
+ },
+ {
+  "word": "empiezan",
+  "start": 20.45,
+  "end": 20.98
+ },
+ {
+  "word": "con",
+  "start": 20.98,
+  "end": 21.16
+ },
+ {
+  "word": "modelos",
+  "start": 21.16,
+  "end": 21.63
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 21.63,
+  "end": 21.82
+ },
+ {
+  "word": "sencillos",
+  "start": 21.82,
+  "end": 22.57
+ },
+ {
+  "word": "Cu\u00e1nto",
+  "start": 22.9,
+  "end": 23.3
+ },
+ {
+  "word": "genera",
+  "start": 23.3,
+  "end": 23.68
+ },
+ {
+  "word": "una",
+  "start": 23.68,
+  "end": 23.85
+ },
+ {
+  "word": "m\u00e1quina",
+  "start": 23.85,
+  "end": 24.42
+ },
+ {
+  "word": "Aqu\u00ed",
+  "start": 24.61,
+  "end": 24.91
+ },
+ {
+  "word": "hay",
+  "start": 24.91,
+  "end": 25.0
+ },
+ {
+  "word": "que",
+  "start": 25.0,
+  "end": 25.11
+ },
+ {
+  "word": "ser",
+  "start": 25.11,
+  "end": 25.32
+ },
+ {
+  "word": "muy",
+  "start": 25.32,
+  "end": 25.52
+ },
+ {
+  "word": "cuidadosos",
+  "start": 25.52,
+  "end": 26.25
+ },
+ {
+  "word": "porque",
+  "start": 26.34,
+  "end": 26.62
+ },
+ {
+  "word": "casi",
+  "start": 26.62,
+  "end": 26.99
+ },
+ {
+  "word": "no",
+  "start": 26.99,
+  "end": 27.16
+ },
+ {
+  "word": "hay",
+  "start": 27.16,
+  "end": 27.27
+ },
+ {
+  "word": "datos",
+  "start": 27.27,
+  "end": 27.66
+ },
+ {
+  "word": "p\u00fablicos",
+  "start": 27.66,
+  "end": 28.11
+ },
+ {
+  "word": "confiables",
+  "start": 28.11,
+  "end": 28.93
+ },
+ {
+  "word": "En",
+  "start": 29.38,
+  "end": 29.56
+ },
+ {
+  "word": "foros",
+  "start": 29.56,
+  "end": 29.92
+ },
+ {
+  "word": "de",
+  "start": 29.92,
+  "end": 30.04
+ },
+ {
+  "word": "due\u00f1os",
+  "start": 30.04,
+  "end": 30.43
+ },
+ {
+  "word": "de",
+  "start": 30.43,
+  "end": 30.52
+ },
+ {
+  "word": "autolavados",
+  "start": 30.52,
+  "end": 31.23
+ },
+ {
+  "word": "en",
+  "start": 31.23,
+  "end": 31.32
+ },
+ {
+  "word": "Estados",
+  "start": 31.32,
+  "end": 31.79
+ },
+ {
+  "word": "Unidos",
+  "start": 31.79,
+  "end": 32.23
+ },
+ {
+  "word": "hay",
+  "start": 32.39,
+  "end": 32.57
+ },
+ {
+  "word": "operadores",
+  "start": 32.57,
+  "end": 33.23
+ },
+ {
+  "word": "que",
+  "start": 33.23,
+  "end": 33.34
+ },
+ {
+  "word": "dicen",
+  "start": 33.34,
+  "end": 33.79
+ },
+ {
+  "word": "promediar",
+  "start": 33.79,
+  "end": 34.29
+ },
+ {
+  "word": "unos",
+  "start": 34.29,
+  "end": 34.54
+ },
+ {
+  "word": "quinientos",
+  "start": 34.54,
+  "end": 35.12
+ },
+ {
+  "word": "d\u00f3lares",
+  "start": 35.12,
+  "end": 35.57
+ },
+ {
+  "word": "al",
+  "start": 35.57,
+  "end": 35.71
+ },
+ {
+  "word": "mes",
+  "start": 35.71,
+  "end": 35.95
+ },
+ {
+  "word": "por",
+  "start": 35.95,
+  "end": 36.1
+ },
+ {
+  "word": "ubicaci\u00f3n",
+  "start": 36.1,
+  "end": 36.81
+ },
+ {
+  "word": "pero",
+  "start": 36.99,
+  "end": 37.18
+ },
+ {
+  "word": "son",
+  "start": 37.18,
+  "end": 37.41
+ },
+ {
+  "word": "testimonios",
+  "start": 37.41,
+  "end": 38.06
+ },
+ {
+  "word": "sin",
+  "start": 38.06,
+  "end": 38.31
+ },
+ {
+  "word": "verificar",
+  "start": 38.31,
+  "end": 38.98
+ },
+ {
+  "word": "y",
+  "start": 39.16,
+  "end": 39.23
+ },
+ {
+  "word": "en",
+  "start": 39.23,
+  "end": 39.34
+ },
+ {
+  "word": "Latinoam\u00e9rica",
+  "start": 39.34,
+  "end": 40.26
+ },
+ {
+  "word": "con",
+  "start": 40.48,
+  "end": 40.7
+ },
+ {
+  "word": "precios",
+  "start": 40.7,
+  "end": 41.14
+ },
+ {
+  "word": "por",
+  "start": 41.14,
+  "end": 41.3
+ },
+ {
+  "word": "uso",
+  "start": 41.3,
+  "end": 41.5
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 41.5,
+  "end": 41.76
+ },
+ {
+  "word": "bajos",
+  "start": 41.76,
+  "end": 42.25
+ },
+ {
+  "word": "una",
+  "start": 42.38,
+  "end": 42.65
+ },
+ {
+  "word": "m\u00e1quina",
+  "start": 42.65,
+  "end": 43.12
+ },
+ {
+  "word": "puede",
+  "start": 43.12,
+  "end": 43.39
+ },
+ {
+  "word": "generar",
+  "start": 43.39,
+  "end": 43.82
+ },
+ {
+  "word": "much\u00edsimo",
+  "start": 43.82,
+  "end": 44.52
+ },
+ {
+  "word": "menos",
+  "start": 44.52,
+  "end": 45.03
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "word": "Lo",
+  "start": 0.23,
+  "end": 0.36
+ },
+ {
+  "word": "que",
+  "start": 0.36,
+  "end": 0.49
+ },
+ {
+  "word": "casi",
+  "start": 0.49,
+  "end": 0.8
+ },
+ {
+  "word": "nadie",
+  "start": 0.8,
+  "end": 1.14
+ },
+ {
+  "word": "te",
+  "start": 1.14,
+  "end": 1.29
+ },
+ {
+  "word": "dice",
+  "start": 1.29,
+  "end": 1.7
+ },
+ {
+  "word": "en",
+  "start": 1.86,
+  "end": 1.97
+ },
+ {
+  "word": "muchos",
+  "start": 1.97,
+  "end": 2.32
+ },
+ {
+  "word": "pa\u00edses",
+  "start": 2.32,
+  "end": 2.73
+ },
+ {
+  "word": "de",
+  "start": 2.73,
+  "end": 2.85
+ },
+ {
+  "word": "Latinoam\u00e9rica",
+  "start": 2.85,
+  "end": 3.73
+ },
+ {
+  "word": "el",
+  "start": 3.9,
+  "end": 4.08
+ },
+ {
+  "word": "aire",
+  "start": 4.08,
+  "end": 4.34
+ },
+ {
+  "word": "para",
+  "start": 4.34,
+  "end": 4.56
+ },
+ {
+  "word": "las",
+  "start": 4.56,
+  "end": 4.75
+ },
+ {
+  "word": "llantas",
+  "start": 4.75,
+  "end": 5.16
+ },
+ {
+  "word": "se",
+  "start": 5.16,
+  "end": 5.31
+ },
+ {
+  "word": "da",
+  "start": 5.31,
+  "end": 5.48
+ },
+ {
+  "word": "gratis",
+  "start": 5.48,
+  "end": 5.92
+ },
+ {
+  "word": "en",
+  "start": 5.92,
+  "end": 5.99
+ },
+ {
+  "word": "las",
+  "start": 5.99,
+  "end": 6.18
+ },
+ {
+  "word": "gasolineras",
+  "start": 6.18,
+  "end": 6.97
+ },
+ {
+  "word": "muchas",
+  "start": 7.13,
+  "end": 7.54
+ },
+ {
+  "word": "veces",
+  "start": 7.54,
+  "end": 7.9
+ },
+ {
+  "word": "a",
+  "start": 7.9,
+  "end": 7.97
+ },
+ {
+  "word": "cambio",
+  "start": 7.97,
+  "end": 8.35
+ },
+ {
+  "word": "de",
+  "start": 8.35,
+  "end": 8.44
+ },
+ {
+  "word": "una",
+  "start": 8.44,
+  "end": 8.68
+ },
+ {
+  "word": "propina",
+  "start": 8.68,
+  "end": 9.19
+ },
+ {
+  "word": "En",
+  "start": 9.64,
+  "end": 9.74
+ },
+ {
+  "word": "Estados",
+  "start": 9.74,
+  "end": 10.15
+ },
+ {
+  "word": "Unidos",
+  "start": 10.15,
+  "end": 10.55
+ },
+ {
+  "word": "pasa",
+  "start": 10.55,
+  "end": 10.85
+ },
+ {
+  "word": "algo",
+  "start": 10.85,
+  "end": 11.09
+ },
+ {
+  "word": "parecido",
+  "start": 11.09,
+  "end": 11.61
+ },
+ {
+  "word": "en",
+  "start": 11.61,
+  "end": 11.71
+ },
+ {
+  "word": "algunos",
+  "start": 11.71,
+  "end": 12.09
+ },
+ {
+  "word": "estados",
+  "start": 12.09,
+  "end": 12.74
+ },
+ {
+  "word": "en",
+  "start": 12.89,
+  "end": 13.03
+ },
+ {
+  "word": "California",
+  "start": 13.03,
+  "end": 13.69
+ },
+ {
+  "word": "por",
+  "start": 13.69,
+  "end": 13.87
+ },
+ {
+  "word": "ejemplo",
+  "start": 13.87,
+  "end": 14.41
+ },
+ {
+  "word": "la",
+  "start": 14.6,
+  "end": 14.75
+ },
+ {
+  "word": "ley",
+  "start": 14.75,
+  "end": 14.95
+ },
+ {
+  "word": "obliga",
+  "start": 14.95,
+  "end": 15.42
+ },
+ {
+  "word": "a",
+  "start": 15.42,
+  "end": 15.47
+ },
+ {
+  "word": "las",
+  "start": 15.47,
+  "end": 15.65
+ },
+ {
+  "word": "gasolineras",
+  "start": 15.65,
+  "end": 16.39
+ },
+ {
+  "word": "a",
+  "start": 16.39,
+  "end": 16.47
+ },
+ {
+  "word": "dar",
+  "start": 16.47,
+  "end": 16.65
+ },
+ {
+  "word": "aire",
+  "start": 16.65,
+  "end": 16.97
+ },
+ {
+  "word": "y",
+  "start": 16.97,
+  "end": 17.08
+ },
+ {
+  "word": "agua",
+  "start": 17.08,
+  "end": 17.39
+ },
+ {
+  "word": "sin",
+  "start": 17.39,
+  "end": 17.7
+ },
+ {
+  "word": "costo",
+  "start": 17.7,
+  "end": 18.26
+ },
+ {
+  "word": "a",
+  "start": 18.26,
+  "end": 18.4
+ },
+ {
+  "word": "quien",
+  "start": 18.4,
+  "end": 18.62
+ },
+ {
+  "word": "carga",
+  "start": 18.62,
+  "end": 18.97
+ },
+ {
+  "word": "gasolina",
+  "start": 18.97,
+  "end": 19.63
+ },
+ {
+  "word": "Por",
+  "start": 20.05,
+  "end": 20.18
+ },
+ {
+  "word": "eso",
+  "start": 20.18,
+  "end": 20.56
+ },
+ {
+  "word": "en",
+  "start": 20.56,
+  "end": 20.66
+ },
+ {
+  "word": "la",
+  "start": 20.66,
+  "end": 20.79
+ },
+ {
+  "word": "regi\u00f3n",
+  "start": 20.79,
+  "end": 21.25
+ },
+ {
+  "word": "tiene",
+  "start": 21.25,
+  "end": 21.47
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 21.47,
+  "end": 21.7
+ },
+ {
+  "word": "sentido",
+  "start": 21.7,
+  "end": 22.23
+ },
+ {
+  "word": "la",
+  "start": 22.23,
+  "end": 22.38
+ },
+ {
+  "word": "aspiradora",
+  "start": 22.38,
+  "end": 22.96
+ },
+ {
+  "word": "que",
+  "start": 22.96,
+  "end": 23.09
+ },
+ {
+  "word": "el",
+  "start": 23.09,
+  "end": 23.24
+ },
+ {
+  "word": "aire",
+  "start": 23.24,
+  "end": 23.57
+ },
+ {
+  "word": "Adem\u00e1s",
+  "start": 23.76,
+  "end": 24.33
+ },
+ {
+  "word": "estas",
+  "start": 24.33,
+  "end": 24.67
+ },
+ {
+  "word": "m\u00e1quinas",
+  "start": 24.67,
+  "end": 25.12
+ },
+ {
+  "word": "viven",
+  "start": 25.12,
+  "end": 25.41
+ },
+ {
+  "word": "a",
+  "start": 25.41,
+  "end": 25.47
+ },
+ {
+  "word": "la",
+  "start": 25.47,
+  "end": 25.58
+ },
+ {
+  "word": "intemperie",
+  "start": 25.58,
+  "end": 26.23
+ },
+ {
+  "word": "se",
+  "start": 26.44,
+  "end": 26.56
+ },
+ {
+  "word": "descomponen",
+  "start": 26.56,
+  "end": 27.32
+ },
+ {
+  "word": "las",
+  "start": 27.51,
+  "end": 27.71
+ },
+ {
+  "word": "vandalizan",
+  "start": 27.71,
+  "end": 28.4
+ },
+ {
+  "word": "se",
+  "start": 28.58,
+  "end": 28.71
+ },
+ {
+  "word": "atascan",
+  "start": 28.71,
+  "end": 29.16
+ },
+ {
+  "word": "las",
+  "start": 29.16,
+  "end": 29.35
+ },
+ {
+  "word": "monedas",
+  "start": 29.35,
+  "end": 29.88
+ },
+ {
+  "word": "Alguien",
+  "start": 30.33,
+  "end": 30.7
+ },
+ {
+  "word": "tiene",
+  "start": 30.7,
+  "end": 30.92
+ },
+ {
+  "word": "que",
+  "start": 30.92,
+  "end": 31.03
+ },
+ {
+  "word": "hacer",
+  "start": 31.03,
+  "end": 31.3
+ },
+ {
+  "word": "la",
+  "start": 31.3,
+  "end": 31.43
+ },
+ {
+  "word": "ruta",
+  "start": 31.43,
+  "end": 31.74
+ },
+ {
+  "word": "de",
+  "start": 31.74,
+  "end": 31.84
+ },
+ {
+  "word": "cobro",
+  "start": 31.84,
+  "end": 32.19
+ },
+ {
+  "word": "y",
+  "start": 32.19,
+  "end": 32.23
+ },
+ {
+  "word": "reparaciones",
+  "start": 32.23,
+  "end": 33.12
+ },
+ {
+  "word": "Pongamos",
+  "start": 33.52,
+  "end": 34.08
+ },
+ {
+  "word": "un",
+  "start": 34.08,
+  "end": 34.18
+ },
+ {
+  "word": "ejemplo",
+  "start": 34.18,
+  "end": 34.71
+ },
+ {
+  "word": "con",
+  "start": 34.71,
+  "end": 34.9
+ },
+ {
+  "word": "n\u00fameros",
+  "start": 34.9,
+  "end": 35.33
+ },
+ {
+  "word": "prudentes",
+  "start": 35.33,
+  "end": 35.93
+ },
+ {
+  "word": "para",
+  "start": 35.93,
+  "end": 36.12
+ },
+ {
+  "word": "la",
+  "start": 36.12,
+  "end": 36.24
+ },
+ {
+  "word": "regi\u00f3n",
+  "start": 36.24,
+  "end": 36.75
+ },
+ {
+  "word": "Si",
+  "start": 37.04,
+  "end": 37.23
+ },
+ {
+  "word": "una",
+  "start": 37.23,
+  "end": 37.46
+ },
+ {
+  "word": "aspiradora",
+  "start": 37.46,
+  "end": 38.18
+ },
+ {
+  "word": "cuesta",
+  "start": 38.18,
+  "end": 38.64
+ },
+ {
+  "word": "dos",
+  "start": 38.64,
+  "end": 38.88
+ },
+ {
+  "word": "mil",
+  "start": 38.88,
+  "end": 39.13
+ },
+ {
+  "word": "d\u00f3lares",
+  "start": 39.13,
+  "end": 39.66
+ },
+ {
+  "word": "ya",
+  "start": 39.66,
+  "end": 39.81
+ },
+ {
+  "word": "instalada",
+  "start": 39.81,
+  "end": 40.54
+ },
+ {
+  "word": "y",
+  "start": 40.73,
+  "end": 40.83
+ },
+ {
+  "word": "genera",
+  "start": 40.83,
+  "end": 41.25
+ },
+ {
+  "word": "ciento",
+  "start": 41.25,
+  "end": 41.78
+ },
+ {
+  "word": "veinte",
+  "start": 41.78,
+  "end": 42.14
+ },
+ {
+  "word": "d\u00f3lares",
+  "start": 42.14,
+  "end": 42.62
+ },
+ {
+  "word": "al",
+  "start": 42.62,
+  "end": 42.77
+ },
+ {
+  "word": "mes",
+  "start": 42.77,
+  "end": 43.13
+ },
+ {
+  "word": "en",
+  "start": 43.13,
+  "end": 43.32
+ },
+ {
+  "word": "un",
+  "start": 43.32,
+  "end": 43.5
+ },
+ {
+  "word": "buen",
+  "start": 43.5,
+  "end": 43.69
+ },
+ {
+  "word": "autolavado",
+  "start": 43.69,
+  "end": 44.42
+ },
+ {
+  "word": "con",
+  "start": 44.57,
+  "end": 44.74
+ },
+ {
+  "word": "el",
+  "start": 44.74,
+  "end": 44.85
+ },
+ {
+  "word": "reparto",
+  "start": 44.85,
+  "end": 45.39
+ },
+ {
+  "word": "mitad",
+  "start": 45.39,
+  "end": 45.95
+ },
+ {
+  "word": "y",
+  "start": 45.95,
+  "end": 46.05
+ },
+ {
+  "word": "mitad",
+  "start": 46.05,
+  "end": 46.5
+ },
+ {
+  "word": "quedan",
+  "start": 46.5,
+  "end": 46.95
+ },
+ {
+  "word": "sesenta",
+  "start": 46.95,
+  "end": 47.65
+ },
+ {
+  "word": "Recuperar",
+  "start": 48.11,
+  "end": 48.7
+ },
+ {
+  "word": "la",
+  "start": 48.7,
+  "end": 48.8
+ },
+ {
+  "word": "inversi\u00f3n",
+  "start": 48.8,
+  "end": 49.33
+ },
+ {
+  "word": "tomar\u00eda",
+  "start": 49.33,
+  "end": 49.75
+ },
+ {
+  "word": "casi",
+  "start": 49.75,
+  "end": 50.12
+ },
+ {
+  "word": "tres",
+  "start": 50.12,
+  "end": 50.43
+ },
+ {
+  "word": "a\u00f1os",
+  "start": 50.43,
+  "end": 51.01
+ },
+ {
+  "word": "sin",
+  "start": 51.24,
+  "end": 51.5
+ },
+ {
+  "word": "contar",
+  "start": 51.5,
+  "end": 51.94
+ },
+ {
+  "word": "reparaciones",
+  "start": 51.94,
+  "end": 52.86
+ },
+ {
+  "word": "Si",
+  "start": 53.1,
+  "end": 53.25
+ },
+ {
+  "word": "est\u00e1",
+  "start": 53.25,
+  "end": 53.57
+ },
+ {
+  "word": "en",
+  "start": 53.57,
+  "end": 53.68
+ },
+ {
+  "word": "un",
+  "start": 53.68,
+  "end": 53.76
+ },
+ {
+  "word": "lugar",
+  "start": 53.76,
+  "end": 54.14
+ },
+ {
+  "word": "con",
+  "start": 54.14,
+  "end": 54.34
+ },
+ {
+  "word": "mucho",
+  "start": 54.34,
+  "end": 54.6
+ },
+ {
+  "word": "movimiento",
+  "start": 54.6,
+  "end": 55.4
+ },
+ {
+  "word": "se",
+  "start": 55.4,
+  "end": 55.65
+ },
+ {
+  "word": "paga",
+  "start": 55.65,
+  "end": 55.99
+ },
+ {
+  "word": "antes",
+  "start": 55.99,
+  "end": 56.65
+ },
+ {
+  "word": "Si",
+  "start": 56.86,
+  "end": 57.07
+ },
+ {
+  "word": "est\u00e1",
+  "start": 57.07,
+  "end": 57.38
+ },
+ {
+  "word": "en",
+  "start": 57.38,
+  "end": 57.48
+ },
+ {
+  "word": "un",
+  "start": 57.48,
+  "end": 57.58
+ },
+ {
+  "word": "lugar",
+  "start": 57.58,
+  "end": 57.91
+ },
+ {
+  "word": "tranquilo",
+  "start": 57.91,
+  "end": 58.58
+ },
+ {
+  "word": "puede",
+  "start": 58.75,
+  "end": 59.03
+ },
+ {
+  "word": "no",
+  "start": 59.03,
+  "end": 59.22
+ },
+ {
+  "word": "pagarse",
+  "start": 59.22,
+  "end": 59.71
+ },
+ {
+  "word": "nunca",
+  "start": 59.71,
+  "end": 60.23
+ },
+ {
+  "word": "En",
+  "start": 60.6,
+  "end": 60.76
+ },
+ {
+  "word": "este",
+  "start": 60.76,
+  "end": 60.99
+ },
+ {
+  "word": "negocio",
+  "start": 60.99,
+  "end": 61.56
+ },
+ {
+  "word": "la",
+  "start": 61.9,
+  "end": 62.07
+ },
+ {
+  "word": "ubicaci\u00f3n",
+  "start": 62.07,
+  "end": 62.68
+ },
+ {
+  "word": "lo",
+  "start": 62.68,
+  "end": 62.78
+ },
+ {
+  "word": "es",
+  "start": 62.78,
+  "end": 62.95
+ },
+ {
+  "word": "todo",
+  "start": 62.95,
+  "end": 63.32
+ },
+ {
+  "word": "Tambi\u00e9n",
+  "start": 63.77,
+  "end": 64.1
+ },
+ {
+  "word": "hay",
+  "start": 64.1,
+  "end": 64.22
+ },
+ {
+  "word": "una",
+  "start": 64.22,
+  "end": 64.38
+ },
+ {
+  "word": "raz\u00f3n",
+  "start": 64.38,
+  "end": 64.91
+ },
+ {
+  "word": "por",
+  "start": 64.91,
+  "end": 65.07
+ },
+ {
+  "word": "la",
+  "start": 65.07,
+  "end": 65.18
+ },
+ {
+  "word": "que",
+  "start": 65.18,
+  "end": 65.3
+ },
+ {
+  "word": "muchos",
+  "start": 65.3,
+  "end": 65.65
+ },
+ {
+  "word": "due\u00f1os",
+  "start": 65.65,
+  "end": 66.02
+ },
+ {
+  "word": "de",
+  "start": 66.02,
+  "end": 66.09
+ },
+ {
+  "word": "autolavados",
+  "start": 66.09,
+  "end": 66.82
+ },
+ {
+  "word": "y",
+  "start": 66.82,
+  "end": 66.88
+ },
+ {
+  "word": "estacionamientos",
+  "start": 66.88,
+  "end": 67.82
+ },
+ {
+  "word": "aceptan",
+  "start": 67.82,
+  "end": 68.36
+ },
+ {
+  "word": "estas",
+  "start": 68.36,
+  "end": 68.65
+ },
+ {
+  "word": "m\u00e1quinas",
+  "start": 68.65,
+  "end": 69.24
+ },
+ {
+  "word": "no",
+  "start": 69.43,
+  "end": 69.6
+ },
+ {
+  "word": "les",
+  "start": 69.6,
+  "end": 69.77
+ },
+ {
+  "word": "cuestan",
+  "start": 69.77,
+  "end": 70.14
+ },
+ {
+  "word": "nada",
+  "start": 70.14,
+  "end": 70.54
+ },
+ {
+  "word": "ocupan",
+  "start": 70.79,
+  "end": 71.15
+ },
+ {
+  "word": "un",
+  "start": 71.15,
+  "end": 71.29
+ },
+ {
+  "word": "rinc\u00f3n",
+  "start": 71.29,
+  "end": 71.7
+ },
+ {
+  "word": "que",
+  "start": 71.7,
+  "end": 71.83
+ },
+ {
+  "word": "no",
+  "start": 71.83,
+  "end": 71.98
+ },
+ {
+  "word": "usaban",
+  "start": 71.98,
+  "end": 72.5
+ },
+ {
+  "word": "y",
+  "start": 72.59,
+  "end": 72.68
+ },
+ {
+  "word": "le",
+  "start": 72.68,
+  "end": 72.82
+ },
+ {
+  "word": "dan",
+  "start": 72.82,
+  "end": 72.98
+ },
+ {
+  "word": "al",
+  "start": 72.98,
+  "end": 73.11
+ },
+ {
+  "word": "cliente",
+  "start": 73.11,
+  "end": 73.57
+ },
+ {
+  "word": "un",
+  "start": 73.57,
+  "end": 73.73
+ },
+ {
+  "word": "servicio",
+  "start": 73.73,
+  "end": 74.24
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 74.24,
+  "end": 74.67
+ },
+ {
+  "word": "Para",
+  "start": 75.11,
+  "end": 75.3
+ },
+ {
+  "word": "el",
+  "start": 75.3,
+  "end": 75.43
+ },
+ {
+  "word": "due\u00f1o",
+  "start": 75.43,
+  "end": 75.76
+ },
+ {
+  "word": "del",
+  "start": 75.76,
+  "end": 75.9
+ },
+ {
+  "word": "lugar",
+  "start": 75.9,
+  "end": 76.25
+ },
+ {
+  "word": "es",
+  "start": 76.25,
+  "end": 76.42
+ },
+ {
+  "word": "un",
+  "start": 76.42,
+  "end": 76.52
+ },
+ {
+  "word": "ingreso",
+  "start": 76.52,
+  "end": 77.01
+ },
+ {
+  "word": "extra",
+  "start": 77.01,
+  "end": 77.38
+ },
+ {
+  "word": "sin",
+  "start": 77.38,
+  "end": 77.58
+ },
+ {
+  "word": "esfuerzo",
+  "start": 77.58,
+  "end": 78.21
+ },
+ {
+  "word": "Para",
+  "start": 78.45,
+  "end": 78.64
+ },
+ {
+  "word": "quien",
+  "start": 78.64,
+  "end": 78.93
+ },
+ {
+  "word": "pone",
+  "start": 78.93,
+  "end": 79.19
+ },
+ {
+  "word": "la",
+  "start": 79.19,
+  "end": 79.31
+ },
+ {
+  "word": "m\u00e1quina",
+  "start": 79.31,
+  "end": 79.9
+ },
+ {
+  "word": "el",
+  "start": 80.03,
+  "end": 80.22
+ },
+ {
+  "word": "reto",
+  "start": 80.22,
+  "end": 80.57
+ },
+ {
+  "word": "es",
+  "start": 80.57,
+  "end": 80.69
+ },
+ {
+  "word": "conseguir",
+  "start": 80.69,
+  "end": 81.2
+ },
+ {
+  "word": "esos",
+  "start": 81.2,
+  "end": 81.49
+ },
+ {
+  "word": "acuerdos",
+  "start": 81.49,
+  "end": 82.12
+ },
+ {
+  "word": "y",
+  "start": 82.28,
+  "end": 82.4
+ },
+ {
+  "word": "cuidar",
+  "start": 82.4,
+  "end": 82.79
+ },
+ {
+  "word": "que",
+  "start": 82.79,
+  "end": 82.95
+ },
+ {
+  "word": "nadie",
+  "start": 82.95,
+  "end": 83.36
+ },
+ {
+  "word": "se",
+  "start": 83.36,
+  "end": 83.52
+ },
+ {
+  "word": "lleve",
+  "start": 83.52,
+  "end": 83.8
+ },
+ {
+  "word": "las",
+  "start": 83.8,
+  "end": 83.96
+ },
+ {
+  "word": "monedas",
+  "start": 83.96,
+  "end": 84.62
+ },
+ {
+  "word": "En",
+  "start": 85.05,
+  "end": 85.17
+ },
+ {
+  "word": "el",
+  "start": 85.17,
+  "end": 85.26
+ },
+ {
+  "word": "medidor",
+  "start": 85.26,
+  "end": 85.64
+ },
+ {
+  "word": "de",
+  "start": 85.64,
+  "end": 85.72
+ },
+ {
+  "word": "flojera",
+  "start": 85.72,
+  "end": 86.31
+ },
+ {
+  "word": "las",
+  "start": 86.48,
+  "end": 86.71
+ },
+ {
+  "word": "m\u00e1quinas",
+  "start": 86.71,
+  "end": 87.13
+ },
+ {
+  "word": "de",
+  "start": 87.13,
+  "end": 87.28
+ },
+ {
+  "word": "aire",
+  "start": 87.28,
+  "end": 87.52
+ },
+ {
+  "word": "y",
+  "start": 87.52,
+  "end": 87.63
+ },
+ {
+  "word": "aspiradora",
+  "start": 87.63,
+  "end": 88.3
+ },
+ {
+  "word": "se",
+  "start": 88.52,
+  "end": 88.66
+ },
+ {
+  "word": "llevan",
+  "start": 88.66,
+  "end": 88.94
+ },
+ {
+  "word": "un",
+  "start": 88.94,
+  "end": 89.08
+ },
+ {
+  "word": "siete",
+  "start": 89.08,
+  "end": 89.64
+ },
+ {
+  "word": "El",
+  "start": 90.11,
+  "end": 90.26
+ },
+ {
+  "word": "costo",
+  "start": 90.26,
+  "end": 90.61
+ },
+ {
+  "word": "para",
+  "start": 90.61,
+  "end": 90.76
+ },
+ {
+  "word": "empezar",
+  "start": 90.76,
+  "end": 91.23
+ },
+ {
+  "word": "va",
+  "start": 91.23,
+  "end": 91.4
+ },
+ {
+  "word": "de",
+  "start": 91.4,
+  "end": 91.5
+ },
+ {
+  "word": "unos",
+  "start": 91.5,
+  "end": 91.79
+ },
+ {
+  "word": "cuantos",
+  "start": 91.79,
+  "end": 92.22
+ },
+ {
+  "word": "miles",
+  "start": 92.22,
+  "end": 92.56
+ },
+ {
+  "word": "de",
+  "start": 92.56,
+  "end": 92.67
+ },
+ {
+  "word": "d\u00f3lares",
+  "start": 92.67,
+  "end": 93.08
+ },
+ {
+  "word": "por",
+  "start": 93.08,
+  "end": 93.22
+ },
+ {
+  "word": "m\u00e1quina",
+  "start": 93.22,
+  "end": 93.8
+ },
+ {
+  "word": "y",
+  "start": 93.93,
+  "end": 94.03
+ },
+ {
+  "word": "las",
+  "start": 94.03,
+  "end": 94.25
+ },
+ {
+  "word": "horas",
+  "start": 94.25,
+  "end": 94.52
+ },
+ {
+  "word": "al",
+  "start": 94.52,
+  "end": 94.64
+ },
+ {
+  "word": "mes",
+  "start": 94.64,
+  "end": 94.86
+ },
+ {
+  "word": "dependen",
+  "start": 94.86,
+  "end": 95.33
+ },
+ {
+  "word": "de",
+  "start": 95.33,
+  "end": 95.41
+ },
+ {
+  "word": "cu\u00e1ntas",
+  "start": 95.41,
+  "end": 95.84
+ },
+ {
+  "word": "m\u00e1quinas",
+  "start": 95.84,
+  "end": 96.3
+ },
+ {
+  "word": "tengas",
+  "start": 96.3,
+  "end": 96.77
+ },
+ {
+  "word": "y",
+  "start": 96.84,
+  "end": 96.94
+ },
+ {
+  "word": "qu\u00e9",
+  "start": 96.94,
+  "end": 97.1
+ },
+ {
+  "word": "tan",
+  "start": 97.1,
+  "end": 97.26
+ },
+ {
+  "word": "lejos",
+  "start": 97.26,
+  "end": 97.66
+ },
+ {
+  "word": "est\u00e9n",
+  "start": 97.66,
+  "end": 97.97
+ },
+ {
+  "word": "una",
+  "start": 97.97,
+  "end": 98.19
+ },
+ {
+  "word": "de",
+  "start": 98.19,
+  "end": 98.31
+ },
+ {
+  "word": "otra",
+  "start": 98.31,
+  "end": 98.71
+ },
+ {
+  "word": "Lo",
+  "start": 98.9,
+  "end": 99.07
+ },
+ {
+  "word": "t\u00edpico",
+  "start": 99.07,
+  "end": 99.47
+ },
+ {
+  "word": "es",
+  "start": 99.47,
+  "end": 99.61
+ },
+ {
+  "word": "un",
+  "start": 99.61,
+  "end": 99.69
+ },
+ {
+  "word": "ingreso",
+  "start": 99.69,
+  "end": 100.11
+ },
+ {
+  "word": "modesto",
+  "start": 100.11,
+  "end": 100.58
+ },
+ {
+  "word": "por",
+  "start": 100.58,
+  "end": 100.73
+ },
+ {
+  "word": "m\u00e1quina",
+  "start": 100.73,
+  "end": 101.28
+ },
+ {
+  "word": "Lo",
+  "start": 101.69,
+  "end": 101.82
+ },
+ {
+  "word": "interesante",
+  "start": 101.82,
+  "end": 102.44
+ },
+ {
+  "word": "aparece",
+  "start": 102.44,
+  "end": 102.87
+ },
+ {
+  "word": "cuando",
+  "start": 102.87,
+  "end": 103.17
+ },
+ {
+  "word": "tienes",
+  "start": 103.17,
+  "end": 103.51
+ },
+ {
+  "word": "varias",
+  "start": 103.51,
+  "end": 103.92
+ },
+ {
+  "word": "en",
+  "start": 103.92,
+  "end": 104.07
+ },
+ {
+  "word": "buenas",
+  "start": 104.07,
+  "end": 104.38
+ },
+ {
+  "word": "ubicaciones",
+  "start": 104.38,
+  "end": 105.22
+ }
+]

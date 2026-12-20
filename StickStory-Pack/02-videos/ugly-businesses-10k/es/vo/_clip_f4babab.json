@@ -1,0 +1,32 @@
+[
+ {
+  "word": "N\u00famero",
+  "start": 0.19,
+  "end": 0.71
+ },
+ {
+  "word": "ocho",
+  "start": 0.71,
+  "end": 0.95
+ },
+ {
+  "word": "Renta",
+  "start": 0.95,
+  "end": 1.36
+ },
+ {
+  "word": "de",
+  "start": 1.36,
+  "end": 1.7
+ },
+ {
+  "word": "ba\u00f1os",
+  "start": 1.7,
+  "end": 2.11
+ },
+ {
+  "word": "port\u00e1tiles",
+  "start": 2.11,
+  "end": 2.73
+ }
+]

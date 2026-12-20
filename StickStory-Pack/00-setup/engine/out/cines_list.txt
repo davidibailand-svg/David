@@ -1,0 +1,2 @@
+file '/home/user/stickstory/StickStory-Pack/00-setup/engine/out/cines_a.mp4'
+file '/home/user/stickstory/StickStory-Pack/00-setup/engine/out/cines_b.mp4'

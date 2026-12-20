@@ -1,0 +1,7 @@
+file '/home/user/stickstory/StickStory-Pack/02-videos/whatif-moneda-es/vo/seg1.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/whatif-moneda-es/vo/gap.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/whatif-moneda-es/vo/seg2.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/whatif-moneda-es/vo/gap.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/whatif-moneda-es/vo/seg3.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/whatif-moneda-es/vo/gap.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/whatif-moneda-es/vo/seg4.wav'

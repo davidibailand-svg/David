@@ -1,0 +1,637 @@
+[
+ {
+  "word": "Mariana",
+  "start": 0.21,
+  "end": 0.67
+ },
+ {
+  "word": "hace",
+  "start": 0.67,
+  "end": 0.89
+ },
+ {
+  "word": "algo",
+  "start": 0.89,
+  "end": 1.14
+ },
+ {
+  "word": "muy",
+  "start": 1.14,
+  "end": 1.36
+ },
+ {
+  "word": "wabi",
+  "start": 1.36,
+  "end": 1.65
+ },
+ {
+  "word": "sabi",
+  "start": 1.65,
+  "end": 2.0
+ },
+ {
+  "word": "Se",
+  "start": 2.63,
+  "end": 2.76
+ },
+ {
+  "word": "queda",
+  "start": 2.76,
+  "end": 2.99
+ },
+ {
+  "word": "en",
+  "start": 2.99,
+  "end": 3.07
+ },
+ {
+  "word": "el",
+  "start": 3.07,
+  "end": 3.18
+ },
+ {
+  "word": "mismo",
+  "start": 3.18,
+  "end": 3.47
+ },
+ {
+  "word": "departamento",
+  "start": 3.47,
+  "end": 4.31
+ },
+ {
+  "word": "que",
+  "start": 4.31,
+  "end": 4.42
+ },
+ {
+  "word": "le",
+  "start": 4.42,
+  "end": 4.51
+ },
+ {
+  "word": "gusta",
+  "start": 4.51,
+  "end": 5.02
+ },
+ {
+  "word": "Sigue",
+  "start": 5.56,
+  "end": 5.86
+ },
+ {
+  "word": "con",
+  "start": 5.86,
+  "end": 6.03
+ },
+ {
+  "word": "su",
+  "start": 6.03,
+  "end": 6.17
+ },
+ {
+  "word": "coche",
+  "start": 6.17,
+  "end": 6.64
+ },
+ {
+  "word": "que",
+  "start": 7.13,
+  "end": 7.22
+ },
+ {
+  "word": "funciona",
+  "start": 7.22,
+  "end": 7.9
+ },
+ {
+  "word": "Se",
+  "start": 8.34,
+  "end": 8.5
+ },
+ {
+  "word": "da",
+  "start": 8.5,
+  "end": 8.63
+ },
+ {
+  "word": "un",
+  "start": 8.63,
+  "end": 8.75
+ },
+ {
+  "word": "gusto",
+  "start": 8.75,
+  "end": 9.1
+ },
+ {
+  "word": "de",
+  "start": 9.1,
+  "end": 9.18
+ },
+ {
+  "word": "verdad",
+  "start": 9.18,
+  "end": 9.68
+ },
+ {
+  "word": "un",
+  "start": 9.88,
+  "end": 10.02
+ },
+ {
+  "word": "viaje",
+  "start": 10.02,
+  "end": 10.39
+ },
+ {
+  "word": "que",
+  "start": 10.39,
+  "end": 10.51
+ },
+ {
+  "word": "llevaba",
+  "start": 10.51,
+  "end": 10.99
+ },
+ {
+  "word": "a\u00f1os",
+  "start": 10.99,
+  "end": 11.32
+ },
+ {
+  "word": "posponiendo",
+  "start": 11.32,
+  "end": 12.07
+ },
+ {
+  "word": "y",
+  "start": 12.27,
+  "end": 12.36
+ },
+ {
+  "word": "el",
+  "start": 12.36,
+  "end": 12.47
+ },
+ {
+  "word": "resto",
+  "start": 12.47,
+  "end": 12.81
+ },
+ {
+  "word": "del",
+  "start": 12.81,
+  "end": 12.95
+ },
+ {
+  "word": "aumento",
+  "start": 12.95,
+  "end": 13.41
+ },
+ {
+  "word": "lo",
+  "start": 13.41,
+  "end": 13.52
+ },
+ {
+  "word": "manda",
+  "start": 13.52,
+  "end": 13.87
+ },
+ {
+  "word": "a",
+  "start": 13.87,
+  "end": 13.95
+ },
+ {
+  "word": "su",
+  "start": 13.95,
+  "end": 14.11
+ },
+ {
+  "word": "transferencia",
+  "start": 14.11,
+  "end": 14.77
+ },
+ {
+  "word": "autom\u00e1tica",
+  "start": 14.77,
+  "end": 15.61
+ },
+ {
+  "word": "Su",
+  "start": 15.93,
+  "end": 16.09
+ },
+ {
+  "word": "inversi\u00f3n",
+  "start": 16.09,
+  "end": 16.49
+ },
+ {
+  "word": "mensual",
+  "start": 16.49,
+  "end": 16.85
+ },
+ {
+  "word": "pasa",
+  "start": 16.85,
+  "end": 17.18
+ },
+ {
+  "word": "de",
+  "start": 17.18,
+  "end": 17.27
+ },
+ {
+  "word": "ochenta",
+  "start": 17.27,
+  "end": 17.76
+ },
+ {
+  "word": "a",
+  "start": 17.76,
+  "end": 17.81
+ },
+ {
+  "word": "ciento",
+  "start": 17.81,
+  "end": 18.2
+ },
+ {
+  "word": "veinte",
+  "start": 18.2,
+  "end": 18.53
+ },
+ {
+  "word": "d\u00f3lares",
+  "start": 18.53,
+  "end": 19.11
+ },
+ {
+  "word": "sin",
+  "start": 19.11,
+  "end": 19.39
+ },
+ {
+  "word": "que",
+  "start": 19.39,
+  "end": 19.51
+ },
+ {
+  "word": "su",
+  "start": 19.51,
+  "end": 19.66
+ },
+ {
+  "word": "vida",
+  "start": 19.66,
+  "end": 19.89
+ },
+ {
+  "word": "diaria",
+  "start": 19.89,
+  "end": 20.24
+ },
+ {
+  "word": "se",
+  "start": 20.24,
+  "end": 20.38
+ },
+ {
+  "word": "sienta",
+  "start": 20.38,
+  "end": 20.76
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 20.76,
+  "end": 21.04
+ },
+ {
+  "word": "apretada",
+  "start": 21.04,
+  "end": 21.67
+ },
+ {
+  "word": "Ojo",
+  "start": 22.07,
+  "end": 22.44
+ },
+ {
+  "word": "que",
+  "start": 22.57,
+  "end": 22.65
+ },
+ {
+  "word": "el",
+  "start": 22.65,
+  "end": 22.73
+ },
+ {
+  "word": "wabi",
+  "start": 22.73,
+  "end": 22.99
+ },
+ {
+  "word": "sabi",
+  "start": 22.99,
+  "end": 23.3
+ },
+ {
+  "word": "tampoco",
+  "start": 23.3,
+  "end": 23.75
+ },
+ {
+  "word": "es",
+  "start": 23.75,
+  "end": 23.88
+ },
+ {
+  "word": "una",
+  "start": 23.88,
+  "end": 24.01
+ },
+ {
+  "word": "excusa",
+  "start": 24.01,
+  "end": 24.53
+ },
+ {
+  "word": "para",
+  "start": 24.53,
+  "end": 24.75
+ },
+ {
+  "word": "no",
+  "start": 24.75,
+  "end": 24.87
+ },
+ {
+  "word": "crecer",
+  "start": 24.87,
+  "end": 25.37
+ },
+ {
+  "word": "Si",
+  "start": 25.76,
+  "end": 25.95
+ },
+ {
+  "word": "una",
+  "start": 25.95,
+  "end": 26.15
+ },
+ {
+  "word": "mejora",
+  "start": 26.15,
+  "end": 26.57
+ },
+ {
+  "word": "de",
+  "start": 26.57,
+  "end": 26.64
+ },
+ {
+  "word": "verdad",
+  "start": 26.64,
+  "end": 27.04
+ },
+ {
+  "word": "te",
+  "start": 27.04,
+  "end": 27.14
+ },
+ {
+  "word": "cambia",
+  "start": 27.14,
+  "end": 27.47
+ },
+ {
+  "word": "la",
+  "start": 27.47,
+  "end": 27.6
+ },
+ {
+  "word": "vida",
+  "start": 27.6,
+  "end": 28.01
+ },
+ {
+  "word": "como",
+  "start": 28.15,
+  "end": 28.38
+ },
+ {
+  "word": "mudarte",
+  "start": 28.38,
+  "end": 28.83
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 28.83,
+  "end": 29.01
+ },
+ {
+  "word": "cerca",
+  "start": 29.01,
+  "end": 29.35
+ },
+ {
+  "word": "del",
+  "start": 29.35,
+  "end": 29.5
+ },
+ {
+  "word": "trabajo",
+  "start": 29.5,
+  "end": 30.06
+ },
+ {
+  "word": "o",
+  "start": 30.17,
+  "end": 30.27
+ },
+ {
+  "word": "pagar",
+  "start": 30.27,
+  "end": 30.57
+ },
+ {
+  "word": "un",
+  "start": 30.57,
+  "end": 30.73
+ },
+ {
+  "word": "curso",
+  "start": 30.73,
+  "end": 31.2
+ },
+ {
+  "word": "o",
+  "start": 31.2,
+  "end": 31.24
+ },
+ {
+  "word": "una",
+  "start": 31.24,
+  "end": 31.62
+ },
+ {
+  "word": "certificaci\u00f3n",
+  "start": 31.62,
+  "end": 32.42
+ },
+ {
+  "word": "que",
+  "start": 32.42,
+  "end": 32.53
+ },
+ {
+  "word": "te",
+  "start": 32.53,
+  "end": 32.68
+ },
+ {
+  "word": "haga",
+  "start": 32.68,
+  "end": 32.9
+ },
+ {
+  "word": "ganar",
+  "start": 32.9,
+  "end": 33.19
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 33.19,
+  "end": 33.6
+ },
+ {
+  "word": "eso",
+  "start": 33.75,
+  "end": 34.06
+ },
+ {
+  "word": "no",
+  "start": 34.06,
+  "end": 34.25
+ },
+ {
+  "word": "es",
+  "start": 34.25,
+  "end": 34.38
+ },
+ {
+  "word": "lifestyle",
+  "start": 34.38,
+  "end": 34.95
+ },
+ {
+  "word": "creep",
+  "start": 34.95,
+  "end": 35.3
+ },
+ {
+  "word": "es",
+  "start": 35.51,
+  "end": 35.74
+ },
+ {
+  "word": "estrategia",
+  "start": 35.74,
+  "end": 36.49
+ },
+ {
+  "word": "La",
+  "start": 36.9,
+  "end": 37.02
+ },
+ {
+  "word": "pregunta",
+  "start": 37.02,
+  "end": 37.42
+ },
+ {
+  "word": "no",
+  "start": 37.42,
+  "end": 37.63
+ },
+ {
+  "word": "es",
+  "start": 37.63,
+  "end": 37.87
+ },
+ {
+  "word": "necesito",
+  "start": 38.09,
+  "end": 38.71
+ },
+ {
+  "word": "algo",
+  "start": 38.71,
+  "end": 38.93
+ },
+ {
+  "word": "mejor",
+  "start": 38.93,
+  "end": 39.37
+ },
+ {
+  "word": "sino",
+  "start": 39.84,
+  "end": 40.33
+ },
+ {
+  "word": "esto",
+  "start": 40.71,
+  "end": 41.02
+ },
+ {
+  "word": "me",
+  "start": 41.02,
+  "end": 41.16
+ },
+ {
+  "word": "hace",
+  "start": 41.16,
+  "end": 41.34
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 41.34,
+  "end": 41.56
+ },
+ {
+  "word": "libre",
+  "start": 41.56,
+  "end": 41.98
+ },
+ {
+  "word": "o",
+  "start": 42.18,
+  "end": 42.26
+ },
+ {
+  "word": "solo",
+  "start": 42.26,
+  "end": 42.55
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 42.55,
+  "end": 42.8
+ },
+ {
+  "word": "ocupada",
+  "start": 42.8,
+  "end": 43.25
+ },
+ {
+  "word": "pag\u00e1ndolo",
+  "start": 43.25,
+  "end": 43.89
+ }
+]

@@ -1,0 +1,7 @@
+file '/home/user/stickstory/StickStory-Pack/02-videos/jensen-es/vo/seg1.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/jensen-es/vo/gap.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/jensen-es/vo/seg2.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/jensen-es/vo/gap.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/jensen-es/vo/seg3.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/jensen-es/vo/gap.wav'
+file '/home/user/stickstory/StickStory-Pack/02-videos/jensen-es/vo/seg4.wav'

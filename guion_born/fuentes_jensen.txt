@@ -1,0 +1,36 @@
+FUENTES — ¿Y si hubieras nacido como Jensen Huang?
+
+Infancia y familia
+- Nacimiento 17-feb-1963, Tainan; padre ingeniero químico, madre maestra; Tailandia; Oneida: Britannica, "Jensen Huang".
+- Madre y las 10 palabras diarias del diccionario: CNBC (2018), discurso de graduación / entrevista.
+- Oneida Baptist Institute, baños, hermano en granja de tabaco, compañero de cuarto de 17 años: NPR (2012); Fortune y entrevista con Joe Rogan (2025). El intercambio lectura/pesas aparece en fuentes secundarias → va con "según se ha contado".
+- "Me encantó estar ahí" y donación de US$2M para Huang Hall: Oneida Baptist Institute / NPR.
+- "Más baños que todos ustedes juntos": charla en Stanford (2024), reportada por varios medios.
+- Preparatoria Aloha (Oregon), adelantado dos grados, Denny's a los 15 (lavaplatos, ayudante, mesero): Fortune (Denny's), Oregon State University.
+
+Estudios y primeros empleos
+- OSU, ingeniería eléctrica, 1984; Lori Mills, compañera de laboratorio: Oregon State University (College of Engineering).
+- AMD y LSI Logic: Britannica / Nvidia (biografía oficial).
+- Maestría en Stanford, 1992, 8 años: Stanford Engineering.
+
+NVIDIA
+- Fundación 5-abr-1993 con Malachowsky y Priem, Denny's de San José, placa (2023): Nvidia; Fortune.
+- US$40,000 iniciales: reportado por varios medios → "según se ha reportado". Sequoia como inversionista: Nvidia / Sequoia. (No se usa la cifra de US$20M.)
+- Nombre NV / "invidia": explicación pública de la empresa y de sus fundadores.
+- NV1 (1995), contrato con Sega, Irimajiri, US$5M, "seis meses de vida", venta de Sega en ~US$15M, agradecimiento en 2024: Tom's Hardware, TechSpot, BGR (cobertura de 2024 del relato de Huang).
+- RIVA 128 (1997): Nvidia / historia de la empresa.
+- Salida a bolsa 22-ene-1999; GeForce 256 presentada como "la primera GPU": Nvidia.
+- Xbox (contrato del año 2000, consola de 2001): Microsoft / Nvidia.
+- CUDA (nov-2006): Nvidia.
+- AlexNet 2012, entrenada con dos GTX 580: artículo de Krizhevsky, Sutskever y Hinton (2012).
+- DGX-1 entregada a OpenAI (2016): blog de Nvidia.
+- US$1 billón el 30-may-2023: RTÉ, Fortune. US$4 billones el 9-jul-2025: Motley Fool / Reuters. US$5 billones el 29-oct-2025: Fox Business, TechCrunch, Al Jazeera.
+- "Nadie en su sano juicio lo haría": podcast Acquired (oct-2023), reportado por Fortune.
+
+2026 (solo hechos confirmados)
+- GTC marzo 2026: plataforma Vera Rubin, bastidores NVL72 con 72 GPU Rubin; demanda estimada de ~US$1 billón en Blackwell + Rubin hasta 2027: Data Center Knowledge y cobertura de GTC 2026.
+- "Absolutamente no" a fundarla de nuevo (2026): entrevista en How I Built This.
+
+Lo que NO se incluye (sin confirmar o con fuentes contradictorias)
+- Valor de mercado exacto en 2026, "30 días de quiebra", cifras de despidos, ranking de tenis de mesa, tatuaje del logo, anécdotas de la chaqueta de cuero, temas personales de 2026.
+- Nota: el PIB es una medida de flujo anual y el valor de mercado no; la comparación del cap. VIII se plantea solo como referencia de escala.

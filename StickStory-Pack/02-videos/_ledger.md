@@ -1,0 +1,24 @@
+# Anti-template ledger (read before planning; update after every final video)
+video | scene | location / environment | composition | signature mechanic | camera path | characters (look/outfit) | chart/map type
+--- | --- | --- | --- | --- | --- | --- | ---
+_example-ram | 1 | night gamer room (window city, shelf, hex LEDs) | desk reaction + monitor product page | price freeze + ring + label, counter to red, recoil | wide → push to monitor → freeze → glide back → punch-in | Sam: spiky hair, violet hoodie | -
+_example-ram | 2 | black card | caption card + chip | handwritten type, 3D chip flip, shockwave | static → zoom-through | - | -
+_example-ram | 3 | tilted night world map (Pacific) | beams + icons + routes | RAM→HBM flip, freeze ring, chips flow to Taiwan GPU | wide tilt 18° → glide to Korea tilt 50° → pull back | - | map: beams + routes
+_example-ram | 4 | same room, PC case | detail → character | empty slots ring, sad hold of last stick | close on case → long glide to Sam | Sam sad | -
+_example-ram | 5 | glossy grid stage | 3D bars | hero bar shoots up, +90% slam, quarter bracket | tilt 64° → crane to 50° | - | 3D bars
+Topics already made: RAM prices 2026 (sample only)
+ugly-businesses-10k P1 | 1 | night backyard (fence, doghouse, hedge fg) | bust behind hedge, phone reveal | scooping → phone buzz → freeze+ring phone, payment toast | wide → push to phone → freeze → glide to face | Danny: swoop brown hair, green work hoodie | -
+ugly-businesses-10k P1 | 2,3,4 | dark stages | 4 icon tiles; cash stack; goal tubes | tile slam per word; stacking bundles + counter; tubes fill, ring the winner, WHY? | slow push | - | goal tubes (new form)
+ugly-businesses-10k P1 | 5,7,11,14 | grey office (window street, clock, cubicle, monitor) | desk single + boss two-shot | clock sweep 9→5, calendar fills, report throw, bank balance ring, glove snap | push / glide monitor→two-shot / punch-ins | Danny grey suit blue tie; Boss bald mustache rect glasses navy suit | -
+ugly-businesses-10k P1 | 6,8,9 | rainy traffic; phone feed; office window | side-view jam; phone in hand; van through window | ads pop/crack/fall; van freeze + ring | pan; push; window push | Danny in car | -
+ugly-businesses-10k P1 | 10,12,13,15 | stages | 3D flip cards; month cash stacks; scorecard; sticky note + gauge | card flips + sticker slap; REVENUE slam + ring, icons bite stacks; pips fill; folders, gauge needle, START flag | card-to-card glides | Danny presenter | month stacks, gauge
+Topics made: 12 Ugly Businesses (Part 1)
+ugly-businesses-10k P2 | #1-3 | sunny backyard (day plates), dawn/day street (houses, driveway, curb, road), top-down town map, dark stages | number card, swinging price tags, town map routes/churn, phone notifications, pro-tip panel, scorecard | walk-in/scoop/gate; bin lid + stink → rig spray clean; garbage truck then rig cleaning bins in sequence; driveway grime wipe reveal; census freeze+ring; card trio | pushes, map crane into street | Danny green work hoodie | goal-free: bins grid counter, money split bar, map clusters
+Topics made: 12 Ugly Businesses (Part 2: #1-3)
+ugly-businesses-10k P3 | #4-6 | night/dawn store parking lot; restaurant kitchen; garage (junk/empty) | machine-push bust, trap-box bust, couch-carry two-shot | lines paint on, stencils pop, season wheel, pipe cutaway with fat flow, route of restaurants, faux-3D franchise bars + ring goal, truck-fill pricing | pushes + map cranes | Danny + Helper (spiky black hair, orange hoodie) | faux-3D bars (franchise), cost bar
+Topics made: 12 Ugly Businesses (Part 3: #4-6)
+ugly-businesses-10k P4 | #7-9 | construction site (frame house, fence, lumber fg); gravel yard; ground cutaway; rural top-down roads | roll-off drop/haul, Danny behind lumber + porta-potty door gag | dumpster turns on map, idle-dumpster freeze+ring, $3.3B + 3,500 unit grid, steady-base line chart with event spikes, margin slider, septic cutaway fill + backup, pie with 10% slice ring | pushes | Danny | line chart (base+spikes), pie
+Topics made: 12 Ugly Businesses (Part 4: #7-9)
+ugly-businesses-10k P5 | #10-12 + recap | dim hallway w/ tape (biohazard bin fg); laundromat (spinning drums, folding table fg); restaurant kitchen (pest, counter overlay) | hazmat Danny w/ respirator, polo pest Danny | referral web, job-step checklist, revenue band bar, disputed % duel + ring, lease freeze+ring, donuts 74%/58% + ring, $136K→$11.4K slam, 12-tile recap, money-tier columns, route waves "again" | pushes | Danny (hazmat white, purple tee, teal polo) | donuts, band bar
+Topics made: 12 Ugly Businesses (Part 5: #10-12 + recap)
+ugly-businesses-10k P6 | outro | whiteboard + presenter; money stack bites; donut compare; 3 keys; census callback ring; checklist ring; icon ring around Danny; dawn street; van drive-off; comments card; disclaimer card | - | Danny | donuts

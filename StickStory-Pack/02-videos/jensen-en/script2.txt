@@ -1,0 +1,51 @@
+    Nineteen ninety-three. Remember the Denny's where you washed dishes? Now you're sitting in another one, but this time as a customer. You meet up with two engineers, Chris Malachowsky and Curtis Priem, at a Denny's in East San Jose. Over coffee and breakfast plates, you spend hours talking about a bet: that personal computers are going to need a chip dedicated just to graphics, and that three-D video games are going to be the way into that market.
+
+ Back then, almost all of a computer's graphics are handled by the main processor, and doing it well is painfully slow. Your idea is that a specialized chip could do that work way faster. And gamers are the perfect first customers, because they always want more realism and they're willing to pay for it.
+
+ On April fifth, nineteen ninety-three, you found the company. Reportedly, the three of you start with about forty thousand dollars of your own money, and later you land backing from venture capital firms like Sequoia. In the early days, your files are labeled N-V, for "next version," and that's where the final name comes from. It sounds a lot like "invidia," the Latin word for envy. NVIDIA. And at thirty, you become its CEO.
+
+    The problem is, you're not the only ones with this idea. Dozens of companies pop up in those years trying to make graphics chips, and almost all of them are going to disappear. Thirty years later, that Denny's will have a plaque on the booth where it all started. But in nineteen ninety-three, nobody knows if NVIDIA will survive even a couple of years.
+
+ Your first chip, the N-V-one, comes out in nineteen ninety-five, and it flops. It uses a way of drawing three-D graphics that the rest of the industry decides not to follow, and almost nobody buys it.
+
+ On top of that, NVIDIA has a contract with Sega to develop the graphics chip for its next console. But you realize the technology you picked is the wrong one, and that sticking with it could sink both companies. So you do something really hard: you go to the head of Sega of America, Shoichiro Irimajiri, explain that NVIDIA can't finish the project, and ask him to pay you the rest of the contract anyway, as an investment in the company. By your own account, you warn him that the money will most likely be lost.
+
+  Irimajiri says yes. Sega invests five million dollars in NVIDIA. And you'll say later that, with that money, the company had about six months to live.
+
+    Six months to get it right. This time, the team stops fighting the industry and designs a chip that follows the standards everyone else is using: the RIVA one twenty-eight. It comes out in nineteen ninety-seven and sells really well, so well that it saves the company just as the money was running out.
+
+    Years later, Sega will sell its NVIDIA stock for about fifteen million dollars, three times what it put in. Sounds like a great deal, until you think about what those shares would be worth today. And in twenty twenty-four, with NVIDIA now a giant, you'll publicly thank Sega and Irimajiri for believing in you when nobody else did.
+
+ In January nineteen ninety-nine, NVIDIA goes public. That same year, you launch the GeForce two fifty-six, and the company markets it with a brand-new name: the GPU, the graphics processing unit. The next year, Microsoft picks NVIDIA to make the graphics chip for its very first console, the Xbox. For years, that's what NVIDIA is to the world: the graphics card brand for gamers.
+
+ But you see something more. A GPU doesn't do one huge calculation at a time; it does thousands of small calculations all at once. And that's useful for a lot more than drawing explosions in a video game. It can simulate weather, analyze molecules, or crunch massive amounts of data.
+
+    So in two thousand six, NVIDIA launches CUDA, a platform that lets any programmer use those cards for calculations that have nothing to do with gaming. And here's the part a lot of people miss: CUDA isn't a chip. It's software. It's the tool that gets scientists and programmers used to working with NVIDIA chips, and once all their code is written that way, switching to another brand gets really expensive.
+
+    For years, that bet looks like money down the drain, and a lot of people on Wall Street don't get why a gaming card company is spending so much on it. Until twenty twelve. That year, a University of Toronto student named Alex Krizhevsky and his team train a neural network on two NVIDIA gaming cards, and they win a global image recognition competition by a mile. That model, called AlexNet, becomes a turning point, and AI researchers figure out that your gaming chips are exactly what they've been looking for.
+
+ Four years later, in twenty sixteen, you personally deliver NVIDIA's first AI supercomputer, the D-G-X-one, to a small lab that almost nobody has heard of yet. It's called OpenAI.
+
+ November twenty twenty-two. OpenAI launches ChatGPT, trained on thousands of NVIDIA GPUs, and within a few months every big tech company wants the same thing: your chips. Training these models takes massive data centers, and at the heart of almost all of them are NVIDIA cards running CUDA. The bet that looked like wasted money for years turns into the hardest advantage to copy in the entire industry.
+
+ On May thirtieth, twenty twenty-three, NVIDIA becomes the first chip company worth one trillion dollars. And that's just the beginning. On July ninth, twenty twenty-five, it becomes the first company in history worth four trillion dollars. And on October twenty-ninth of that same year, the first to hit five trillion.
+
+ To put that in perspective: the company that started in a diner booth with forty thousand dollars ends up worth more than an entire year of economic output for almost any country on Earth.
+
+    By then, you're recognized everywhere, wearing your black leather jacket at every keynote. But when people ask if you'd start a company again, your answer surprises everyone. In a twenty twenty-three interview, you say nobody in their right mind would do it, that you wouldn't do it, and that an entrepreneur's real superpower is not knowing how hard it's going to be.
+
+ It's the same idea as those ten words a day, just seen from the other side: if, as a kid, you'd thought about the whole dictionary, maybe you never would have started.
+
+ In March twenty twenty-six, at NVIDIA's annual developer conference, you unveil the next generation of its AI platform: Vera Rubin, which packs seventy-two of its new Rubin chips into a single server rack. And the company talks about roughly one trillion dollars in demand for its Blackwell and Rubin chips through twenty twenty-seven.
+
+ That same year, in another interview, you're asked again if you'd start NVIDIA all over, knowing everything that's coming. And you give the same answer: "Absolutely not." Not because you regret what you built, but because if you'd known how hard it was going to be, you might never have had the nerve to start.
+
+ Two lives. In one, you're a nine-year-old kid cleaning bathrooms at a boarding school in Kentucky, helping your roommate learn to read, and years later, washing dishes at a Denny's. In the other, you're running the company that builds the heart of artificial intelligence on this planet.
+
+ In between, there's a chip that flopped, a contract you had to walk away from, six months to live, a bet on software that nobody understood for years, and a student in Toronto who used gaming cards in a way nobody had imagined.
+
+    And it all started in a house in Thailand, with a mom who didn't speak English, a dictionary, and ten words a day. How hard can it be?
+
+ Not bad for a kid who landed in Kentucky without speaking English and got stuck cleaning the bathrooms. You lost money, came within six months of shutting down, and spent years betting on something nobody understood, and you kept going anyway.
+
+ So tell me in the comments: if you knew everything that was coming, would you start NVIDIA? And who should we be born as next?

@@ -1,0 +1,303 @@
+ESTILO: Hand-painted 2D anime-inspired illustration, soft watercolor textures, delicate clean ink linework, warm golden-hour lighting, gentle film grain, detailed painterly backgrounds, expressive characters with natural proportions, calm cinematic composition, 16:9 widescreen, high detail. Absolutely no text, no letters, no numbers, no words, no logos, no brand names, no readable signs or labels anywhere in the image. Blank signs, blank screens, blank book covers, no writing on any surface.
+PERSONAJES: las imágenes 1 a 3 son las fichas de los personajes; súbelas como referencia en Flow cada vez que ese personaje aparezca.
+ANIMACIÓN: las imágenes 4 a 28 se animan en Flow (usa la imagen como primer cuadro, clip de 8 s). Cada una trae debajo su prompt de animación.
+
+1. Character reference sheet of MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, friendly tired expression, wearing light blue dental scrubs: front view, side view and three-quarter view, standing, plain light background.
+
+2. Character reference sheet of HANI, a Japanese woman aged 31 in the year 1904, black hair in a neat traditional Meiji-era bun, intelligent determined eyes, dark indigo kimono with a simple obi: front view, side view and three-quarter view, standing, plain light background.
+
+3. Character reference sheet of OBAA-CHAN, a Japanese grandmother aged 78 from Okinawa, short silver hair, warm wrinkled smile, small round frame, light patterned cotton blouse and loose gray pants: front view, side view and three-quarter view, standing, plain light background.
+
+4. Early morning in a small American apartment bedroom, a smartphone on the nightstand lighting up with a blank glowing notification, soft sunrise through the blinds, MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, asleep under the blanket in the background.
+ANIMACIÓN: The phone screen lights up and vibrates gently on the nightstand, morning light slowly grows across the room, Megan stirs under the blanket, slow push-in toward the phone. No speech, no music, no on-screen text.
+
+5. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, light blue dental scrubs, standing at her kitchen counter late in the month, opening a nearly empty wallet with only a few coins inside, worried face.
+ANIMACIÓN: Megan opens the wallet, looks inside and lets out a quiet sigh, a single coin slides out and spins on the counter, subtle handheld camera. No speech, no music, no on-screen text.
+
+6. A paper wall calendar hanging on a refrigerator with blank pages, a magnet holding it, kitchen in soft afternoon light.
+ANIMACIÓN: The calendar pages flip quickly one after another as if time is speeding through the month, light in the kitchen shifts from morning to evening, static camera. No speech, no music, no on-screen text.
+
+7. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, wearing a plain gray hoodie, walking past bright fancy store windows on a city street without stopping, holding a simple coffee cup.
+ANIMACIÓN: Megan walks past the shop windows, glances at them briefly and keeps walking, tracking shot moving with her. No speech, no music, no on-screen text.
+
+8. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, eating a simple home dinner alone at a small table on a quiet Friday night, city lights through the window.
+ANIMACIÓN: Megan takes a bite and looks out the window thoughtfully, city lights twinkle outside, very slow push-in. No speech, no music, no on-screen text.
+
+9. Extreme close-up of a young woman's open hands holding paper money that is turning into water and slipping between her fingers, dramatic soft lighting, dark background.
+ANIMACIÓN: The paper bills slowly melt into clear water and drip between the fingers, droplets catching the light, slow motion. No speech, no music, no on-screen text.
+
+10. A busy American city crosswalk at sunset, a large diverse crowd of working people in uniforms and casual clothes walking home tired, warm orange light.
+ANIMACIÓN: The crowd crosses the street, camera slowly cranes up to reveal more and more people, warm light flickering between buildings. No speech, no music, no on-screen text.
+
+11. An antique hand-bound notebook from 1904 lying on an old wooden desk, warm glow coming from inside its pages, dust floating in a beam of light.
+ANIMACIÓN: The notebook cover opens by itself, pages flutter, a warm golden glow rises from inside, dust particles swirl in the light beam, slow push-in. No speech, no music, no on-screen text.
+
+12. Glowing golden coins floating out of an antique open notebook toward the open hands of MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, magical warm light.
+ANIMACIÓN: Coins rise one by one out of the notebook and drift gently into Megan's hands, she looks surprised and smiles, soft sparkles. No speech, no music, no on-screen text.
+
+13. A beautiful Japanese bento box on a wooden table, lid slightly lifted, compartments with rice, grilled salmon, broccoli and rolled omelet, and a few shiny coins peeking out of one compartment.
+ANIMACIÓN: The lid lifts off slowly, steam rises from the rice, the coins catch the light and sparkle, slow orbiting camera. No speech, no music, no on-screen text.
+
+14. A Kenyan woman environmental activist in her sixties wearing a bright traditional patterned dress and headwrap, kneeling to plant a young tree with a group of village women, green hills of Kenya under a wide sky.
+ANIMACIÓN: The woman presses soil around the sapling with her hands, the women around her smile, wind moves the leaves and grass, gentle camera rise. No speech, no music, no on-screen text.
+
+15. A tall stack of blank monthly payment envelopes on a table next to a shattered smartphone, being blown away by a gentle wind, soft light.
+ANIMACIÓN: A breeze lifts the envelopes one by one and carries them away out of frame until the table is clear, the cracked phone remains, static camera. No speech, no music, no on-screen text.
+
+16. A crowded Tokyo stock exchange trading floor in December 1989, euphoric traders in suits cheering, paper slips in the air, giant blank glowing boards, bubble-era excitement.
+ANIMACIÓN: Traders cheer and throw paper slips in the air, then the lights slowly dim and the crowd falls silent, camera slowly pulls back. No speech, no music, no on-screen text.
+
+17. An old wooden Japanese tansu dresser in a quiet home, one drawer half open revealing neat bundles of paper money with no readable numbers, dust in the air.
+ANIMACIÓN: The drawer slides open slowly, dust rises in a beam of light, the money bundles stay perfectly still, slow push-in. No speech, no music, no on-screen text.
+
+18. OBAA-CHAN, a Japanese grandmother aged 78 from Okinawa, short silver hair, warm wrinkled smile, small round frame, light patterned cotton blouse, sitting at a low table teaching her small grandchild to drop coins into a ceramic piggy bank, warm home light.
+ANIMACIÓN: The child drops a coin into the piggy bank, the grandmother nods and smiles, the child claps happily, gentle handheld camera. No speech, no music, no on-screen text.
+
+19. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, sitting alone at her kitchen table looking puzzled at a pile of bills and receipts with no readable writing.
+ANIMACIÓN: Megan picks up a receipt, frowns, sets it down and rubs her forehead, slow push-in. No speech, no music, no on-screen text.
+
+20. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, at her kitchen table with an open notebook, a pen and a calculator, a small glass jar of coins glowing softly in the corner of the table.
+ANIMACIÓN: Megan taps the calculator and writes in the notebook, a coin appears and drops into the glowing jar, slow camera slide. No speech, no music, no on-screen text.
+
+21. Close-up of a clear glass jar slowly filling with coins on a sunny windowsill.
+ANIMACIÓN: Coins fall into the jar one after another, the level rises, sunlight sparkles on the glass, static camera. No speech, no music, no on-screen text.
+
+22. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, standing on a small apartment balcony at dusk looking at the Columbus, Ohio skyline, thoughtful expression.
+ANIMACIÓN: The wind moves Megan's hair, city lights switch on one by one across the skyline, slow orbit around her. No speech, no music, no on-screen text.
+
+23. A Tokyo street at night in 1904, wooden houses, paper lanterns and gas lamps, a rickshaw passing, Meiji-era pedestrians in kimonos, cinematic atmosphere.
+ANIMACIÓN: The rickshaw rolls past, lanterns sway, a lamp flickers, slow lateral pan along the street. No speech, no music, no on-screen text.
+
+24. HANI, a Japanese woman aged 31 in 1904, black hair in a neat Meiji-era bun, dark indigo kimono, sitting at a low wooden desk by an oil lamp with a blank notebook, a ruler and a pencil, focused expression.
+ANIMACIÓN: Hani picks up the pencil and ruler and begins to draw, the oil lamp flame flickers, slow push-in toward her face. No speech, no music, no on-screen text.
+
+25. Meiji-era Japanese families working hard at sunrise: farmers bent over rice paddies and small merchants opening their wooden shops, golden mist.
+ANIMACIÓN: Farmers move through the rice paddies, a merchant slides open a wooden shop door, the sun rises over the mist, slow wide pan. No speech, no music, no on-screen text.
+
+26. Close-up of a woman's hands drawing straight columns on a blank notebook page with a wooden ruler and a pencil, oil lamp light, no writing, only lines.
+ANIMACIÓN: The pencil slides along the ruler drawing clean vertical lines one after another, soft flickering light, macro close-up. No speech, no music, no on-screen text.
+
+27. HANI, a Japanese woman aged 31 in 1904, black hair in a neat Meiji-era bun, dark indigo kimono, looking at a finished notebook page with quiet satisfaction, oil lamp glow, night outside the paper window.
+ANIMACIÓN: Hani looks at the page, smiles softly and gently closes the notebook, the lamp flame sways, slow pull-back. No speech, no music, no on-screen text.
+
+28. A modern Tokyo bookstore shelf filled with rows of identical household account books with blank covers, a customer's hand reaching for one, bright clean store light.
+ANIMACIÓN: A hand takes one book from the shelf, camera dollies along the rows of identical books. No speech, no music, no on-screen text.
+
+29. Top view of an open household account notebook with four empty columns, a pen and a wooden ruler beside it, a cup of green tea, soft morning light, no writing.
+
+30. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, light blue dental scrubs, at work in a bright dental clinic, organizing tools next to a dental chair.
+
+31. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, on her couch on a Monday evening writing in a small notebook with a half-amused smile.
+
+32. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, on Sunday staring at her notebook with wide surprised eyes, food delivery bags on the coffee table.
+
+33. A pile of paper food delivery bags with no logos stacked at an apartment door.
+
+34. A smartphone on a table showing three blank colorful app icons with no logos, a faint shadow of a hand hovering over it.
+
+35. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, at the end of the month holding a notebook full of handwritten scribbles with no readable writing, shocked expression.
+
+36. Close-up of a finger tapping a phone screen, the tap turning into tiny golden sparkles that vanish into the air.
+
+37. A small hourglass next to an open handwritten notebook, warm desk lamp, calm reflective mood.
+
+38. Dozens of floating blank app icons and a credit card zooming fast around a smartphone on one side, and on the other side a quiet notebook with a pen, a symbolic split image.
+
+39. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, at her laptop cancelling subscriptions, relieved smile, cozy lamp light.
+
+40. A fresh blank notebook page on the first day of a new month, sunrise light falling across the desk.
+
+41. Top view of a beautiful Japanese bento box with rice, grilled salmon, broccoli, pickles and rolled omelet in neat compartments.
+
+42. Japanese office workers eating homemade bento lunches together on a park bench under trees, relaxed atmosphere.
+
+43. Japanese schoolchildren in uniforms opening their bento boxes at their classroom desks, cheerful mood.
+
+44. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, light blue dental scrubs, standing in line at a busy salad and sandwich counter near the clinic at lunchtime.
+
+45. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, light blue dental scrubs, paying at a tablet screen on a restaurant counter with a blank display, slightly uncomfortable face.
+
+46. Side by side on a table: a paper takeout bag with no logo and a reusable lunch container with homemade rice, chicken and vegetables.
+
+47. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, cooking on Sunday night in her small kitchen, a big pot of rice, chicken and vegetables, meal-prep containers lined up.
+
+48. An open refrigerator with neatly stacked homemade lunch containers, soft fridge light.
+
+49. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, light blue dental scrubs, hungry and rushed in a crowded food court, staring at many choices, overwhelmed.
+
+50. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, casual clothes, laughing at a Friday lunch with two coworkers in a cozy diner.
+
+51. The same Kenyan woman environmental activist in a bright traditional patterned dress and headwrap, surrounded by thousands of young tree seedlings in a green nursery in Kenya.
+
+52. The Kenyan woman environmental activist in a bright patterned dress walking along a winter street in Tokyo in 2005, curious and inspired, surrounded by Japanese pedestrians in coats.
+
+53. OBAA-CHAN, a Japanese grandmother aged 78 from Okinawa, short silver hair, small round frame, light patterned cotton blouse, frowning gently at a young man about to throw a working umbrella into a trash bin.
+
+54. OBAA-CHAN, a Japanese grandmother aged 78 from Okinawa, short silver hair, warm wrinkled smile, light patterned cotton blouse, mending a shirt with needle and thread by a sunny window.
+
+55. An old Japanese repairman in a tiny cluttered repair shop fixing a vintage radio with small tools, warm lamp light.
+
+56. Close-up of a ceramic tea bowl repaired with glowing golden seams in the kintsugi style, dark elegant background.
+
+57. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, light blue dental scrubs, in a parking lot in the morning, her phone falling from her hand and the screen cracking on the asphalt, frozen dramatic moment.
+
+58. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, in a bright phone store while a smiling salesman shows her a shiny new phone with a blank screen, she hesitates.
+
+59. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, holding her cracked phone and thinking carefully, a thoughtful glow around her.
+
+60. A repair technician at a small phone repair shop replacing a cracked smartphone screen with precise tools, close-up of hands.
+
+61. An old rusty car on a lift in a mechanic's garage, the mechanic shaking his head at a long repair list with no readable writing.
+
+62. A Japanese woman writer in her fifties at a desk in 2009, finishing a manuscript, calm confident expression, tidy bright room.
+
+63. A symbolic triptych: a hand pushing away a shopping bag, a hand dropping old items into a donation box, and a person walking away from a pile of clutter into an open clean space.
+
+64. Bookstore shelves full of decluttering books with blank covers, readers browsing.
+
+65. A calm minimalist Japanese room with tatami floor, one plant and soft natural light, almost empty.
+
+66. A hand politely refusing a free promotional bag at a store entrance, close-up, soft daylight.
+
+67. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, opening an overflowing closet full of clothes with tags still attached, surprised.
+
+68. An air fryer and a pair of headphones laid out on a bed next to folded clothes with tags, ready to be sold.
+
+69. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, photographing the air fryer with her phone to sell it online, focused.
+
+70. A buyer picking up a box at Megan's apartment door and handing her cash, friendly exchange, hallway light.
+
+71. A small sturdy safe on a shelf with a soft protective glow around it, a few bills inside, symbolizing an emergency cushion.
+
+72. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, in bed at midnight closing her laptop instead of buying something, phone light on her face, calm decision.
+
+73. An Okinawa coastal village with low houses, stone walls, hibiscus flowers and a turquoise sea, bright sunny day.
+
+74. OBAA-CHAN, a Japanese grandmother aged 78 from Okinawa, short silver hair, warm wrinkled smile, light patterned cotton blouse, with other elderly Okinawans at a table, hands together before eating a simple meal.
+
+75. Small Japanese bowls of food on a wooden tray, each bowl only partly filled, simple and balanced, top view.
+
+76. OBAA-CHAN, a Japanese grandmother aged 78 from Okinawa, short silver hair, warm wrinkled smile, light patterned cotton blouse, working happily in her vegetable garden under the sun, full of energy.
+
+77. A large clear glass pitcher filled exactly four fifths with gold coins, the top part empty, clean light background.
+
+78. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, watching small floating coins drift around her living room while playful cartoon hands representing cravings try to grab them.
+
+79. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, setting up an automatic transfer on her phone with a blank screen, determined smile, morning light.
+
+80. Two glass jars on a table, coins flowing automatically from a payday envelope into the smaller jar first, then into the bigger jar.
+
+81. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, eating a simple homemade dinner during a tight week, determined but calm.
+
+82. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, relaxed on her couch with tea a month later, light and peaceful mood.
+
+83. A destroyed Japanese industrial area after World War Two, broken factory buildings and workers starting to clear the rubble, gray morning light.
+
+84. A 1960s Japanese car factory, workers in clean uniforms gathered around an assembly line discussing a small improvement, cars in production.
+
+85. A factory worker pinning a blank suggestion card onto a board full of other blank cards, proud expression.
+
+86. A modern business school classroom, students of many nationalities listening to a lecture with a blank screen behind the professor.
+
+87. New Year's Eve fireworks over a city, a person staring at a huge mountain representing a giant goal, while next to it a gentle staircase of small steps leads upward.
+
+88. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, on the phone comparing car insurance offers on her laptop with blank screens, pleased expression.
+
+89. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, at a phone carrier counter switching to a cheaper plan, smiling.
+
+90. A staircase made of stacked coins rising gently upward, each step slightly higher, soft warm light.
+
+91. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, marking a check on a kitchen wall calendar with blank pages, month after month.
+
+92. A Japanese mother in a traditional home placing an envelope of cash into the drawer of an old wooden tansu dresser, quiet evening light.
+
+93. Close-up of an open wooden drawer packed with neat bundles of yen banknotes with no readable numbers, dim light.
+
+94. Two houses side by side: on the left a house where money sits still in a closed drawer gathering dust, on the right a house where coins have grown into a small green tree, symbolic illustration.
+
+95. A crowded Tokyo street during the 1989 economic bubble, flashy suits, taxis, bright lights, people celebrating.
+
+96. Early 1990s Tokyo, Japanese office workers in suits looking at a giant blank board with a sharp falling red arrow, shocked and worried faces.
+
+97. A young Japanese man in the 2000s watching his worried parents count money at the kitchen table, gray muted colors.
+
+98. February 2024, Tokyo traders in a modern office cheering in front of giant screens glowing green with no numbers, celebration.
+
+99. Japanese people of different ages opening investment accounts at a bright modern bank counter, smiling staff, blank documents.
+
+100. A balance scale: on one side a neat glowing piggy bank representing saving, on the other side a small plant growing from coins representing investing, the scale tilting toward the piggy bank.
+
+101. Coins dropping one by one into a glass jar beside wall calendar pages turning, symbolizing steady monthly saving.
+
+102. A small conveyor belt automatically dropping one coin into a jar at regular intervals, clean simple illustration.
+
+103. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, opening a retirement account on her laptop with a blank screen, focused and hopeful.
+
+104. A sturdy vault with three stacked glowing blocks inside, symbolizing three months of expenses saved as an emergency cushion.
+
+105. A woven basket holding hundreds of tiny company buildings and factories, symbolizing an index fund that holds the whole market.
+
+106. A time-lapse style illustration of a tree growing from a pile of coins: seedling, young tree and large tree in a row across the years.
+
+107. A 2008 Wall Street trading floor, traders in shock holding their heads, giant blank boards glowing red, chaotic mood.
+
+108. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, calmly sitting in a roller coaster car that goes up and down over a landscape shaped like a market chart.
+
+109. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, calmly sipping tea while a TV with a blank red screen shows panicked news in the background.
+
+110. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, a few years older, casual sweater, still dropping a coin into a jar with a steady calm smile.
+
+111. A slightly lopsided handmade ceramic teacup on a wooden table, soft side light, peaceful and simple.
+
+112. A weathered wooden bench in a Japanese moss garden, worn smooth by years, morning light.
+
+113. A quiet traditional Japanese tea house with tatami, an open sliding door to a small garden, serene atmosphere.
+
+114. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, light blue dental scrubs, receiving good news about a raise from her smiling clinic manager in an office.
+
+115. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, surrounded by floating temptations: a big luxury apartment, a shiny new car and glamorous nights out.
+
+116. A person walking while their shadow on the wall grows bigger and bigger, filled with shopping bags and expensive things, symbolizing lifestyle creep.
+
+117. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, content in her same cozy small apartment, plants and warm lamp light.
+
+118. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, casual jacket, smiling next to her older but well-kept compact car in a parking lot.
+
+119. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, travel outfit with a backpack, on a long-awaited trip walking through a Kyoto street lined with traditional wooden houses, joyful.
+
+120. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, studying at night for a professional certification with books and a laptop with a blank screen.
+
+121. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, at her kitchen table at sunrise looking at a full notebook, quiet pride.
+
+122. A thought bubble showing a mansion and a sports car popping like a soap bubble in front of a calm woman, symbolic illustration.
+
+123. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, holding an umbrella under a storm of falling bills and problems, completely dry and calm underneath.
+
+124. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, casual clothes, walking out of an office building with a box in her hands at sunset, calm and confident, not afraid.
+
+125. A split image: on the left a glamorous lifestyle scene full of shopping bags and luxury, on the right a quiet peaceful morning with coffee by a window, the right side glowing warmer.
+
+126. HANI, a Japanese woman aged 31 in 1904, black hair in a neat Meiji-era bun, dark indigo kimono, holding her finished notebook close to her chest by the window at dawn, gentle smile.
+
+127. Modern hands holding a household account notebook in 2026 next to a smartphone face down, warm cafe light.
+
+128. A wooden shelf displaying eight objects in a row: an old notebook, a bento box, a kintsugi bowl, an empty hanger, a small rice bowl, a tiny staircase of coins, a glass jar of coins and a lopsided teacup, soft light.
+
+129. MEGAN, an American woman aged 29, shoulder-length wavy auburn hair, light freckles, green eyes, plain gray hoodie, sitting by her apartment window at golden hour, looking toward the viewer with a warm calm smile.
+
+130. Character reference sheet of DAVID, the narrator, an elderly man aged about 70 with neatly combed white-gray hair, warm expressive face, kind eyes, navy blue suit, white shirt and red tie: front view, side view and three-quarter view, standing, plain light background.
+
+131. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, warm expressive face, navy blue suit, white shirt and red tie, standing in a cozy study lined with shelves, holding up an old hand-bound Japanese notebook toward the viewer with a curious smile, warm lamp light.
+ANIMACIÓN: David lifts the notebook toward the camera, raises an eyebrow and gives a knowing smile, dust floats in the lamp light, slow push-in. No speech, no music, no on-screen text.
+
+132. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, warm expressive face, navy blue suit, white shirt and red tie, raising one finger in a friendly "one important thing" gesture, calm serious expression, soft neutral background.
+
+133. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing between a pile of glowing phones full of blank app icons and a simple paper notebook, pointing at the notebook with a thoughtful smile.
+
+134. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing in front of a giant old wooden Japanese tansu dresser with its drawers stuffed with money, scratching his head with a puzzled expression.
+
+135. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, sitting on a park bench in a Japanese garden, explaining calmly with open hands, peaceful afternoon light.
+
+136. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, looking at a floating soap bubble that contains a mansion and a sports car, with a gentle skeptical smile.
+
+137. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, sitting in a comfortable armchair by a window at golden hour, holding a cup of tea and looking warmly at the viewer, closing scene.

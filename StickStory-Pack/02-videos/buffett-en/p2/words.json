@@ -1,0 +1,2867 @@
+[
+ {
+  "word": "Warren",
+  "start": 0.16,
+  "end": 0.57
+ },
+ {
+  "word": "Edward",
+  "start": 0.57,
+  "end": 0.94
+ },
+ {
+  "word": "Buffett",
+  "start": 0.94,
+  "end": 1.35
+ },
+ {
+  "word": "was",
+  "start": 1.35,
+  "end": 1.53
+ },
+ {
+  "word": "born",
+  "start": 1.53,
+  "end": 1.84
+ },
+ {
+  "word": "on",
+  "start": 1.84,
+  "end": 1.96
+ },
+ {
+  "word": "August",
+  "start": 1.96,
+  "end": 2.43
+ },
+ {
+  "word": "thirtieth",
+  "start": 2.43,
+  "end": 2.95
+ },
+ {
+  "word": "nineteen",
+  "start": 2.95,
+  "end": 3.46
+ },
+ {
+  "word": "thirty",
+  "start": 3.46,
+  "end": 4.05
+ },
+ {
+  "word": "in",
+  "start": 4.05,
+  "end": 4.16
+ },
+ {
+  "word": "Omaha",
+  "start": 4.16,
+  "end": 4.59
+ },
+ {
+  "word": "Nebraska",
+  "start": 4.59,
+  "end": 5.34
+ },
+ {
+  "word": "at",
+  "start": 5.47,
+  "end": 5.6
+ },
+ {
+  "word": "one",
+  "start": 5.6,
+  "end": 5.78
+ },
+ {
+  "word": "of",
+  "start": 5.78,
+  "end": 5.87
+ },
+ {
+  "word": "the",
+  "start": 5.87,
+  "end": 5.95
+ },
+ {
+  "word": "worst",
+  "start": 5.95,
+  "end": 6.52
+ },
+ {
+  "word": "possible",
+  "start": 6.52,
+  "end": 7.05
+ },
+ {
+  "word": "moments",
+  "start": 7.05,
+  "end": 7.58
+ },
+ {
+  "word": "the",
+  "start": 8.05,
+  "end": 8.14
+ },
+ {
+  "word": "United",
+  "start": 8.14,
+  "end": 8.51
+ },
+ {
+  "word": "States",
+  "start": 8.51,
+  "end": 8.94
+ },
+ {
+  "word": "had",
+  "start": 8.94,
+  "end": 9.08
+ },
+ {
+  "word": "just",
+  "start": 9.08,
+  "end": 9.45
+ },
+ {
+  "word": "entered",
+  "start": 9.45,
+  "end": 9.77
+ },
+ {
+  "word": "the",
+  "start": 9.77,
+  "end": 9.84
+ },
+ {
+  "word": "Great",
+  "start": 9.84,
+  "end": 10.13
+ },
+ {
+  "word": "Depression",
+  "start": 10.13,
+  "end": 10.7
+ },
+ {
+  "word": "Banks",
+  "start": 11.34,
+  "end": 11.64
+ },
+ {
+  "word": "were",
+  "start": 11.64,
+  "end": 11.76
+ },
+ {
+  "word": "collapsing",
+  "start": 11.76,
+  "end": 12.53
+ },
+ {
+  "word": "people",
+  "start": 12.53,
+  "end": 12.97
+ },
+ {
+  "word": "were",
+  "start": 12.97,
+  "end": 13.06
+ },
+ {
+  "word": "losing",
+  "start": 13.06,
+  "end": 13.43
+ },
+ {
+  "word": "their",
+  "start": 13.43,
+  "end": 13.55
+ },
+ {
+  "word": "savings",
+  "start": 13.55,
+  "end": 14.24
+ },
+ {
+  "word": "and",
+  "start": 14.24,
+  "end": 14.54
+ },
+ {
+  "word": "millions",
+  "start": 14.54,
+  "end": 15.0
+ },
+ {
+  "word": "were",
+  "start": 15.0,
+  "end": 15.16
+ },
+ {
+  "word": "out",
+  "start": 15.16,
+  "end": 15.27
+ },
+ {
+  "word": "of",
+  "start": 15.27,
+  "end": 15.38
+ },
+ {
+  "word": "work",
+  "start": 15.38,
+  "end": 15.72
+ },
+ {
+  "word": "His",
+  "start": 16.31,
+  "end": 16.48
+ },
+ {
+  "word": "father",
+  "start": 16.48,
+  "end": 16.92
+ },
+ {
+  "word": "Howard",
+  "start": 16.92,
+  "end": 17.43
+ },
+ {
+  "word": "was",
+  "start": 17.43,
+  "end": 17.64
+ },
+ {
+  "word": "a",
+  "start": 17.64,
+  "end": 17.68
+ },
+ {
+  "word": "stockbroker",
+  "start": 17.68,
+  "end": 18.43
+ },
+ {
+  "word": "and",
+  "start": 18.68,
+  "end": 18.81
+ },
+ {
+  "word": "years",
+  "start": 18.81,
+  "end": 19.13
+ },
+ {
+  "word": "later",
+  "start": 19.13,
+  "end": 19.48
+ },
+ {
+  "word": "he",
+  "start": 19.48,
+  "end": 19.65
+ },
+ {
+  "word": "would",
+  "start": 19.65,
+  "end": 19.78
+ },
+ {
+  "word": "become",
+  "start": 19.78,
+  "end": 20.06
+ },
+ {
+  "word": "a",
+  "start": 20.06,
+  "end": 20.09
+ },
+ {
+  "word": "congressman",
+  "start": 20.09,
+  "end": 20.69
+ },
+ {
+  "word": "But",
+  "start": 21.17,
+  "end": 21.3
+ },
+ {
+  "word": "back",
+  "start": 21.3,
+  "end": 21.56
+ },
+ {
+  "word": "then",
+  "start": 21.56,
+  "end": 22.14
+ },
+ {
+  "word": "not",
+  "start": 22.14,
+  "end": 22.34
+ },
+ {
+  "word": "even",
+  "start": 22.34,
+  "end": 22.53
+ },
+ {
+  "word": "he",
+  "start": 22.53,
+  "end": 22.89
+ },
+ {
+  "word": "could",
+  "start": 22.89,
+  "end": 23.05
+ },
+ {
+  "word": "escape",
+  "start": 23.05,
+  "end": 23.44
+ },
+ {
+  "word": "the",
+  "start": 23.44,
+  "end": 23.52
+ },
+ {
+  "word": "fear",
+  "start": 23.52,
+  "end": 23.93
+ },
+ {
+  "word": "you",
+  "start": 23.93,
+  "end": 24.07
+ },
+ {
+  "word": "could",
+  "start": 24.07,
+  "end": 24.2
+ },
+ {
+  "word": "feel",
+  "start": 24.2,
+  "end": 24.55
+ },
+ {
+  "word": "on",
+  "start": 24.55,
+  "end": 24.69
+ },
+ {
+  "word": "every",
+  "start": 24.69,
+  "end": 25.11
+ },
+ {
+  "word": "street",
+  "start": 25.11,
+  "end": 25.57
+ },
+ {
+  "word": "In",
+  "start": 26.16,
+  "end": 26.3
+ },
+ {
+  "word": "that",
+  "start": 26.3,
+  "end": 26.49
+ },
+ {
+  "word": "atmosphere",
+  "start": 26.49,
+  "end": 27.26
+ },
+ {
+  "word": "young",
+  "start": 27.26,
+  "end": 27.59
+ },
+ {
+  "word": "Warren",
+  "start": 27.59,
+  "end": 27.9
+ },
+ {
+  "word": "developed",
+  "start": 27.9,
+  "end": 28.34
+ },
+ {
+  "word": "an",
+  "start": 28.34,
+  "end": 28.43
+ },
+ {
+  "word": "obsession",
+  "start": 28.43,
+  "end": 29.05
+ },
+ {
+  "word": "that",
+  "start": 29.05,
+  "end": 29.15
+ },
+ {
+  "word": "would",
+  "start": 29.15,
+  "end": 29.27
+ },
+ {
+  "word": "stay",
+  "start": 29.27,
+  "end": 29.57
+ },
+ {
+  "word": "with",
+  "start": 29.57,
+  "end": 29.73
+ },
+ {
+  "word": "him",
+  "start": 29.73,
+  "end": 29.91
+ },
+ {
+  "word": "for",
+  "start": 29.91,
+  "end": 30.03
+ },
+ {
+  "word": "the",
+  "start": 30.03,
+  "end": 30.11
+ },
+ {
+  "word": "rest",
+  "start": 30.11,
+  "end": 30.51
+ },
+ {
+  "word": "of",
+  "start": 30.51,
+  "end": 30.58
+ },
+ {
+  "word": "his",
+  "start": 30.58,
+  "end": 30.73
+ },
+ {
+  "word": "life",
+  "start": 30.73,
+  "end": 31.13
+ },
+ {
+  "word": "money",
+  "start": 31.49,
+  "end": 31.96
+ },
+ {
+  "word": "Not",
+  "start": 32.42,
+  "end": 32.6
+ },
+ {
+  "word": "to",
+  "start": 32.6,
+  "end": 32.7
+ },
+ {
+  "word": "spend",
+  "start": 32.7,
+  "end": 33.07
+ },
+ {
+  "word": "it",
+  "start": 33.07,
+  "end": 33.28
+ },
+ {
+  "word": "but",
+  "start": 33.43,
+  "end": 33.56
+ },
+ {
+  "word": "to",
+  "start": 33.56,
+  "end": 33.67
+ },
+ {
+  "word": "understand",
+  "start": 33.67,
+  "end": 34.42
+ },
+ {
+  "word": "it",
+  "start": 34.42,
+  "end": 34.52
+ },
+ {
+  "word": "At",
+  "start": 35.1,
+  "end": 35.23
+ },
+ {
+  "word": "six",
+  "start": 35.23,
+  "end": 35.71
+ },
+ {
+  "word": "he",
+  "start": 35.8,
+  "end": 35.91
+ },
+ {
+  "word": "bought",
+  "start": 35.91,
+  "end": 36.15
+ },
+ {
+  "word": "packs",
+  "start": 36.15,
+  "end": 36.46
+ },
+ {
+  "word": "of",
+  "start": 36.46,
+  "end": 36.56
+ },
+ {
+  "word": "chewing",
+  "start": 36.56,
+  "end": 36.94
+ },
+ {
+  "word": "gum",
+  "start": 36.94,
+  "end": 37.16
+ },
+ {
+  "word": "from",
+  "start": 37.16,
+  "end": 37.29
+ },
+ {
+  "word": "his",
+  "start": 37.29,
+  "end": 37.41
+ },
+ {
+  "word": "grandfather",
+  "start": 37.41,
+  "end": 38.14
+ },
+ {
+  "word": "and",
+  "start": 38.14,
+  "end": 38.26
+ },
+ {
+  "word": "sold",
+  "start": 38.26,
+  "end": 38.55
+ },
+ {
+  "word": "them",
+  "start": 38.55,
+  "end": 38.7
+ },
+ {
+  "word": "door",
+  "start": 38.7,
+  "end": 38.97
+ },
+ {
+  "word": "to",
+  "start": 38.97,
+  "end": 39.05
+ },
+ {
+  "word": "door",
+  "start": 39.05,
+  "end": 39.39
+ },
+ {
+  "word": "around",
+  "start": 39.39,
+  "end": 39.62
+ },
+ {
+  "word": "the",
+  "start": 39.62,
+  "end": 39.68
+ },
+ {
+  "word": "neighborhood",
+  "start": 39.68,
+  "end": 40.2
+ },
+ {
+  "word": "Then",
+  "start": 41.37,
+  "end": 41.72
+ },
+ {
+  "word": "he",
+  "start": 41.72,
+  "end": 41.89
+ },
+ {
+  "word": "found",
+  "start": 41.89,
+  "end": 42.15
+ },
+ {
+  "word": "something",
+  "start": 42.15,
+  "end": 42.48
+ },
+ {
+  "word": "better",
+  "start": 42.48,
+  "end": 42.8
+ },
+ {
+  "word": "he",
+  "start": 43.24,
+  "end": 43.34
+ },
+ {
+  "word": "bought",
+  "start": 43.34,
+  "end": 43.56
+ },
+ {
+  "word": "bottles",
+  "start": 43.56,
+  "end": 43.97
+ },
+ {
+  "word": "of",
+  "start": 43.97,
+  "end": 44.06
+ },
+ {
+  "word": "Coca-Cola",
+  "start": 44.06,
+  "end": 44.71
+ },
+ {
+  "word": "at",
+  "start": 44.71,
+  "end": 44.91
+ },
+ {
+  "word": "six",
+  "start": 44.91,
+  "end": 45.35
+ },
+ {
+  "word": "for",
+  "start": 45.35,
+  "end": 45.52
+ },
+ {
+  "word": "a",
+  "start": 45.52,
+  "end": 45.55
+ },
+ {
+  "word": "quarter",
+  "start": 45.55,
+  "end": 46.14
+ },
+ {
+  "word": "and",
+  "start": 46.14,
+  "end": 46.27
+ },
+ {
+  "word": "resold",
+  "start": 46.27,
+  "end": 46.79
+ },
+ {
+  "word": "them",
+  "start": 46.79,
+  "end": 46.99
+ },
+ {
+  "word": "one",
+  "start": 46.99,
+  "end": 47.26
+ },
+ {
+  "word": "by",
+  "start": 47.26,
+  "end": 47.43
+ },
+ {
+  "word": "one",
+  "start": 47.43,
+  "end": 47.85
+ },
+ {
+  "word": "making",
+  "start": 47.99,
+  "end": 48.28
+ },
+ {
+  "word": "a",
+  "start": 48.28,
+  "end": 48.32
+ },
+ {
+  "word": "few",
+  "start": 48.32,
+  "end": 48.55
+ },
+ {
+  "word": "cents",
+  "start": 48.55,
+  "end": 48.93
+ },
+ {
+  "word": "on",
+  "start": 48.93,
+  "end": 49.05
+ },
+ {
+  "word": "every",
+  "start": 49.05,
+  "end": 49.35
+ },
+ {
+  "word": "bottle",
+  "start": 49.35,
+  "end": 49.76
+ },
+ {
+  "word": "He",
+  "start": 50.3,
+  "end": 50.39
+ },
+ {
+  "word": "would",
+  "start": 50.39,
+  "end": 50.53
+ },
+ {
+  "word": "tell",
+  "start": 50.53,
+  "end": 50.74
+ },
+ {
+  "word": "this",
+  "start": 50.74,
+  "end": 50.92
+ },
+ {
+  "word": "story",
+  "start": 50.92,
+  "end": 51.21
+ },
+ {
+  "word": "himself",
+  "start": 51.21,
+  "end": 51.8
+ },
+ {
+  "word": "decades",
+  "start": 51.8,
+  "end": 52.36
+ },
+ {
+  "word": "later",
+  "start": 52.36,
+  "end": 52.84
+ },
+ {
+  "word": "in",
+  "start": 52.84,
+  "end": 52.95
+ },
+ {
+  "word": "a",
+  "start": 52.95,
+  "end": 52.98
+ },
+ {
+  "word": "letter",
+  "start": 52.98,
+  "end": 53.31
+ },
+ {
+  "word": "to",
+  "start": 53.31,
+  "end": 53.46
+ },
+ {
+  "word": "his",
+  "start": 53.46,
+  "end": 53.55
+ },
+ {
+  "word": "shareholders",
+  "start": 53.55,
+  "end": 54.24
+ },
+ {
+  "word": "Remember",
+  "start": 54.8,
+  "end": 55.19
+ },
+ {
+  "word": "that",
+  "start": 55.19,
+  "end": 55.41
+ },
+ {
+  "word": "detail",
+  "start": 55.41,
+  "end": 56.02
+ },
+ {
+  "word": "because",
+  "start": 56.23,
+  "end": 56.52
+ },
+ {
+  "word": "that",
+  "start": 56.52,
+  "end": 56.72
+ },
+ {
+  "word": "same",
+  "start": 56.72,
+  "end": 57.09
+ },
+ {
+  "word": "drink",
+  "start": 57.09,
+  "end": 57.46
+ },
+ {
+  "word": "will",
+  "start": 57.46,
+  "end": 57.55
+ },
+ {
+  "word": "show",
+  "start": 57.55,
+  "end": 57.86
+ },
+ {
+  "word": "up",
+  "start": 57.86,
+  "end": 57.95
+ },
+ {
+  "word": "again",
+  "start": 57.95,
+  "end": 58.28
+ },
+ {
+  "word": "in",
+  "start": 58.28,
+  "end": 58.38
+ },
+ {
+  "word": "this",
+  "start": 58.38,
+  "end": 58.56
+ },
+ {
+  "word": "story",
+  "start": 58.56,
+  "end": 59.0
+ },
+ {
+  "word": "in",
+  "start": 59.38,
+  "end": 59.48
+ },
+ {
+  "word": "a",
+  "start": 59.48,
+  "end": 59.51
+ },
+ {
+  "word": "way",
+  "start": 59.51,
+  "end": 59.8
+ },
+ {
+  "word": "nobody",
+  "start": 59.8,
+  "end": 60.4
+ },
+ {
+  "word": "could",
+  "start": 60.4,
+  "end": 60.55
+ },
+ {
+  "word": "have",
+  "start": 60.55,
+  "end": 60.68
+ },
+ {
+  "word": "imagined",
+  "start": 60.68,
+  "end": 61.24
+ },
+ {
+  "word": "At",
+  "start": 61.83,
+  "end": 61.92
+ },
+ {
+  "word": "eleven",
+  "start": 61.92,
+  "end": 62.43
+ },
+ {
+  "word": "he",
+  "start": 62.43,
+  "end": 62.62
+ },
+ {
+  "word": "made",
+  "start": 62.62,
+  "end": 62.79
+ },
+ {
+  "word": "his",
+  "start": 62.79,
+  "end": 62.99
+ },
+ {
+  "word": "first",
+  "start": 62.99,
+  "end": 63.33
+ },
+ {
+  "word": "move",
+  "start": 63.33,
+  "end": 63.62
+ },
+ {
+  "word": "in",
+  "start": 63.62,
+  "end": 63.69
+ },
+ {
+  "word": "the",
+  "start": 63.69,
+  "end": 63.76
+ },
+ {
+  "word": "stock",
+  "start": 63.76,
+  "end": 64.07
+ },
+ {
+  "word": "market",
+  "start": 64.07,
+  "end": 64.45
+ },
+ {
+  "word": "Together",
+  "start": 64.87,
+  "end": 65.19
+ },
+ {
+  "word": "with",
+  "start": 65.19,
+  "end": 65.33
+ },
+ {
+  "word": "his",
+  "start": 65.33,
+  "end": 65.45
+ },
+ {
+  "word": "sister",
+  "start": 65.45,
+  "end": 65.81
+ },
+ {
+  "word": "Doris",
+  "start": 65.81,
+  "end": 66.4
+ },
+ {
+  "word": "he",
+  "start": 66.4,
+  "end": 66.54
+ },
+ {
+  "word": "bought",
+  "start": 66.54,
+  "end": 66.76
+ },
+ {
+  "word": "three",
+  "start": 66.76,
+  "end": 67.11
+ },
+ {
+  "word": "shares",
+  "start": 67.11,
+  "end": 67.48
+ },
+ {
+  "word": "of",
+  "start": 67.48,
+  "end": 67.56
+ },
+ {
+  "word": "a",
+  "start": 67.56,
+  "end": 67.61
+ },
+ {
+  "word": "company",
+  "start": 67.61,
+  "end": 68.01
+ },
+ {
+  "word": "called",
+  "start": 68.01,
+  "end": 68.31
+ },
+ {
+  "word": "Cities",
+  "start": 68.31,
+  "end": 68.72
+ },
+ {
+  "word": "Service",
+  "start": 68.72,
+  "end": 69.33
+ },
+ {
+  "word": "at",
+  "start": 69.33,
+  "end": 69.44
+ },
+ {
+  "word": "about",
+  "start": 69.44,
+  "end": 69.68
+ },
+ {
+  "word": "thirty-eight",
+  "start": 69.68,
+  "end": 70.2
+ },
+ {
+  "word": "dollars",
+  "start": 70.2,
+  "end": 70.61
+ },
+ {
+  "word": "each",
+  "start": 70.61,
+  "end": 70.91
+ },
+ {
+  "word": "Soon",
+  "start": 71.48,
+  "end": 71.8
+ },
+ {
+  "word": "after",
+  "start": 71.8,
+  "end": 72.36
+ },
+ {
+  "word": "the",
+  "start": 72.36,
+  "end": 72.47
+ },
+ {
+  "word": "price",
+  "start": 72.47,
+  "end": 72.89
+ },
+ {
+  "word": "fell",
+  "start": 72.89,
+  "end": 73.37
+ },
+ {
+  "word": "and",
+  "start": 73.59,
+  "end": 73.69
+ },
+ {
+  "word": "the",
+  "start": 73.69,
+  "end": 73.75
+ },
+ {
+  "word": "boy",
+  "start": 73.75,
+  "end": 74.01
+ },
+ {
+  "word": "spent",
+  "start": 74.01,
+  "end": 74.3
+ },
+ {
+  "word": "weeks",
+  "start": 74.3,
+  "end": 74.8
+ },
+ {
+  "word": "on",
+  "start": 74.8,
+  "end": 74.97
+ },
+ {
+  "word": "edge",
+  "start": 74.97,
+  "end": 75.36
+ },
+ {
+  "word": "watching",
+  "start": 75.36,
+  "end": 75.78
+ },
+ {
+  "word": "himself",
+  "start": 75.78,
+  "end": 76.18
+ },
+ {
+  "word": "lose",
+  "start": 76.18,
+  "end": 76.52
+ },
+ {
+  "word": "money",
+  "start": 76.52,
+  "end": 76.94
+ },
+ {
+  "word": "and",
+  "start": 76.94,
+  "end": 77.05
+ },
+ {
+  "word": "feeling",
+  "start": 77.05,
+  "end": 77.38
+ },
+ {
+  "word": "the",
+  "start": 77.38,
+  "end": 77.46
+ },
+ {
+  "word": "pressure",
+  "start": 77.46,
+  "end": 77.96
+ },
+ {
+  "word": "of",
+  "start": 77.96,
+  "end": 78.04
+ },
+ {
+  "word": "having",
+  "start": 78.04,
+  "end": 78.32
+ },
+ {
+  "word": "dragged",
+  "start": 78.32,
+  "end": 78.72
+ },
+ {
+  "word": "his",
+  "start": 78.72,
+  "end": 78.83
+ },
+ {
+  "word": "sister",
+  "start": 78.83,
+  "end": 79.28
+ },
+ {
+  "word": "into",
+  "start": 79.28,
+  "end": 79.56
+ },
+ {
+  "word": "it",
+  "start": 79.56,
+  "end": 79.68
+ },
+ {
+  "word": "When",
+  "start": 80.25,
+  "end": 80.39
+ },
+ {
+  "word": "the",
+  "start": 80.39,
+  "end": 80.45
+ },
+ {
+  "word": "price",
+  "start": 80.45,
+  "end": 80.81
+ },
+ {
+  "word": "finally",
+  "start": 80.81,
+  "end": 81.26
+ },
+ {
+  "word": "climbed",
+  "start": 81.26,
+  "end": 81.65
+ },
+ {
+  "word": "back",
+  "start": 81.65,
+  "end": 81.87
+ },
+ {
+  "word": "to",
+  "start": 81.87,
+  "end": 81.97
+ },
+ {
+  "word": "forty",
+  "start": 81.97,
+  "end": 82.35
+ },
+ {
+  "word": "dollars",
+  "start": 82.35,
+  "end": 82.93
+ },
+ {
+  "word": "Warren",
+  "start": 82.93,
+  "end": 83.29
+ },
+ {
+  "word": "sold",
+  "start": 83.29,
+  "end": 83.64
+ },
+ {
+  "word": "right",
+  "start": 83.64,
+  "end": 83.95
+ },
+ {
+  "word": "away",
+  "start": 83.95,
+  "end": 84.44
+ },
+ {
+  "word": "hugely",
+  "start": 84.44,
+  "end": 85.05
+ },
+ {
+  "word": "relieved",
+  "start": 85.05,
+  "end": 85.57
+ },
+ {
+  "word": "even",
+  "start": 85.7,
+  "end": 85.93
+ },
+ {
+  "word": "though",
+  "start": 85.93,
+  "end": 86.07
+ },
+ {
+  "word": "he",
+  "start": 86.07,
+  "end": 86.15
+ },
+ {
+  "word": "made",
+  "start": 86.15,
+  "end": 86.37
+ },
+ {
+  "word": "barely",
+  "start": 86.37,
+  "end": 86.78
+ },
+ {
+  "word": "a",
+  "start": 86.78,
+  "end": 86.82
+ },
+ {
+  "word": "couple",
+  "start": 86.82,
+  "end": 87.12
+ },
+ {
+  "word": "of",
+  "start": 87.12,
+  "end": 87.19
+ },
+ {
+  "word": "dollars",
+  "start": 87.19,
+  "end": 87.56
+ },
+ {
+  "word": "per",
+  "start": 87.56,
+  "end": 87.71
+ },
+ {
+  "word": "share",
+  "start": 87.71,
+  "end": 88.12
+ },
+ {
+  "word": "But",
+  "start": 88.66,
+  "end": 88.8
+ },
+ {
+  "word": "then",
+  "start": 88.8,
+  "end": 89.04
+ },
+ {
+  "word": "something",
+  "start": 89.04,
+  "end": 89.43
+ },
+ {
+  "word": "happened",
+  "start": 89.43,
+  "end": 89.88
+ },
+ {
+  "word": "that",
+  "start": 89.88,
+  "end": 89.99
+ },
+ {
+  "word": "marked",
+  "start": 89.99,
+  "end": 90.35
+ },
+ {
+  "word": "him",
+  "start": 90.35,
+  "end": 90.48
+ },
+ {
+  "word": "forever",
+  "start": 90.48,
+  "end": 91.11
+ },
+ {
+  "word": "Shortly",
+  "start": 91.66,
+  "end": 92.05
+ },
+ {
+  "word": "after",
+  "start": 92.05,
+  "end": 92.49
+ },
+ {
+  "word": "those",
+  "start": 92.49,
+  "end": 92.76
+ },
+ {
+  "word": "same",
+  "start": 92.76,
+  "end": 93.13
+ },
+ {
+  "word": "shares",
+  "start": 93.13,
+  "end": 93.52
+ },
+ {
+  "word": "shot",
+  "start": 93.52,
+  "end": 93.88
+ },
+ {
+  "word": "up",
+  "start": 93.88,
+  "end": 94.01
+ },
+ {
+  "word": "to",
+  "start": 94.01,
+  "end": 94.18
+ },
+ {
+  "word": "about",
+  "start": 94.18,
+  "end": 94.45
+ },
+ {
+  "word": "two",
+  "start": 94.45,
+  "end": 94.75
+ },
+ {
+  "word": "hundred",
+  "start": 94.75,
+  "end": 95.06
+ },
+ {
+  "word": "and",
+  "start": 95.06,
+  "end": 95.21
+ },
+ {
+  "word": "two",
+  "start": 95.21,
+  "end": 95.47
+ },
+ {
+  "word": "dollars",
+  "start": 95.47,
+  "end": 95.96
+ },
+ {
+  "word": "If",
+  "start": 96.41,
+  "end": 96.54
+ },
+ {
+  "word": "he",
+  "start": 96.54,
+  "end": 96.65
+ },
+ {
+  "word": "had",
+  "start": 96.65,
+  "end": 96.74
+ },
+ {
+  "word": "waited",
+  "start": 96.74,
+  "end": 97.31
+ },
+ {
+  "word": "he",
+  "start": 97.31,
+  "end": 97.43
+ },
+ {
+  "word": "would",
+  "start": 97.43,
+  "end": 97.63
+ },
+ {
+  "word": "have",
+  "start": 97.63,
+  "end": 97.73
+ },
+ {
+  "word": "multiplied",
+  "start": 97.73,
+  "end": 98.26
+ },
+ {
+  "word": "his",
+  "start": 98.26,
+  "end": 98.41
+ },
+ {
+  "word": "money",
+  "start": 98.41,
+  "end": 98.67
+ },
+ {
+  "word": "more",
+  "start": 98.67,
+  "end": 98.87
+ },
+ {
+  "word": "than",
+  "start": 98.87,
+  "end": 99.01
+ },
+ {
+  "word": "five",
+  "start": 99.01,
+  "end": 99.49
+ },
+ {
+  "word": "times",
+  "start": 99.49,
+  "end": 100.08
+ },
+ {
+  "word": "But",
+  "start": 101.35,
+  "end": 101.45
+ },
+ {
+  "word": "he",
+  "start": 101.45,
+  "end": 101.52
+ },
+ {
+  "word": "got",
+  "start": 101.52,
+  "end": 101.73
+ },
+ {
+  "word": "scared",
+  "start": 101.73,
+  "end": 102.54
+ },
+ {
+  "word": "and",
+  "start": 102.54,
+  "end": 102.65
+ },
+ {
+  "word": "he",
+  "start": 102.65,
+  "end": 102.71
+ },
+ {
+  "word": "sold",
+  "start": 102.71,
+  "end": 103.21
+ },
+ {
+  "word": "And",
+  "start": 103.82,
+  "end": 103.93
+ },
+ {
+  "word": "I",
+  "start": 103.93,
+  "end": 103.96
+ },
+ {
+  "word": "want",
+  "start": 103.96,
+  "end": 104.14
+ },
+ {
+  "word": "to",
+  "start": 104.14,
+  "end": 104.2
+ },
+ {
+  "word": "stop",
+  "start": 104.2,
+  "end": 104.51
+ },
+ {
+  "word": "here",
+  "start": 104.51,
+  "end": 104.66
+ },
+ {
+  "word": "for",
+  "start": 104.66,
+  "end": 104.84
+ },
+ {
+  "word": "a",
+  "start": 104.84,
+  "end": 104.87
+ },
+ {
+  "word": "moment",
+  "start": 104.87,
+  "end": 105.23
+ },
+ {
+  "word": "because",
+  "start": 105.23,
+  "end": 105.63
+ },
+ {
+  "word": "I",
+  "start": 105.63,
+  "end": 105.75
+ },
+ {
+  "word": "think",
+  "start": 105.75,
+  "end": 106.04
+ },
+ {
+  "word": "this",
+  "start": 106.04,
+  "end": 106.32
+ },
+ {
+  "word": "is",
+  "start": 106.32,
+  "end": 106.47
+ },
+ {
+  "word": "the",
+  "start": 106.47,
+  "end": 106.55
+ },
+ {
+  "word": "first",
+  "start": 106.55,
+  "end": 107.0
+ },
+ {
+  "word": "piece",
+  "start": 107.0,
+  "end": 107.24
+ },
+ {
+  "word": "of",
+  "start": 107.24,
+  "end": 107.31
+ },
+ {
+  "word": "the",
+  "start": 107.31,
+  "end": 107.38
+ },
+ {
+  "word": "puzzle",
+  "start": 107.38,
+  "end": 107.77
+ },
+ {
+  "word": "At",
+  "start": 108.37,
+  "end": 108.45
+ },
+ {
+  "word": "eleven",
+  "start": 108.45,
+  "end": 108.84
+ },
+ {
+  "word": "years",
+  "start": 108.84,
+  "end": 109.1
+ },
+ {
+  "word": "old",
+  "start": 109.1,
+  "end": 109.42
+ },
+ {
+  "word": "Buffett",
+  "start": 109.42,
+  "end": 109.83
+ },
+ {
+  "word": "learned",
+  "start": 109.83,
+  "end": 110.13
+ },
+ {
+  "word": "the",
+  "start": 110.13,
+  "end": 110.2
+ },
+ {
+  "word": "most",
+  "start": 110.2,
+  "end": 110.48
+ },
+ {
+  "word": "important",
+  "start": 110.48,
+  "end": 111.02
+ },
+ {
+  "word": "lesson",
+  "start": 111.02,
+  "end": 111.38
+ },
+ {
+  "word": "of",
+  "start": 111.38,
+  "end": 111.45
+ },
+ {
+  "word": "his",
+  "start": 111.45,
+  "end": 111.6
+ },
+ {
+  "word": "life",
+  "start": 111.6,
+  "end": 111.97
+ },
+ {
+  "word": "with",
+  "start": 112.49,
+  "end": 112.66
+ },
+ {
+  "word": "money",
+  "start": 112.66,
+  "end": 113.12
+ },
+ {
+  "word": "the",
+  "start": 113.12,
+  "end": 113.35
+ },
+ {
+  "word": "patient",
+  "start": 113.35,
+  "end": 113.86
+ },
+ {
+  "word": "win",
+  "start": 113.86,
+  "end": 114.23
+ },
+ {
+  "word": "and",
+  "start": 114.38,
+  "end": 114.51
+ },
+ {
+  "word": "the",
+  "start": 114.51,
+  "end": 114.66
+ },
+ {
+  "word": "impatient",
+  "start": 114.66,
+  "end": 115.27
+ },
+ {
+  "word": "lose",
+  "start": 115.27,
+  "end": 115.73
+ },
+ {
+  "word": "That",
+  "start": 116.32,
+  "end": 116.54
+ },
+ {
+  "word": "lesson",
+  "start": 116.54,
+  "end": 116.86
+ },
+ {
+  "word": "will",
+  "start": 116.86,
+  "end": 117.04
+ },
+ {
+  "word": "explain",
+  "start": 117.04,
+  "end": 117.69
+ },
+ {
+  "word": "many",
+  "start": 117.69,
+  "end": 117.95
+ },
+ {
+  "word": "years",
+  "start": 117.95,
+  "end": 118.28
+ },
+ {
+  "word": "later",
+  "start": 118.28,
+  "end": 118.79
+ },
+ {
+  "word": "why",
+  "start": 118.79,
+  "end": 118.92
+ },
+ {
+  "word": "he",
+  "start": 118.92,
+  "end": 119.06
+ },
+ {
+  "word": "never",
+  "start": 119.06,
+  "end": 119.45
+ },
+ {
+  "word": "moved",
+  "start": 119.45,
+  "end": 119.75
+ },
+ {
+  "word": "out",
+  "start": 119.75,
+  "end": 119.87
+ },
+ {
+  "word": "of",
+  "start": 119.87,
+  "end": 119.93
+ },
+ {
+  "word": "his",
+  "start": 119.93,
+  "end": 120.07
+ },
+ {
+  "word": "house",
+  "start": 120.07,
+  "end": 120.47
+ },
+ {
+  "word": "But",
+  "start": 120.86,
+  "end": 121.11
+ },
+ {
+  "word": "we'll",
+  "start": 121.11,
+  "end": 121.29
+ },
+ {
+  "word": "get",
+  "start": 121.29,
+  "end": 121.45
+ },
+ {
+  "word": "to",
+  "start": 121.45,
+  "end": 121.54
+ },
+ {
+  "word": "that",
+  "start": 121.54,
+  "end": 121.72
+ },
+ {
+  "word": "in",
+  "start": 121.72,
+  "end": 121.78
+ },
+ {
+  "word": "a",
+  "start": 121.78,
+  "end": 121.81
+ },
+ {
+  "word": "moment",
+  "start": 121.81,
+  "end": 122.21
+ },
+ {
+  "word": "By",
+  "start": 122.75,
+  "end": 122.9
+ },
+ {
+  "word": "thirteen",
+  "start": 122.9,
+  "end": 123.54
+ },
+ {
+  "word": "he",
+  "start": 123.54,
+  "end": 123.71
+ },
+ {
+  "word": "was",
+  "start": 123.71,
+  "end": 123.9
+ },
+ {
+  "word": "already",
+  "start": 123.9,
+  "end": 124.29
+ },
+ {
+  "word": "delivering",
+  "start": 124.29,
+  "end": 124.76
+ },
+ {
+  "word": "newspapers",
+  "start": 124.76,
+  "end": 125.47
+ },
+ {
+  "word": "selling",
+  "start": 125.59,
+  "end": 125.92
+ },
+ {
+  "word": "horse-racing",
+  "start": 125.92,
+  "end": 126.54
+ },
+ {
+  "word": "tip",
+  "start": 126.54,
+  "end": 126.75
+ },
+ {
+  "word": "sheets",
+  "start": 126.75,
+  "end": 127.18
+ },
+ {
+  "word": "and",
+  "start": 127.18,
+  "end": 127.38
+ },
+ {
+  "word": "saving",
+  "start": 127.38,
+  "end": 127.91
+ },
+ {
+  "word": "every",
+  "start": 127.91,
+  "end": 128.29
+ },
+ {
+  "word": "cent",
+  "start": 128.29,
+  "end": 128.66
+ },
+ {
+  "word": "While",
+  "start": 129.16,
+  "end": 129.36
+ },
+ {
+  "word": "other",
+  "start": 129.36,
+  "end": 129.56
+ },
+ {
+  "word": "kids",
+  "start": 129.56,
+  "end": 129.86
+ },
+ {
+  "word": "dreamed",
+  "start": 129.86,
+  "end": 130.25
+ },
+ {
+  "word": "of",
+  "start": 130.25,
+  "end": 130.33
+ },
+ {
+  "word": "becoming",
+  "start": 130.33,
+  "end": 130.73
+ },
+ {
+  "word": "baseball",
+  "start": 130.73,
+  "end": 131.18
+ },
+ {
+  "word": "players",
+  "start": 131.18,
+  "end": 131.68
+ },
+ {
+  "word": "he",
+  "start": 131.79,
+  "end": 132.02
+ },
+ {
+  "word": "dreamed",
+  "start": 132.02,
+  "end": 132.35
+ },
+ {
+  "word": "of",
+  "start": 132.35,
+  "end": 132.43
+ },
+ {
+  "word": "something",
+  "start": 132.43,
+  "end": 132.85
+ },
+ {
+  "word": "very",
+  "start": 132.85,
+  "end": 133.3
+ },
+ {
+  "word": "specific",
+  "start": 133.3,
+  "end": 133.96
+ },
+ {
+  "word": "being",
+  "start": 134.44,
+  "end": 134.8
+ },
+ {
+  "word": "rich",
+  "start": 134.8,
+  "end": 135.32
+ },
+ {
+  "word": "But",
+  "start": 135.78,
+  "end": 135.95
+ },
+ {
+  "word": "not",
+  "start": 135.95,
+  "end": 136.24
+ },
+ {
+  "word": "rich",
+  "start": 136.24,
+  "end": 136.51
+ },
+ {
+  "word": "in",
+  "start": 136.51,
+  "end": 136.62
+ },
+ {
+  "word": "luxuries",
+  "start": 136.62,
+  "end": 137.46
+ },
+ {
+  "word": "rich",
+  "start": 137.84,
+  "end": 138.19
+ },
+ {
+  "word": "in",
+  "start": 138.19,
+  "end": 138.35
+ },
+ {
+  "word": "freedom",
+  "start": 138.35,
+  "end": 139.04
+ },
+ {
+  "word": "After",
+  "start": 139.64,
+  "end": 139.92
+ },
+ {
+  "word": "college",
+  "start": 139.92,
+  "end": 140.48
+ },
+ {
+  "word": "Warren",
+  "start": 140.64,
+  "end": 140.97
+ },
+ {
+  "word": "had",
+  "start": 140.97,
+  "end": 141.14
+ },
+ {
+  "word": "a",
+  "start": 141.14,
+  "end": 141.18
+ },
+ {
+  "word": "clear",
+  "start": 141.18,
+  "end": 141.62
+ },
+ {
+  "word": "plan",
+  "start": 141.62,
+  "end": 142.1
+ },
+ {
+  "word": "to",
+  "start": 142.44,
+  "end": 142.57
+ },
+ {
+  "word": "study",
+  "start": 142.57,
+  "end": 142.99
+ },
+ {
+  "word": "at",
+  "start": 142.99,
+  "end": 143.07
+ },
+ {
+  "word": "Harvard",
+  "start": 143.07,
+  "end": 143.5
+ },
+ {
+  "word": "Business",
+  "start": 143.5,
+  "end": 143.84
+ },
+ {
+  "word": "School",
+  "start": 143.84,
+  "end": 144.2
+ },
+ {
+  "word": "the",
+  "start": 144.2,
+  "end": 144.42
+ },
+ {
+  "word": "most",
+  "start": 144.42,
+  "end": 144.65
+ },
+ {
+  "word": "prestigious",
+  "start": 144.65,
+  "end": 145.36
+ },
+ {
+  "word": "in",
+  "start": 145.36,
+  "end": 145.43
+ },
+ {
+  "word": "the",
+  "start": 145.43,
+  "end": 145.5
+ },
+ {
+  "word": "country",
+  "start": 145.5,
+  "end": 146.02
+ },
+ {
+  "word": "But",
+  "start": 147.18,
+  "end": 147.35
+ },
+ {
+  "word": "Harvard",
+  "start": 147.35,
+  "end": 147.84
+ },
+ {
+  "word": "rejected",
+  "start": 147.84,
+  "end": 148.39
+ },
+ {
+  "word": "him",
+  "start": 148.39,
+  "end": 148.66
+ },
+ {
+  "word": "For",
+  "start": 149.12,
+  "end": 149.31
+ },
+ {
+  "word": "a",
+  "start": 149.31,
+  "end": 149.34
+ },
+ {
+  "word": "young",
+  "start": 149.34,
+  "end": 149.58
+ },
+ {
+  "word": "man",
+  "start": 149.58,
+  "end": 149.82
+ },
+ {
+  "word": "so",
+  "start": 149.82,
+  "end": 150.15
+ },
+ {
+  "word": "sure",
+  "start": 150.15,
+  "end": 150.56
+ },
+ {
+  "word": "of",
+  "start": 150.56,
+  "end": 150.62
+ },
+ {
+  "word": "himself",
+  "start": 150.62,
+  "end": 151.41
+ },
+ {
+  "word": "it",
+  "start": 151.41,
+  "end": 151.48
+ },
+ {
+  "word": "was",
+  "start": 151.48,
+  "end": 151.63
+ },
+ {
+  "word": "a",
+  "start": 151.63,
+  "end": 151.68
+ },
+ {
+  "word": "hard",
+  "start": 151.68,
+  "end": 152.04
+ },
+ {
+  "word": "blow",
+  "start": 152.04,
+  "end": 152.47
+ },
+ {
+  "word": "However",
+  "start": 152.88,
+  "end": 153.53
+ },
+ {
+  "word": "that",
+  "start": 153.53,
+  "end": 153.74
+ },
+ {
+  "word": "rejection",
+  "start": 153.74,
+  "end": 154.29
+ },
+ {
+  "word": "turned",
+  "start": 154.29,
+  "end": 154.53
+ },
+ {
+  "word": "out",
+  "start": 154.53,
+  "end": 154.66
+ },
+ {
+  "word": "to",
+  "start": 154.66,
+  "end": 154.74
+ },
+ {
+  "word": "be",
+  "start": 154.74,
+  "end": 154.85
+ },
+ {
+  "word": "one",
+  "start": 154.85,
+  "end": 155.04
+ },
+ {
+  "word": "of",
+  "start": 155.04,
+  "end": 155.12
+ },
+ {
+  "word": "the",
+  "start": 155.12,
+  "end": 155.22
+ },
+ {
+  "word": "best",
+  "start": 155.22,
+  "end": 155.66
+ },
+ {
+  "word": "things",
+  "start": 155.66,
+  "end": 155.9
+ },
+ {
+  "word": "that",
+  "start": 155.9,
+  "end": 156.14
+ },
+ {
+  "word": "ever",
+  "start": 156.14,
+  "end": 156.46
+ },
+ {
+  "word": "happened",
+  "start": 156.46,
+  "end": 156.82
+ },
+ {
+  "word": "to",
+  "start": 156.82,
+  "end": 157.03
+ },
+ {
+  "word": "him",
+  "start": 157.03,
+  "end": 157.16
+ },
+ {
+  "word": "because",
+  "start": 157.35,
+  "end": 157.65
+ },
+ {
+  "word": "while",
+  "start": 157.65,
+  "end": 157.86
+ },
+ {
+  "word": "looking",
+  "start": 157.86,
+  "end": 158.12
+ },
+ {
+  "word": "for",
+  "start": 158.12,
+  "end": 158.31
+ },
+ {
+  "word": "another",
+  "start": 158.31,
+  "end": 158.7
+ },
+ {
+  "word": "option",
+  "start": 158.7,
+  "end": 159.09
+ },
+ {
+  "word": "he",
+  "start": 159.24,
+  "end": 159.37
+ },
+ {
+  "word": "discovered",
+  "start": 159.37,
+  "end": 159.89
+ },
+ {
+  "word": "that",
+  "start": 159.89,
+  "end": 160.01
+ },
+ {
+  "word": "at",
+  "start": 160.01,
+  "end": 160.1
+ },
+ {
+  "word": "Columbia",
+  "start": 160.1,
+  "end": 160.61
+ },
+ {
+  "word": "University",
+  "start": 160.61,
+  "end": 161.34
+ },
+ {
+  "word": "there",
+  "start": 161.34,
+  "end": 161.49
+ },
+ {
+  "word": "was",
+  "start": 161.49,
+  "end": 161.64
+ },
+ {
+  "word": "a",
+  "start": 161.64,
+  "end": 161.68
+ },
+ {
+  "word": "professor",
+  "start": 161.68,
+  "end": 162.29
+ },
+ {
+  "word": "whose",
+  "start": 162.29,
+  "end": 162.5
+ },
+ {
+  "word": "ideas",
+  "start": 162.5,
+  "end": 162.98
+ },
+ {
+  "word": "he",
+  "start": 162.98,
+  "end": 163.09
+ },
+ {
+  "word": "was",
+  "start": 163.09,
+  "end": 163.32
+ },
+ {
+  "word": "obsessed",
+  "start": 163.32,
+  "end": 163.94
+ },
+ {
+  "word": "with",
+  "start": 163.94,
+  "end": 164.22
+ },
+ {
+  "word": "Benjamin",
+  "start": 164.55,
+  "end": 165.04
+ },
+ {
+  "word": "Graham",
+  "start": 165.04,
+  "end": 165.51
+ },
+ {
+  "word": "the",
+  "start": 165.69,
+  "end": 165.77
+ },
+ {
+  "word": "father",
+  "start": 165.77,
+  "end": 166.35
+ },
+ {
+  "word": "of",
+  "start": 166.35,
+  "end": 166.48
+ },
+ {
+  "word": "value",
+  "start": 166.48,
+  "end": 166.86
+ },
+ {
+  "word": "investing",
+  "start": 166.86,
+  "end": 167.4
+ },
+ {
+  "word": "Graham's",
+  "start": 167.84,
+  "end": 168.2
+ },
+ {
+  "word": "idea",
+  "start": 168.2,
+  "end": 168.59
+ },
+ {
+  "word": "was",
+  "start": 168.59,
+  "end": 168.75
+ },
+ {
+  "word": "simple",
+  "start": 168.75,
+  "end": 169.33
+ },
+ {
+  "word": "but",
+  "start": 169.33,
+  "end": 169.54
+ },
+ {
+  "word": "powerful",
+  "start": 169.54,
+  "end": 170.19
+ },
+ {
+  "word": "a",
+  "start": 170.64,
+  "end": 170.69
+ },
+ {
+  "word": "stock",
+  "start": 170.69,
+  "end": 171.08
+ },
+ {
+  "word": "isn't",
+  "start": 171.08,
+  "end": 171.38
+ },
+ {
+  "word": "just",
+  "start": 171.38,
+  "end": 171.59
+ },
+ {
+  "word": "a",
+  "start": 171.59,
+  "end": 171.63
+ },
+ {
+  "word": "piece",
+  "start": 171.63,
+  "end": 171.89
+ },
+ {
+  "word": "of",
+  "start": 171.89,
+  "end": 171.98
+ },
+ {
+  "word": "paper",
+  "start": 171.98,
+  "end": 172.38
+ },
+ {
+  "word": "that",
+  "start": 172.38,
+  "end": 172.53
+ },
+ {
+  "word": "goes",
+  "start": 172.53,
+  "end": 172.77
+ },
+ {
+  "word": "up",
+  "start": 172.77,
+  "end": 172.89
+ },
+ {
+  "word": "and",
+  "start": 172.89,
+  "end": 173.02
+ },
+ {
+  "word": "down",
+  "start": 173.02,
+  "end": 173.41
+ },
+ {
+  "word": "it's",
+  "start": 173.66,
+  "end": 173.8
+ },
+ {
+  "word": "a",
+  "start": 173.8,
+  "end": 173.85
+ },
+ {
+  "word": "piece",
+  "start": 173.85,
+  "end": 174.21
+ },
+ {
+  "word": "of",
+  "start": 174.21,
+  "end": 174.32
+ },
+ {
+  "word": "a",
+  "start": 174.32,
+  "end": 174.35
+ },
+ {
+  "word": "real",
+  "start": 174.35,
+  "end": 174.86
+ },
+ {
+  "word": "business",
+  "start": 174.86,
+  "end": 175.41
+ },
+ {
+  "word": "And",
+  "start": 175.73,
+  "end": 175.84
+ },
+ {
+  "word": "if",
+  "start": 175.84,
+  "end": 175.91
+ },
+ {
+  "word": "you",
+  "start": 175.91,
+  "end": 176.05
+ },
+ {
+  "word": "buy",
+  "start": 176.05,
+  "end": 176.3
+ },
+ {
+  "word": "that",
+  "start": 176.3,
+  "end": 176.5
+ },
+ {
+  "word": "business",
+  "start": 176.5,
+  "end": 176.88
+ },
+ {
+  "word": "for",
+  "start": 176.88,
+  "end": 177.0
+ },
+ {
+  "word": "less",
+  "start": 177.0,
+  "end": 177.32
+ },
+ {
+  "word": "than",
+  "start": 177.32,
+  "end": 177.43
+ },
+ {
+  "word": "it's",
+  "start": 177.43,
+  "end": 177.55
+ },
+ {
+  "word": "really",
+  "start": 177.55,
+  "end": 177.88
+ },
+ {
+  "word": "worth",
+  "start": 177.88,
+  "end": 178.38
+ },
+ {
+  "word": "time",
+  "start": 178.53,
+  "end": 178.93
+ },
+ {
+  "word": "works",
+  "start": 178.93,
+  "end": 179.18
+ },
+ {
+  "word": "in",
+  "start": 179.18,
+  "end": 179.26
+ },
+ {
+  "word": "your",
+  "start": 179.26,
+  "end": 179.36
+ },
+ {
+  "word": "favor",
+  "start": 179.36,
+  "end": 179.81
+ },
+ {
+  "word": "For",
+  "start": 180.26,
+  "end": 180.4
+ },
+ {
+  "word": "Warren",
+  "start": 180.4,
+  "end": 180.98
+ },
+ {
+  "word": "it",
+  "start": 180.98,
+  "end": 181.06
+ },
+ {
+  "word": "was",
+  "start": 181.06,
+  "end": 181.21
+ },
+ {
+  "word": "like",
+  "start": 181.21,
+  "end": 181.37
+ },
+ {
+  "word": "finding",
+  "start": 181.37,
+  "end": 181.79
+ },
+ {
+  "word": "the",
+  "start": 181.79,
+  "end": 181.95
+ },
+ {
+  "word": "answer",
+  "start": 181.95,
+  "end": 182.25
+ },
+ {
+  "word": "to",
+  "start": 182.25,
+  "end": 182.43
+ },
+ {
+  "word": "a",
+  "start": 182.43,
+  "end": 182.47
+ },
+ {
+  "word": "question",
+  "start": 182.47,
+  "end": 182.96
+ },
+ {
+  "word": "he",
+  "start": 182.96,
+  "end": 183.1
+ },
+ {
+  "word": "had",
+  "start": 183.1,
+  "end": 183.2
+ },
+ {
+  "word": "been",
+  "start": 183.2,
+  "end": 183.32
+ },
+ {
+  "word": "asking",
+  "start": 183.32,
+  "end": 183.76
+ },
+ {
+  "word": "his",
+  "start": 183.76,
+  "end": 183.95
+ },
+ {
+  "word": "whole",
+  "start": 183.95,
+  "end": 184.34
+ },
+ {
+  "word": "life",
+  "start": 184.34,
+  "end": 184.74
+ },
+ {
+  "word": "Graham",
+  "start": 185.23,
+  "end": 185.6
+ },
+ {
+  "word": "became",
+  "start": 185.6,
+  "end": 185.95
+ },
+ {
+  "word": "his",
+  "start": 185.95,
+  "end": 186.13
+ },
+ {
+  "word": "teacher",
+  "start": 186.13,
+  "end": 186.7
+ },
+ {
+  "word": "his",
+  "start": 186.82,
+  "end": 187.0
+ },
+ {
+  "word": "mentor",
+  "start": 187.0,
+  "end": 187.58
+ },
+ {
+  "word": "almost",
+  "start": 187.77,
+  "end": 188.11
+ },
+ {
+  "word": "a",
+  "start": 188.11,
+  "end": 188.15
+ },
+ {
+  "word": "father",
+  "start": 188.15,
+  "end": 188.6
+ },
+ {
+  "word": "figure",
+  "start": 188.6,
+  "end": 188.98
+ },
+ {
+  "word": "in",
+  "start": 188.98,
+  "end": 189.04
+ },
+ {
+  "word": "the",
+  "start": 189.04,
+  "end": 189.11
+ },
+ {
+  "word": "world",
+  "start": 189.11,
+  "end": 189.39
+ },
+ {
+  "word": "of",
+  "start": 189.39,
+  "end": 189.48
+ },
+ {
+  "word": "investing",
+  "start": 189.48,
+  "end": 190.04
+ }
+]

@@ -1,0 +1,114 @@
+WHAT IF YOU WERE BORN AS JENSEN HUANG? | NVIDIA
+English script (US audience) — adapted from the approved Spanish script (2026-12-07)
+Format: second-person biography, chapters by life stage, AGE counter on screen. Est. length: 15–16 min.
+
+[COLD OPEN]
+If you were born as Jensen Huang, at nine you'd be scrubbing toilets at a boarding school in Kentucky you ended up at by mistake. At fifteen, you'd be washing dishes at a Denny's. At thirty, you'd start a company in a booth at another Denny's, watch it get down to six months to live, and decades later you'd be running the first company in history worth five trillion dollars. And it all starts with a dictionary and ten words a day.
+
+But right now, you're a baby in Tainan, in southern Taiwan. No chips, no company, and not a single word of English yet.
+
+[PROLOGUE · TAINAN] — AGE 0
+You're born on February 17, 1963, and your name is Jen-Hsun. Your dad is a chemical engineer and your mom is a teacher. It's a middle-class family that, like so many in Taiwan back then, measures its kids' future in books, exams, and discipline.
+
+The Taiwan you're born into isn't the tech powerhouse we know today. Personal computers don't exist yet, and the company that will one day make the most advanced chips in the world, TSMC, hasn't even been founded. That won't happen until 1987. But hang on to that name, because many years from now, that Taiwanese company is going to manufacture the chips you design. The kid born in Tainan is going to end up tied to his island in a way nobody could imagine in 1963.
+
+For your first few years, your world is small: your house, your parents, and your older brother, who's going to be your partner in almost everything that comes next. And a lot is coming, because your parents are already thinking about something much bigger than Tainan.
+
+[CHAPTER I · THAILAND] — AGE 5
+When you're about five, the family moves to Thailand for your dad's job. New country, new language, new food, and you're still too little to understand why you moved.
+
+What you do understand is the routine your mom comes up with at home. She doesn't speak English, but she has a dictionary and one goal: for you and your brother to learn it, because she's convinced your future is in America. So every day she opens the dictionary, picks ten random words, and has you spell them and explain what they mean. Ten words, every single day, taught by a woman who couldn't hold a conversation in that language herself.
+
+What's interesting is what that routine teaches you without you even noticing: that something that looks impossible can be broken into small pieces and tackled one at a time. Years later, you'll tell this story in interviews, and you'll say the question that best sums up the way you think, and the company you're going to build, is a simple one: "How hard can it be?" Remember those ten words a day.
+
+But Thailand in those years isn't a calm place. The Vietnam War has the whole region on edge, the country is going through a period of political unrest, and your parents make a decision that will change your life: they're sending their two boys to America, alone, while they stay behind to save up the money and get the paperwork to join them later.
+
+[CHAPTER II · KENTUCKY] — AGE 9
+You're nine when you land in the United States with your brother. The plan is to live with an uncle in Tacoma, Washington, but your uncle has a different idea: a boarding school. He finds one out in rural Kentucky, in a tiny town called Oneida, and picks it thinking it's a prestigious school.
+
+It's not. Oneida Baptist Institute is a religious school that, back then, takes in a lot of kids with behavior problems. For you, it's basically a reform school. You're the smallest kid there, you barely speak English, and your roommate is seventeen. By your own account, he's the toughest kid in the whole school.
+
+And yet, something unexpected happens. As the story's been told many times, your roommate can't read very well, so you help him with his reading, and in exchange, he teaches you how to lift weights. The nine-year-old and the seventeen-year-old end up making a deal that works for both of them.
+
+Meanwhile, every student has a chore, and yours is cleaning the school bathrooms every day. Your older brother goes to another school nearby and works on a tobacco farm. These are tough years for two kids on their own in a country they don't know.
+
+But here's the part almost nobody expects. Decades later, when people ask you about that time, you'll say you loved it there, and that it made you tougher. In front of an auditorium full of students, you'll joke that you've cleaned more bathrooms than all of them combined. And once you're a billionaire, you'll donate two million dollars to that same school to build a new building with your name on it: Huang Hall. Remember those bathrooms.
+
+About two years after you arrive, your parents finally make it to America. They realize where their boys have been living and pull them out of Oneida. This time, the family stays together.
+
+[CHAPTER III · OREGON] — AGE 15
+The family settles in Oregon, just outside Portland. You go to Aloha High School, and you do so well that you skip two grades. You'll graduate at sixteen, ahead of everyone your age.
+
+At fifteen, you get your first job: at a Denny's. You start out washing dishes, then they move you up to busboy, and then to waiter. It's long shifts, customers in a hurry, and plates that never stop coming.
+
+Years later, you'll say that job taught you things no college ever did: never to think you're above any task, to stay calm when everything gets slammed at once, and to talk to strangers even though you're shy. For someone who's going to spend half his life convincing customers, investors, and employees, that's no small thing. Remember that Denny's, because you're going to end up back in one at the most important moment of your life.
+
+[CHAPTER IV · THE ENGINEER] — AGE 17
+Years go by, and the kid who showed up in Kentucky without speaking English is gone. Now you're heading to Oregon State University to study electrical engineering. Freshman year, in your intro lab, you get paired with a classmate named Lori Mills. Five years later, you get married, and eventually you have two kids.
+
+You graduate in 1984 and head to where the action is: Silicon Valley. First, you design microprocessors at AMD, and then you move to LSI Logic, a chip company where you work your way up to running a design division. That's where you learn something most young engineers never see up close: how a chip gets sold, how to talk to a customer, and how to turn a technical idea into a business.
+
+Meanwhile, you're working on a master's in electrical engineering at Stanford, at night and whenever you can, squeezed in between work and family. It takes you eight years to finish, and you graduate in 1992.
+
+You're almost thirty, with a good salary, a family, and a stable future. And you're about to trade it all for an idea that, at the time, a lot of people see as a toy market: chips for video games.
+
+[QUICK PAUSE — CTA]
+Quick pause. If you're enjoying this format, living someone's life from the day they're born, tell me in the comments which CEO or founder you want us to be born as next. The name with the most likes is next. And if you want more of these stories, hit subscribe. It's the best way to help us keep making them.
+
+[CHAPTER V · THE DENNY'S BOOTH] — AGE 30
+1993. Remember the Denny's where you washed dishes? Now you're sitting in another one, but this time as a customer. You meet up with two engineers, Chris Malachowsky and Curtis Priem, at a Denny's in East San Jose. Over coffee and breakfast plates, you spend hours talking about a bet: that personal computers are going to need a chip dedicated just to graphics, and that 3D video games are going to be the way into that market.
+
+Back then, almost all of a computer's graphics are handled by the main processor, and doing it well is painfully slow. Your idea is that a specialized chip could do that work way faster. And gamers are the perfect first customers, because they always want more realism and they're willing to pay for it.
+
+On April 5, 1993, you found the company. Reportedly, the three of you start with about forty thousand dollars of your own money, and later you land backing from venture capital firms like Sequoia. In the early days, your files are labeled NV, for "next version," and that's where the final name comes from. It sounds a lot like "invidia," the Latin word for envy. NVIDIA. And at thirty, you become its CEO.
+
+The problem is, you're not the only ones with this idea. Dozens of companies pop up in those years trying to make graphics chips, and almost all of them are going to disappear. Thirty years later, that Denny's will have a plaque on the booth where it all started. But in 1993, nobody knows if NVIDIA will survive even a couple of years.
+
+[CHAPTER VI · SIX MONTHS TO LIVE] — AGE 32
+Your first chip, the NV1, comes out in 1995, and it flops. It uses a way of drawing 3D graphics that the rest of the industry decides not to follow, and almost nobody buys it.
+
+On top of that, NVIDIA has a contract with Sega to develop the graphics chip for its next console. But you realize the technology you picked is the wrong one, and that sticking with it could sink both companies. So you do something really hard: you go to the head of Sega of America, Shoichiro Irimajiri, explain that NVIDIA can't finish the project, and ask him to pay you the rest of the contract anyway, as an investment in the company. By your own account, you warn him that the money will most likely be lost.
+
+Irimajiri says yes. Sega invests five million dollars in NVIDIA. And you'll say later that, with that money, the company had about six months to live.
+
+Six months to get it right. This time, the team stops fighting the industry and designs a chip that follows the standards everyone else is using: the RIVA 128. It comes out in 1997 and sells really well, so well that it saves the company just as the money was running out.
+
+Years later, Sega will sell its NVIDIA stock for about fifteen million dollars, three times what it put in. Sounds like a great deal, until you think about what those shares would be worth today. And in 2024, with NVIDIA now a giant, you'll publicly thank Sega and Irimajiri for believing in you when nobody else did.
+
+[CHAPTER VII · THE CHIP THAT CHANGED EVERYTHING] — AGE 35
+In January 1999, NVIDIA goes public. That same year, you launch the GeForce 256, and the company markets it with a brand-new name: the GPU, the graphics processing unit. The next year, Microsoft picks NVIDIA to make the graphics chip for its very first console, the Xbox. For years, that's what NVIDIA is to the world: the graphics card brand for gamers.
+
+But you see something more. A GPU doesn't do one huge calculation at a time; it does thousands of small calculations all at once. And that's useful for a lot more than drawing explosions in a video game. It can simulate weather, analyze molecules, or crunch massive amounts of data.
+
+So in 2006, NVIDIA launches CUDA, a platform that lets any programmer use those cards for calculations that have nothing to do with gaming. And here's the part a lot of people miss: CUDA isn't a chip. It's software. It's the tool that gets scientists and programmers used to working with NVIDIA chips, and once all their code is written that way, switching to another brand gets really expensive.
+
+For years, that bet looks like money down the drain, and a lot of people on Wall Street don't get why a gaming card company is spending so much on it. Until 2012. That year, a University of Toronto student named Alex Krizhevsky and his team train a neural network on two NVIDIA gaming cards, and they win a global image recognition competition by a mile. That model, called AlexNet, becomes a turning point, and AI researchers figure out that your gaming chips are exactly what they've been looking for.
+
+Four years later, in 2016, you personally deliver NVIDIA's first AI supercomputer, the DGX-1, to a small lab that almost nobody has heard of yet. It's called OpenAI.
+
+[CHAPTER VIII · THE GOLD RUSH] — AGE 59
+November 2022. OpenAI launches ChatGPT, trained on thousands of NVIDIA GPUs, and within a few months every big tech company wants the same thing: your chips. Training these models takes massive data centers, and at the heart of almost all of them are NVIDIA cards running CUDA. The bet that looked like wasted money for years turns into the hardest advantage to copy in the entire industry.
+
+On May 30, 2023, NVIDIA becomes the first chip company worth one trillion dollars. And that's just the beginning. On July 9, 2025, it becomes the first company in history worth four trillion dollars. And on October 29 of that same year, the first to hit five trillion.
+
+To put that in perspective: the company that started in a diner booth with forty thousand dollars ends up worth more than an entire year of economic output for almost any country on Earth.
+
+By then, you're recognized everywhere, wearing your black leather jacket at every keynote. But when people ask if you'd start a company again, your answer surprises everyone. In a 2023 interview, you say nobody in their right mind would do it, that you wouldn't do it, and that an entrepreneur's real superpower is not knowing how hard it's going to be.
+
+It's the same idea as those ten words a day, just seen from the other side: if, as a kid, you'd thought about the whole dictionary, maybe you never would have started.
+
+[CHAPTER IX · 2026] — AGE 63
+In March 2026, at NVIDIA's annual developer conference, you unveil the next generation of its AI platform: Vera Rubin, which packs seventy-two of its new Rubin chips into a single server rack. And the company talks about roughly one trillion dollars in demand for its Blackwell and Rubin chips through 2027.
+
+That same year, in another interview, you're asked again if you'd start NVIDIA all over, knowing everything that's coming. And you give the same answer: "Absolutely not." Not because you regret what you built, but because if you'd known how hard it was going to be, you might never have had the nerve to start.
+
+[CLOSING]
+Two lives. In one, you're a nine-year-old kid cleaning bathrooms at a boarding school in Kentucky, helping your roommate learn to read, and years later, washing dishes at a Denny's. In the other, you're running the company that builds the heart of artificial intelligence on this planet.
+
+In between, there's a chip that flopped, a contract you had to walk away from, six months to live, a bet on software that nobody understood for years, and a student in Toronto who used gaming cards in a way nobody had imagined.
+
+And it all started in a house in Thailand, with a mom who didn't speak English, a dictionary, and ten words a day. How hard can it be?
+
+Not bad for a kid who landed in Kentucky without speaking English and got stuck cleaning the bathrooms. You lost money, came within six months of shutting down, and spent years betting on something nobody understood, and you kept going anyway.
+
+So tell me in the comments: if you knew everything that was coming, would you start NVIDIA? And who should we be born as next?

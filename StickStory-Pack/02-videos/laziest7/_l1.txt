@@ -1,0 +1,7 @@
+file '/home/user/stickstory/StickStory-Pack/02-videos/laziest7/.chunks_Laziest7/part_007.mp4'
+file '/home/user/stickstory/StickStory-Pack/02-videos/laziest7/.chunks_Laziest7/part_008.mp4'
+file '/home/user/stickstory/StickStory-Pack/02-videos/laziest7/.chunks_Laziest7/part_009.mp4'
+file '/home/user/stickstory/StickStory-Pack/02-videos/laziest7/.chunks_Laziest7/part_010.mp4'
+file '/home/user/stickstory/StickStory-Pack/02-videos/laziest7/.chunks_Laziest7/part_011.mp4'
+file '/home/user/stickstory/StickStory-Pack/02-videos/laziest7/.chunks_Laziest7/part_012.mp4'
+file '/home/user/stickstory/StickStory-Pack/02-videos/laziest7/.chunks_Laziest7/part_013.mp4'

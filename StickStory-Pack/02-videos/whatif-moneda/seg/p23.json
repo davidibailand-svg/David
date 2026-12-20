@@ -1,0 +1,387 @@
+[
+ {
+  "word": "In",
+  "start": 0.07,
+  "end": 0.16
+ },
+ {
+  "word": "a",
+  "start": 0.16,
+  "end": 0.21
+ },
+ {
+  "word": "TV",
+  "start": 0.21,
+  "end": 0.63
+ },
+ {
+  "word": "interview",
+  "start": 0.63,
+  "end": 1.06
+ },
+ {
+  "word": "an",
+  "start": 1.34,
+  "end": 1.43
+ },
+ {
+  "word": "economist",
+  "start": 1.43,
+  "end": 1.95
+ },
+ {
+  "word": "brings",
+  "start": 1.95,
+  "end": 2.25
+ },
+ {
+  "word": "up",
+  "start": 2.25,
+  "end": 2.4
+ },
+ {
+  "word": "Robert",
+  "start": 2.4,
+  "end": 2.67
+ },
+ {
+  "word": "Mundell",
+  "start": 2.67,
+  "end": 3.08
+ },
+ {
+  "word": "In",
+  "start": 3.75,
+  "end": 3.84
+ },
+ {
+  "word": "1961",
+  "start": 3.84,
+  "end": 4.83
+ },
+ {
+  "word": "Mundell",
+  "start": 5.13,
+  "end": 5.42
+ },
+ {
+  "word": "published",
+  "start": 5.42,
+  "end": 5.81
+ },
+ {
+  "word": "the",
+  "start": 5.81,
+  "end": 5.88
+ },
+ {
+  "word": "theory",
+  "start": 5.88,
+  "end": 6.2
+ },
+ {
+  "word": "of",
+  "start": 6.2,
+  "end": 6.32
+ },
+ {
+  "word": "optimum",
+  "start": 6.32,
+  "end": 6.87
+ },
+ {
+  "word": "currency",
+  "start": 6.87,
+  "end": 7.33
+ },
+ {
+  "word": "areas",
+  "start": 7.33,
+  "end": 7.76
+ },
+ {
+  "word": "which",
+  "start": 7.91,
+  "end": 8.07
+ },
+ {
+  "word": "explains",
+  "start": 8.07,
+  "end": 8.57
+ },
+ {
+  "word": "when",
+  "start": 8.57,
+  "end": 8.67
+ },
+ {
+  "word": "it",
+  "start": 8.67,
+  "end": 8.73
+ },
+ {
+  "word": "makes",
+  "start": 8.73,
+  "end": 8.96
+ },
+ {
+  "word": "sense",
+  "start": 8.96,
+  "end": 9.24
+ },
+ {
+  "word": "for",
+  "start": 9.24,
+  "end": 9.35
+ },
+ {
+  "word": "different",
+  "start": 9.35,
+  "end": 9.65
+ },
+ {
+  "word": "regions",
+  "start": 9.65,
+  "end": 10.02
+ },
+ {
+  "word": "to",
+  "start": 10.02,
+  "end": 10.11
+ },
+ {
+  "word": "share",
+  "start": 10.11,
+  "end": 10.38
+ },
+ {
+  "word": "a",
+  "start": 10.38,
+  "end": 10.42
+ },
+ {
+  "word": "currency",
+  "start": 10.42,
+  "end": 10.89
+ },
+ {
+  "word": "In",
+  "start": 11.59,
+  "end": 11.69
+ },
+ {
+  "word": "short",
+  "start": 11.69,
+  "end": 12.17
+ },
+ {
+  "word": "it",
+  "start": 12.41,
+  "end": 12.51
+ },
+ {
+  "word": "works",
+  "start": 12.51,
+  "end": 12.79
+ },
+ {
+  "word": "best",
+  "start": 12.79,
+  "end": 13.14
+ },
+ {
+  "word": "when",
+  "start": 13.14,
+  "end": 13.27
+ },
+ {
+  "word": "the",
+  "start": 13.27,
+  "end": 13.34
+ },
+ {
+  "word": "regions",
+  "start": 13.34,
+  "end": 13.76
+ },
+ {
+  "word": "go",
+  "start": 13.76,
+  "end": 13.92
+ },
+ {
+  "word": "through",
+  "start": 13.92,
+  "end": 14.09
+ },
+ {
+  "word": "similar",
+  "start": 14.09,
+  "end": 14.43
+ },
+ {
+  "word": "problems",
+  "start": 14.43,
+  "end": 14.88
+ },
+ {
+  "word": "at",
+  "start": 14.88,
+  "end": 14.95
+ },
+ {
+  "word": "the",
+  "start": 14.95,
+  "end": 15.03
+ },
+ {
+  "word": "same",
+  "start": 15.03,
+  "end": 15.31
+ },
+ {
+  "word": "time",
+  "start": 15.31,
+  "end": 15.68
+ },
+ {
+  "word": "or",
+  "start": 16.02,
+  "end": 16.22
+ },
+ {
+  "word": "when",
+  "start": 16.22,
+  "end": 16.37
+ },
+ {
+  "word": "people",
+  "start": 16.37,
+  "end": 16.61
+ },
+ {
+  "word": "can",
+  "start": 16.61,
+  "end": 16.77
+ },
+ {
+  "word": "easily",
+  "start": 16.77,
+  "end": 17.17
+ },
+ {
+  "word": "move",
+  "start": 17.17,
+  "end": 17.46
+ },
+ {
+  "word": "from",
+  "start": 17.46,
+  "end": 17.61
+ },
+ {
+  "word": "where",
+  "start": 17.61,
+  "end": 17.75
+ },
+ {
+  "word": "there",
+  "start": 17.75,
+  "end": 17.9
+ },
+ {
+  "word": "are",
+  "start": 17.9,
+  "end": 18.0
+ },
+ {
+  "word": "no",
+  "start": 18.0,
+  "end": 18.22
+ },
+ {
+  "word": "jobs",
+  "start": 18.22,
+  "end": 18.6
+ },
+ {
+  "word": "to",
+  "start": 18.6,
+  "end": 18.69
+ },
+ {
+  "word": "where",
+  "start": 18.69,
+  "end": 18.84
+ },
+ {
+  "word": "there",
+  "start": 18.84,
+  "end": 19.01
+ },
+ {
+  "word": "are",
+  "start": 19.01,
+  "end": 19.28
+ },
+ {
+  "word": "For",
+  "start": 19.92,
+  "end": 20.04
+ },
+ {
+  "word": "that",
+  "start": 20.04,
+  "end": 20.23
+ },
+ {
+  "word": "work",
+  "start": 20.23,
+  "end": 20.56
+ },
+ {
+  "word": "Mundell",
+  "start": 20.91,
+  "end": 21.26
+ },
+ {
+  "word": "won",
+  "start": 21.26,
+  "end": 21.41
+ },
+ {
+  "word": "the",
+  "start": 21.41,
+  "end": 21.48
+ },
+ {
+  "word": "Nobel",
+  "start": 21.48,
+  "end": 21.79
+ },
+ {
+  "word": "Prize",
+  "start": 21.79,
+  "end": 22.13
+ },
+ {
+  "word": "in",
+  "start": 22.13,
+  "end": 22.21
+ },
+ {
+  "word": "Economics",
+  "start": 22.21,
+  "end": 22.71
+ },
+ {
+  "word": "in",
+  "start": 22.71,
+  "end": 22.8
+ },
+ {
+  "word": "1999",
+  "start": 22.8,
+  "end": 23.74
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "word": "In",
+  "start": 0.25,
+  "end": 0.37
+ },
+ {
+  "word": "1944",
+  "start": 0.37,
+  "end": 1.53
+ },
+ {
+  "word": "as",
+  "start": 1.53,
+  "end": 1.67
+ },
+ {
+  "word": "World",
+  "start": 1.67,
+  "end": 1.89
+ },
+ {
+  "word": "War",
+  "start": 1.89,
+  "end": 2.03
+ },
+ {
+  "word": "Two",
+  "start": 2.03,
+  "end": 2.23
+ },
+ {
+  "word": "was",
+  "start": 2.23,
+  "end": 2.39
+ },
+ {
+  "word": "ending",
+  "start": 2.39,
+  "end": 2.76
+ },
+ {
+  "word": "the",
+  "start": 2.76,
+  "end": 3.07
+ },
+ {
+  "word": "Allied",
+  "start": 3.07,
+  "end": 3.36
+ },
+ {
+  "word": "countries",
+  "start": 3.36,
+  "end": 3.76
+ },
+ {
+  "word": "met",
+  "start": 3.76,
+  "end": 3.91
+ },
+ {
+  "word": "at",
+  "start": 3.91,
+  "end": 4.0
+ },
+ {
+  "word": "Bretton",
+  "start": 4.0,
+  "end": 4.33
+ },
+ {
+  "word": "Woods",
+  "start": 4.33,
+  "end": 4.76
+ },
+ {
+  "word": "in",
+  "start": 4.9,
+  "end": 5.01
+ },
+ {
+  "word": "New",
+  "start": 5.01,
+  "end": 5.14
+ },
+ {
+  "word": "Hampshire",
+  "start": 5.14,
+  "end": 5.61
+ },
+ {
+  "word": "to",
+  "start": 5.9,
+  "end": 6.02
+ },
+ {
+  "word": "design",
+  "start": 6.02,
+  "end": 6.4
+ },
+ {
+  "word": "the",
+  "start": 6.4,
+  "end": 6.46
+ },
+ {
+  "word": "postwar",
+  "start": 6.46,
+  "end": 6.93
+ },
+ {
+  "word": "financial",
+  "start": 6.93,
+  "end": 7.38
+ },
+ {
+  "word": "system",
+  "start": 7.38,
+  "end": 7.8
+ },
+ {
+  "word": "The",
+  "start": 8.47,
+  "end": 8.54
+ },
+ {
+  "word": "British",
+  "start": 8.54,
+  "end": 8.84
+ },
+ {
+  "word": "economist",
+  "start": 8.84,
+  "end": 9.34
+ },
+ {
+  "word": "John",
+  "start": 9.34,
+  "end": 9.59
+ },
+ {
+  "word": "Maynard",
+  "start": 9.59,
+  "end": 9.89
+ },
+ {
+  "word": "Keynes",
+  "start": 9.89,
+  "end": 10.41
+ },
+ {
+  "word": "proposed",
+  "start": 10.41,
+  "end": 11.02
+ },
+ {
+  "word": "an",
+  "start": 11.02,
+  "end": 11.13
+ },
+ {
+  "word": "international",
+  "start": 11.13,
+  "end": 11.67
+ },
+ {
+  "word": "bank",
+  "start": 11.67,
+  "end": 12.04
+ },
+ {
+  "word": "with",
+  "start": 12.2,
+  "end": 12.35
+ },
+ {
+  "word": "its",
+  "start": 12.35,
+  "end": 12.5
+ },
+ {
+  "word": "own",
+  "start": 12.5,
+  "end": 12.71
+ },
+ {
+  "word": "unit",
+  "start": 12.71,
+  "end": 12.95
+ },
+ {
+  "word": "of",
+  "start": 12.95,
+  "end": 13.04
+ },
+ {
+  "word": "account",
+  "start": 13.04,
+  "end": 13.53
+ },
+ {
+  "word": "the",
+  "start": 13.74,
+  "end": 13.83
+ },
+ {
+  "word": "bancor",
+  "start": 13.83,
+  "end": 14.43
+ },
+ {
+  "word": "a",
+  "start": 14.73,
+  "end": 14.78
+ },
+ {
+  "word": "kind",
+  "start": 14.78,
+  "end": 15.03
+ },
+ {
+  "word": "of",
+  "start": 15.03,
+  "end": 15.12
+ },
+ {
+  "word": "common",
+  "start": 15.12,
+  "end": 15.46
+ },
+ {
+  "word": "currency",
+  "start": 15.46,
+  "end": 15.86
+ },
+ {
+  "word": "between",
+  "start": 15.86,
+  "end": 16.2
+ },
+ {
+  "word": "countries",
+  "start": 16.2,
+  "end": 16.75
+ },
+ {
+  "word": "The",
+  "start": 17.09,
+  "end": 17.19
+ },
+ {
+  "word": "U.S",
+  "start": 17.19,
+  "end": 17.76
+ },
+ {
+  "word": "delegation",
+  "start": 18.4,
+  "end": 19.1
+ },
+ {
+  "word": "led",
+  "start": 19.52,
+  "end": 19.67
+ },
+ {
+  "word": "by",
+  "start": 19.67,
+  "end": 19.82
+ },
+ {
+  "word": "Harry",
+  "start": 19.82,
+  "end": 20.05
+ },
+ {
+  "word": "Dexter",
+  "start": 20.05,
+  "end": 20.37
+ },
+ {
+  "word": "White",
+  "start": 20.37,
+  "end": 20.7
+ },
+ {
+  "word": "opposed",
+  "start": 21.05,
+  "end": 21.45
+ },
+ {
+  "word": "it",
+  "start": 21.45,
+  "end": 21.61
+ },
+ {
+  "word": "and",
+  "start": 21.92,
+  "end": 22.01
+ },
+ {
+  "word": "the",
+  "start": 22.01,
+  "end": 22.11
+ },
+ {
+  "word": "idea",
+  "start": 22.11,
+  "end": 22.4
+ },
+ {
+  "word": "was",
+  "start": 22.4,
+  "end": 22.55
+ },
+ {
+  "word": "left",
+  "start": 22.55,
+  "end": 22.81
+ },
+ {
+  "word": "out",
+  "start": 22.81,
+  "end": 23.03
+ },
+ {
+  "word": "Instead",
+  "start": 23.42,
+  "end": 23.99
+ },
+ {
+  "word": "the",
+  "start": 24.33,
+  "end": 24.43
+ },
+ {
+  "word": "International",
+  "start": 24.43,
+  "end": 24.9
+ },
+ {
+  "word": "Monetary",
+  "start": 24.9,
+  "end": 25.35
+ },
+ {
+  "word": "Fund",
+  "start": 25.35,
+  "end": 25.76
+ },
+ {
+  "word": "and",
+  "start": 25.92,
+  "end": 26.02
+ },
+ {
+  "word": "the",
+  "start": 26.02,
+  "end": 26.08
+ },
+ {
+  "word": "World",
+  "start": 26.08,
+  "end": 26.36
+ },
+ {
+  "word": "Bank",
+  "start": 26.36,
+  "end": 26.61
+ },
+ {
+  "word": "were",
+  "start": 26.61,
+  "end": 26.7
+ },
+ {
+  "word": "born",
+  "start": 26.7,
+  "end": 27.1
+ }
+]

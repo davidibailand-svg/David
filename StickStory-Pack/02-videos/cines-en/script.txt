@@ -1,0 +1,111 @@
+ It's Friday night. You and a friend walk up to the box office and buy two tickets—about eleven dollars each, twenty-two dollars total.
+
+Then you walk ten steps over to the concession stand and order a large popcorn and two large sodas. Since the large popcorn is only a dollar more than the medium, you go with the large, and your total comes out to twenty-four dollars.
+
+ You just spent more on snacks and drinks than you did on the movie.
+
+ As you walk away carrying a giant tub, you're probably thinking that making that popcorn costs them pennies—just corn, oil, salt, and cardboard— and that you're getting overcharged.
+
+ The funny thing is, in a way, you're right—just not for the reason you think. The movie you're about to watch—the one up on the giant marquee outside—is actually the part of the business that makes the least money.
+
+ In twenty twenty-three, the largest movie theater chain in the United States welcomed around two hundred forty million moviegoers worldwide and sold tons of popcorn, yet still closed the year with a net loss of nearly four hundred million dollars.
+
+ So two key questions come up. If popcorn has such high profit margins, why are theaters still losing money? And if ticket sales aren't what keep the lights on, what is a movie theater actually selling you?
+
+ By the end of this video, you'll see where every dollar of that Friday night outing goes, why the concession stand costs what it does, and what the single biggest problem facing a theater really is—beyond a movie simply flopping.
+
+ The easiest way to understand it is to compare a movie theater to a printer.
+
+ You've probably noticed this before: plenty of printers are surprisingly cheap, but the moment you run out of ink, the replacement cartridges cost almost as much as the machine itself.
+
+ That's no accident. Whoever sells the printer doesn't mind making very little—or even losing money—on the hardware, because the real goal is to lock you into their ecosystem and make money on the ink for years.
+
+ A movie theater works the exact same way. The ticket is the printer: it's what's advertised out front and what gets you through the door. And the popcorn is the ink.
+
+ That's why it's worth asking why the ticket—the thing everyone pays for—leaves so little behind. To understand that, we have to follow your eleven dollars past the box office.
+
+ When you buy a ticket, the theater doesn't keep all of it. A huge share goes straight back to the studio that made the movie—companies like Disney, Universal, or Warner Bros. In practice, the theater is renting the movie in exchange for a percentage of every ticket sold.
+
+ That percentage varies depending on the title and how long it's been in theaters. Usually, studios take a larger cut early on, when demand is at its peak, while the theater's share tends to grow the longer a movie stays on screen.
+
+ With the biggest releases, studios hold massive leverage. When Disney released Star Wars: The Last Jedi in twenty seventeen, it was reported that they demanded up to sixty-five percent of box office revenue, along with strict terms like keeping the film in the theater's largest auditorium for several weeks.
+
+ Take sixty-five percent of an eleven-dollar ticket, and roughly seven dollars go straight to the studio before the theater even covers its own expenses.
+
+ And if you zoom out over a full year, the split is still heavy. At publicly traded chains like AMC, film exhibition costs—what they pay the studios—eat up roughly half of box office revenue, coming in at around fifty-one percent in twenty twenty-three.
+
+ Out of your eleven dollars, the theater keeps about five, and with that it still has to pay for the building, equipment, electricity, projectors, seats, cleaning, and everything else required to keep the doors open.
+
+ The ticket gets you into the room, but on its own it can't support the entire building.
+
+ So where does the profit come from? To understand why popcorn became so central, we have to look back to a time when many theaters didn't even want it inside.
+
+ Back in the nineteen twenties, upscale movie palaces looked down on popcorn as a messy street snack that clashed with their image of luxury, plush carpets, and silent films.
+
+ Everything changed with the arrival of sound—and, even more so, with the Great Depression. With money tight, a bag of popcorn cost just a few cents and remained an affordable treat. As food historian Andrew F. Smith notes in research highlighted by Smithsonian, theaters that embraced popcorn weathered the crisis far better than those that refused to sell it.
+
+ Then, during World War Two, sugar rationing limited candy supplies and popcorn gained even more ground— so much so that, according to Smithsonian, by the end of the war a massive share of all popcorn eaten in the United States was consumed at the movies.
+
+ It didn't sneak into theaters as a gimmick: it helped keep the business alive, and decades later it's still doing the exact same job.
+
+ Now let's look at what it actually costs to serve that bucket.
+
+ In AMC's twenty twenty-three results, the company reported total revenue of roughly four point eight billion dollars, driven by both box office admissions and food and beverage sales. While tickets bring in more top-line revenue, about half goes straight to the studios, whereas at the concession stand the direct cost of goods is a much smaller fraction—leaving a far higher gross margin before rent, payroll, and operating expenses.
+
+ That's why concessions carry so much weight: even though they bring in less revenue than ticket sales, their high gross margin helps make up for the cut that goes to the studios.
+
+ The theater wants you in that concession line not just for the movie, but for what you buy right before you sit down.
+
+ If this breakdown is changing how you look at everyday businesses, hit subscribe, because we haven't even gotten to the other revenue streams theaters rely on behind the scenes.
+
+ Now, if making popcorn is relatively cheap, why charge so much instead of lowering prices and selling more?
+
+ This comes down to one key concept: a captive audience.
+
+ Once you're inside the building and the movie is about to start, there's no grocery store next door and no competing options within reach—especially since most theaters don't allow outside food. It's the exact same reason a bottle of water costs far more at an airport or a stadium: you're paying for convenience and exclusivity in that moment, not just the product itself.
+
+ On top of that, there's the menu pricing. When the large size costs just one dollar more than the medium—or comes with perks like free refills—the gap feels tiny, and most people upgrade to the large. The extra cost of adding a bit more popcorn is minimal compared to that extra dollar.
+
+ Even the bucket itself has turned into a standalone product. When Dune: Part Two came out in twenty twenty-four, the themed sandworm popcorn bucket went viral and ended up reselling on platforms like eBay for hundreds of dollars.
+
+ Concession prices aren't high by accident: they're engineered to capture margin at the exact moment a customer is already inside and ready to spend.
+
+ Beyond food, theaters also monetize your attention.
+
+ Before the feature starts, those minutes of commercials and previews are part of the business model too. Theater chains and in-cinema ad networks—like National CineMedia, which has worked with the major exhibitors—sell that screen time to brands looking for an attentive audience that can't fast-forward or change the channel. And the trailers, in turn, help sell your next ticket.
+
+ Add to that several other revenue boosters: premium formats like IMAX and Dolby, upgraded recliner seating, private screenings or events, and subscription programs like AMC Stubs A-List, where higher visit frequency is meant to offset the monthly fee.
+
+ It all serves the same purpose: increasing revenue per guest because a standard ticket on its own runs on tight margins.
+
+ That delicate balance is exactly what put MoviePass to the test.
+
+ In twenty seventeen, MoviePass launched a nine ninety-five a month subscription letting members see a movie in theaters every day. The offer attracted millions of subscribers fast, but it had a fundamental flaw: MoviePass paid theaters full price for every ticket while collecting zero revenue from the concession stand, where exhibitors make much of their margin. The more frequently heavy users went to the movies, the more money the company lost. After repeated rule changes and severe financial strain, the service shut down operations in twenty nineteen and went through restructuring before the brand resurfaced years later under a different structure.
+
+ AMC, meanwhile, launched its own A-List program while owning both the auditorium and the concession stand: if a member shows up more often, the theater gets more chances to sell them snacks and drinks.
+
+ To put it back in terms of our printer analogy: MoviePass tried to subsidize the printer without owning the ink, while the theater chain keeps both under one roof.
+
+ Which brings us right back to our opening question: if popcorn has such strong margins, how could a chain this big lose hundreds of millions of dollars?
+
+ Because a movie theater's worst enemy is an empty seat.
+
+ Running a multiplex comes with heavy fixed costs—rent, air conditioning, projection systems, lighting, and staff—whether the auditorium is packed on a Saturday night or nearly empty on a Tuesday afternoon. And an empty seat generates zero ticket revenue and buys nothing at the concession stand.
+
+ That's why theaters run discount Tuesdays, cheap matinees, and seasonal family promotions: filling a seat that would otherwise sit empty, in hopes of driving foot traffic and concession sales, beats leaving it vacant.
+
+ In twenty twenty, pandemic shutdowns hit the industry hard by freezing both box office and concession revenue while fixed expenses kept piling up. AMC had to raise billions in new capital and debt to survive, while Cineworld—the parent company of Regal—eventually filed for bankruptcy protection in twenty twenty-two.
+
+ Exclusivity windows also shifted. Following deals like the twenty twenty agreement between Universal and AMC that shortened the theatrical window to seventeen days in certain cases—and with shorter windows becoming far more common across the industry—audiences increasingly weigh going to the theater against simply waiting to watch at home.
+
+ Every person who decides to wait is one more empty seat, and one more missed sale at the concession stand.
+
+ At the end of the day, the movie theater business revolves around getting people into those seats consistently and making the entire experience—concessions and extras included—profitable.
+
+ For anyone walking into a theater, knowing how the model works changes your perspective. If you go on a discount day just to watch the movie and skip the snacks, the theater makes very little off your visit; if you buy combos at the counter or upgrade to premium formats, you're paying for the overall experience and the convenience of having it all in one place. Subscriptions work the same way—it's a bet between how often you go and how much you spend once you're there.
+
+ Going back to that Friday night with your friend: you paid for your ticket, a big chunk went to the studio, the concession stand carried the highest margin of your purchase, and the theater is constantly competing against empty seats and the option of staying home.
+
+ Ultimately, the movie is the hook that gets you in the chair, while the popcorn and the full experience are what keep the business running.
+
+ If you enjoy breaking down how everyday businesses actually make money, subscribe for more videos like this. And tell me in the comments: what's the most you've ever spent on a single trip to the movies?

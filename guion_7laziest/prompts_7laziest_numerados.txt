@@ -1,0 +1,543 @@
+ESTILO: Retro mid-century American illustration, 1950s–60s advertising poster look, bold clean outlines, flat warm colors with subtle halftone and paper grain texture, sunny optimistic lighting, simple readable shapes, expressive characters, 16:9 widescreen, high detail. Absolutely no text, no letters, no numbers, no words, no logos, no brand names, no readable signs or labels anywhere in the image. Blank signs, blank billboards, blank screens, no writing on any surface.
+PERSONAJE: la imagen 1 es la ficha de DAVID (el narrador del canal); súbela como referencia en Flow cada vez que aparezca.
+ANIMACIÓN: las imágenes 2 a 41 se animan en Flow (usa la imagen como primer cuadro, clip de 8 s). Cada una trae debajo su prompt de animación.
+
+1. Character reference sheet of DAVID, the narrator, an elderly man aged about 70 with neatly combed white-gray hair, warm expressive face, kind eyes, navy blue suit, white shirt and red tie: front view, side view and three-quarter view, standing, plain light background.
+
+2. A man sleeping peacefully in a cozy bed at night while glowing paper dollar bills float above him like a dream cloud, moonlight through the window.
+ANIMACIÓN: The dollar bills drift and swirl above the sleeping man, then slowly fade away into the air one by one as the dream cloud disappears. No speech, no music, no on-screen text.
+
+3. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, warm expressive face, navy blue suit, white shirt and red tie, standing in a retro wood-paneled office with arms crossed, raising one eyebrow with a skeptical smile.
+ANIMACIÓN: David slowly shakes his head with a knowing smile and uncrosses his arms, slight push-in. No speech, no music, no on-screen text.
+
+4. An empty hammock between two palm trees with a laptop left on it, the laptop screen dark, small storm clouds gathering over a business building in the background.
+ANIMACIÓN: The hammock sways in the wind, clouds roll over the building, light dims slightly. No speech, no music, no on-screen text.
+
+5. A sparkling blue backyard swimming pool behind a suburban house on a sunny day, lounge chairs and a striped umbrella, no people yet.
+ANIMACIÓN: Light ripples across the pool water, the umbrella flutters in the breeze, slow push-in. No speech, no music, no on-screen text.
+
+6. A quiet piece of rural land at golden hour with a single tent, a small campfire and rolling hills behind it.
+ANIMACIÓN: The campfire flickers, the tent fabric moves in the wind, the sun slowly lowers behind the hills. No speech, no music, no on-screen text.
+
+7. A laptop on a kitchen table at night showing a blank glowing screen, a small paper document icon floating out of it and turning into shiny coins.
+ANIMACIÓN: Paper sheets float out of the screen and transform into coins that drop into a small jar beside the laptop. No speech, no music, no on-screen text.
+
+8. A large blank billboard on tall poles beside a two-lane American highway, classic cars passing under a big blue sky.
+ANIMACIÓN: Cars drive past under the billboard, clouds drift across the sky, slow lateral pan. No speech, no music, no on-screen text.
+
+9. A man hooking a small open utility trailer to the back of his pickup truck in a driveway on a bright Saturday morning, suburban street behind.
+ANIMACIÓN: The man lowers the trailer coupler onto the hitch ball, gives a thumbs-up and walks toward the truck door. No speech, no music, no on-screen text.
+
+10. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, warm expressive face, navy blue suit, white shirt and red tie, at a retro desk fanning out seven colorful blank folders like a hand of cards, friendly smile.
+ANIMACIÓN: David spreads the seven folders out one by one across the desk and looks up at the viewer. No speech, no music, no on-screen text.
+
+11. A big round retro gauge dial with a red needle and colored zones from blue to bright yellow, no numbers, mounted on a polished wooden panel.
+ANIMACIÓN: The needle swings from one side to the other and settles in the middle, the panel lights glow. No speech, no music, no on-screen text.
+
+12. A retro calculator, a stopwatch and a neat stack of coins arranged on a desk under a warm lamp.
+ANIMACIÓN: The stopwatch hand ticks around, coins stack themselves one by one, slow push-in. No speech, no music, no on-screen text.
+
+13. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, holding a large kitchen sieve while many tiny toy-like buildings and shops fall through it and only a few stay on top.
+ANIMACIÓN: David shakes the sieve gently, most tiny buildings fall through and a handful remain, he nods. No speech, no music, no on-screen text.
+
+14. A person relaxing in an armchair reading while small friendly retro robots handle chores around a tidy home office.
+ANIMACIÓN: The robots move boxes and water a plant while the person turns a page calmly. No speech, no music, no on-screen text.
+
+15. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, warm expressive face, navy blue suit, white shirt and red tie, raising one finger in a calm "one important thing" gesture, soft neutral background.
+ANIMACIÓN: David raises his finger and gives a small serious nod, gentle push-in. No speech, no music, no on-screen text.
+
+16. A balance scale holding three symbols: a flexed arm for effort, a toolbox for skills and a crowd of tiny competing shops for competition.
+ANIMACIÓN: The scale tips back and forth and slowly finds balance. No speech, no music, no on-screen text.
+
+17. A retro American highway with an exit ramp and a big blank green road sign, a car taking the first exit at sunrise.
+ANIMACIÓN: The car drives onto the exit ramp, the camera follows it as the sun rises. No speech, no music, no on-screen text.
+
+18. A young woman sitting bored in a gray office cubicle at an insurance company, stacks of paperwork, staring at a clock.
+ANIMACIÓN: The woman sighs and rests her chin on her hand, the clock hand moves slowly. No speech, no music, no on-screen text.
+
+19. The same young woman at home at night writing on a laptop at her kitchen table, a cup of tea, an empty audience of chairs drawn as a symbolic thought bubble above her.
+ANIMACIÓN: She types, looks up at the empty chairs in the thought bubble and shrugs. No speech, no music, no on-screen text.
+
+20. The young woman frustrated in front of a laptop showing a blank flat line graph, crumpled papers around her.
+ANIMACIÓN: She rubs her forehead, then closes the laptop halfway. No speech, no music, no on-screen text.
+
+21. The young woman with a bright idea, a lightbulb above her head, designing a colorful spreadsheet grid with no numbers on her laptop.
+ANIMACIÓN: The lightbulb turns on, she smiles and starts typing quickly, colored cells fill in on the screen. No speech, no music, no on-screen text.
+
+22. A laptop screen showing a blank online shop page with little glowing notification bubbles and coins popping out around it.
+ANIMACIÓN: Notification bubbles pop up one after another and coins bounce out of the screen. No speech, no music, no on-screen text.
+
+23. One single paper document on a desk multiplying into a huge fan of identical copies flying into the air.
+ANIMACIÓN: The document copies itself again and again, the copies fly upward like a flock of birds. No speech, no music, no on-screen text.
+
+24. The young woman celebrating at her kitchen table with her arms raised, colorful confetti falling, laptop open.
+ANIMACIÓN: Confetti falls as she throws her arms up and laughs. No speech, no music, no on-screen text.
+
+25. Floating glowing paper templates, planners and checklists drifting in a soft pastel space, all blank.
+ANIMACIÓN: The papers slowly rotate and drift past the camera. No speech, no music, no on-screen text.
+
+26. An empty warehouse with bare shelves and no boxes, a cat sleeping in a sunbeam on the floor.
+ANIMACIÓN: The cat stretches and yawns, dust floats in the sunbeam, slow pan across empty shelves. No speech, no music, no on-screen text.
+
+27. A suburban house at three in the morning under a full moon, one bedroom window dark, a phone on the nightstand glowing softly.
+ANIMACIÓN: The phone lights up briefly with a soft glow while the house stays asleep, stars twinkle. No speech, no music, no on-screen text.
+
+28. A hand cutting a small slice out of a large golden coin shaped like a pie, the rest of the coin left on the plate.
+ANIMACIÓN: The hand slides the small slice away, the big remaining piece shines. No speech, no music, no on-screen text.
+
+29. Two cheerful retro market booths side by side with blank signs, each displaying paper templates and planners.
+ANIMACIÓN: Awnings flutter, a few shoppers stroll between the booths. No speech, no music, no on-screen text.
+
+30. A huge crowded marketplace of hundreds of identical small stalls, most of them empty of customers, one sad seller in front.
+ANIMACIÓN: Camera rises over the endless identical stalls, the sad seller looks around. No speech, no music, no on-screen text.
+
+31. A retro robot standing at a copy machine spitting out stacks of identical blank templates.
+ANIMACIÓN: The robot presses a button and identical papers shoot out faster and faster. No speech, no music, no on-screen text.
+
+32. The young woman studying a giant blank search bar through a large magnifying glass, taking notes.
+ANIMACIÓN: She moves the magnifying glass along the search bar and writes in a notebook. No speech, no music, no on-screen text.
+
+33. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, pushing a heavy boulder up a hill on the left side, and on the right side the same David relaxing in a lawn chair at the top of the hill, split composition.
+ANIMACIÓN: Left side, David pushes the boulder with effort; right side, David leans back in the lawn chair and sips lemonade. No speech, no music, no on-screen text.
+
+34. A small home studio at night, a person working late at a desk with sketches, coffee cups and a lamp.
+ANIMACIÓN: The person erases and redraws, the lamp light flickers, clock hands spin quickly. No speech, no music, no on-screen text.
+
+35. A blank price tag, a calculator and a small pile of coins on a desk, warm light.
+ANIMACIÓN: Coins slide into neat piles next to the calculator. No speech, no music, no on-screen text.
+
+36. Three small vignettes in one image: a wedding budget binder with rings, a small shop owner with an inventory clipboard, and a weekly meal plan stuck on a fridge, all blank pages.
+ANIMACIÓN: Gentle zoom across the three vignettes from left to right. No speech, no music, no on-screen text.
+
+37. A wall calendar with blank pages, old pages peeling away and a fresh bright page appearing.
+ANIMACIÓN: The old pages peel off and fly away, a fresh page settles in place. No speech, no music, no on-screen text.
+
+38. A small house built on top of one single thin pillar, wobbling in the wind over a valley.
+ANIMACIÓN: The pillar sways and the house wobbles nervously. No speech, no music, no on-screen text.
+
+39. Paper envelopes flying across the sky like birds toward a cozy little house with a mailbox.
+ANIMACIÓN: The envelopes swoop down and land in the mailbox one by one. No speech, no music, no on-screen text.
+
+40. The retro gauge dial with a red needle, the needle pointing high into the bright yellow zone, no numbers.
+ANIMACIÓN: The needle climbs from low to high and stops near the top with a small bounce. No speech, no music, no on-screen text.
+
+41. A suburban garage door slowly opening to reveal a garage packed with dusty cardboard boxes and an old bicycle.
+ANIMACIÓN: The garage door rolls up, sunlight spills onto the boxes, dust floats. No speech, no music, no on-screen text.
+
+42. A suburban street from above with many houses whose garages are full of boxes, empty driveways in front of them.
+
+43. An unused backyard shed half full of junk with its door open on a sunny afternoon.
+
+44. A family packing furniture into boxes during a move, looking around for somewhere to store them.
+
+45. A man standing next to his boat on a trailer in front of a small house, with nowhere to park it.
+
+46. A person parking a car in a neighbor's empty driveway near a busy downtown office building.
+
+47. Two neighbors shaking hands over a fence, one pointing toward an empty garage, friendly mood.
+
+48. A smartphone with a blank screen showing a map with small house pins, a hand tapping one pin.
+
+49. A wide driveway in a big city next to a sports stadium with crowds walking by.
+
+50. A vacant gravel lot at the edge of town with several RVs, boats and trailers parked neatly in rows.
+
+51. A woman tidying a corner of her backyard where a small camper trailer is parked, calm and content.
+
+52. A suburban HOA board meeting with neighbors around a table frowning at a blank rulebook.
+
+53. A homeowner handing a key to a renter in front of an open garage, a padlock and an insurance folder on a table.
+
+54. Stacked closed cardboard boxes with a big question mark floating above them.
+
+55. A small piggy bank sitting on the hood of a car next to a stack of utility bills being paid off.
+
+56. A suburban street where a big RV is parked illegally in front of a house and a neighbor points at it with disapproval.
+
+57. A man scratching his head inside his own crowded garage, his car parked outside because there is no room.
+
+58. The retro gauge dial with the needle at the very top of the bright yellow zone, no numbers.
+
+59. A luxury backyard swimming pool at a modern house in Oregon with tall evergreen trees around it, empty, summer afternoon.
+
+60. A father in his fifties looking at the empty pool from the patio while his grown-up kids leave with suitcases.
+
+61. A family with small children arriving at a stranger's backyard pool gate with towels and floaties, excited.
+
+62. Kids splashing and playing in a private backyard pool while parents relax on lounge chairs.
+
+63. An older man skimming leaves from his pool with a long net, maintenance supplies beside him.
+
+64. A backyard with a tennis court and a fire pit set up for an evening gathering, string lights.
+
+65. A photographer and a model doing a photo shoot in a bright stylish living room with big windows.
+
+66. A small video crew filming in a modern kitchen of a private home, lights and a camera on a tripod.
+
+67. A small business meeting happening on a sunny garden patio with a long table and laptops.
+
+68. A homeowner cleaning a pool deck and arranging lounge chairs after guests leave.
+
+69. A neighbor peeking over a fence annoyed by noise from a backyard party.
+
+70. An insurance agent at a desk explaining a blank policy document to a homeowner.
+
+71. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing in a suburban backyard pointing at an empty pool, a garage and a shed, with a thoughtful smile.
+
+72. A house drawn with dotted outlines over its pool, garage and yard, each area glowing as if it could earn money.
+
+73. A calendar of summer weeks with small sun icons and pool rings, coins collecting at the bottom.
+
+74. A beautiful loft with exposed brick walls and big windows set up for a brand photo shoot.
+
+75. A podcast recording setup in a stylish living room with two microphones and cozy lamps.
+
+76. The retro gauge dial with the needle exactly in the middle, no numbers.
+
+77. A classic American gas station on a sunny day with a coin-operated air pump machine and a car vacuum machine at the edge of the lot.
+
+78. A driver kneeling by a car tire using the air hose of a self-service air machine.
+
+79. A person vacuuming the inside of a car with a large self-service vacuum hose at a gas station.
+
+80. Two hands shaking over a coin collection box, one hand belonging to a gas station owner in an apron.
+
+81. A money bag being split into two equal halves on a counter.
+
+82. A brand new air and vacuum combination machine on a delivery pallet, shiny and wrapped.
+
+83. A row of different air and vacuum machines in a showroom, small and large models.
+
+84. A quiet rural gas station at dusk with no cars and a lonely air machine.
+
+85. A friendly attendant pointing a customer to a free air hose at a California gas station with palm trees.
+
+86. A broken air machine with a spray-painted side and a jammed coin slot, a repair technician with tools.
+
+87. A small service van driving a route between several gas stations on a map-like road.
+
+88. A modern air machine with a card reader glowing and a small wireless signal symbol above it.
+
+89. A customer leaving a gas station convenience store with snacks after using the air machine.
+
+90. A businessperson in a meeting with a gas station chain manager who shakes his head politely.
+
+91. Several air and vacuum machines at busy gas stations shown on a big map with glowing pins.
+
+92. The retro gauge dial with the needle in the upper-middle area, no numbers.
+
+93. A large rural property with rolling hills, oak trees and a dirt road leading to a meadow, golden hour.
+
+94. A family pitching a tent in a private meadow on a ranch, a pickup truck parked nearby.
+
+95. An RV parked under big trees on a farm property with a small campfire ring.
+
+96. A small rustic cabin in the woods with smoke rising from the chimney.
+
+97. A rancher in a cowboy hat greeting campers at the gate of his land.
+
+98. A rural property owner paying property tax bills at a kitchen table, relieved.
+
+99. A county office counter with a clerk handing a blank permit form to a landowner.
+
+100. A portable toilet, a water tank and trash bins set up neatly at the edge of a campsite.
+
+101. An annoyed rural neighbor watching unfamiliar cars drive down a dirt road.
+
+102. Three campsites spread across a field, each with a tent and a picnic table.
+
+103. Campers lying on blankets looking at a sky full of stars with no city lights.
+
+104. Farm animals like goats and chickens walking near a camping area while campers watch and smile.
+
+105. A frosty winter field with an empty campsite covered in snow.
+
+106. A tall blank billboard beside a highway in Arkansas surrounded by green hills.
+
+107. A middle-aged man in casual clothes looking up proudly at a row of blank billboards along a road.
+
+108. A billboard installation crew using a crane to lift a giant blank billboard panel.
+
+109. A huge digital billboard glowing at night with a blank bright screen over a city road.
+
+110. A landowner and a billboard owner signing a blank ground lease on the hood of a car.
+
+111. A small-town main street with a modest blank billboard at the edge of town.
+
+112. A busy interstate interchange with several blank billboards and heavy traffic.
+
+113. A government building in 1965 style with officials holding blank documents, retro look.
+
+114. A city official stamping a "denied" gesture with a blank stamp on a blank application.
+
+115. A salesperson walking into local shops with a portfolio, trying to sell billboard space.
+
+116. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing in front of a stack of gold bars and blueprints with a billboard in the background, explaining with open hands.
+
+117. An old billboard by a busy road with a "for sale" gesture shown by a blank sign hanging on it and a buyer shaking hands with the seller.
+
+118. A piggy bank slowly filling over many calendar pages, symbolizing a long payback time.
+
+119. The retro gauge dial with the needle high in the yellow zone, no numbers.
+
+120. A neat row of small open utility trailers parked in a gravel yard, sunny morning.
+
+121. A family loading boxes and a couch into a rented utility trailer during a move.
+
+122. A landscaper loading bags of soil into a utility trailer.
+
+123. A contractor hauling lumber and building materials on a trailer on a weekend.
+
+124. A young business owner standing proudly next to three brand new utility trailers.
+
+125. A man standing in his backyard next to a single small trailer, a modest beginning.
+
+126. A smartphone with a blank screen showing a calendar and a trailer icon, a hand tapping to book.
+
+127. A returned trailer with a flat tire and a dent, the owner inspecting it with concern.
+
+128. A trailer owner checking a renter's ID and taking a deposit at the gate.
+
+129. Close-up of a heavy hitch lock and a small hidden GPS tracker on a trailer frame.
+
+130. An owner testing the trailer lights and brakes in a driveway with a flashlight.
+
+131. A trailer parked in a visible spot by a busy road with a simple blank sign and a code panel.
+
+132. A large fleet of different trailers in a big lot: car haulers, enclosed trailers and utility trailers.
+
+133. The retro gauge dial with the needle slightly above the middle, no numbers.
+
+134. A giant revenue number shape made of coins with a big chunk being taken away by small figures labeled only by icons: a wrench, a shield, a tax building and a storm cloud.
+
+135. A person about to start a business tripping over a hidden rulebook on the ground.
+
+136. A business sitting on top of a single smartphone that is cracking.
+
+137. A person running excitedly toward a huge expensive building while another person calmly builds a small stand first.
+
+138. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing next to a big blank ranking board with seven colorful slots, pointing at the top.
+
+139. Seven small illustrated icons in a row on a shelf: a garage, a laptop with files, a billboard, an air machine, a tent, a trailer and a pool.
+
+140. A balance scale with a bag of money on one side and an hourglass on the other, perfectly balanced.
+
+141. A person standing at a crossroads with three signposts showing a money bag, a clock and a house, all without words.
+
+142. A collage of the seven businesses working by themselves at once: a file downloading, a garage rented, a pool with guests, an air machine, a campsite, a billboard and a trailer on the road.
+
+143. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, using a long wooden lever to lift a heavy block easily, with a confident smile.
+
+144. A slow-growing tree made of coins in a quiet garden, a gardener calmly watering it.
+
+145. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, sitting in a comfortable armchair in a cozy retro living room, waving goodbye warmly to the viewer.
+
+146. A cozy home office desk with a laptop showing a blank colorful spreadsheet, a coffee mug and a small plant, morning light.
+
+147. A tablet on a desk displaying a blank digital planner with colorful tabs, a stylus beside it.
+
+148. A woman printing a downloaded planner page at home and placing it in a binder, smiling.
+
+149. A shopping cart icon-shaped basket filled with tiny glowing paper files instead of groceries.
+
+150. A small online seller looking at a laptop with a small dip in a blank chart, worried, rain on the window.
+
+151. A neat shelf of binders and planners next to a laptop, representing a growing product catalog.
+
+152. A two-car suburban garage with one side full of boxes and the other side empty, garage door open.
+
+153. A homeowner sweeping and clearing out a garage, making space, sunny afternoon.
+
+154. A young couple unloading moving boxes into a stranger's clean garage, the homeowner helping.
+
+155. A boat on a trailer parked neatly inside a large barn-style storage shed.
+
+156. An RV parked beside a house in a long rural driveway, the owner handing over a key.
+
+157. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing inside a tidy garage with his hand on a stack of boxes, explaining with a calm smile.
+
+158. A homeowner taking photos of an empty garage with a smartphone to list it online.
+
+159. A monthly calendar on a fridge with small coins stuck on each month, a simple passive income symbol.
+
+160. A city street with no parking spaces and drivers circling, a single free driveway glowing between houses.
+
+161. A college campus street with students carrying bags and a row of houses renting parking spaces.
+
+162. A lake with boats in the background and a farmhouse with a big barn renting storage space.
+
+163. A man reading a blank storage rules booklet carefully at a kitchen table with a cup of coffee.
+
+164. A security camera and a keypad lock on a garage side door, modern but retro styled.
+
+165. A happy renter loading his classic car into a rented garage space.
+
+166. A satisfied homeowner relaxing on a porch while a renter drives a car out of the driveway.
+
+167. A pool with crystal blue water surrounded by tall evergreen trees in the Pacific Northwest, summer sun.
+
+168. A construction crew building a luxury pool in a backyard, retro 1960s style.
+
+169. A smartphone with a blank screen showing a pool icon and a calendar, a hand booking a time slot.
+
+170. A family greeted at a backyard gate by a friendly older homeowner holding pool towels.
+
+171. A birthday party for kids at a rented backyard pool with balloons and a cake.
+
+172. Friends playing pickleball on a private backyard court on a sunny day.
+
+173. A cozy backyard with a fire pit and string lights rented for an evening gathering of adults.
+
+174. A homeowner restocking pool chemicals and cleaning supplies in a garage.
+
+175. A homeowner hosing down a patio and arranging chairs before the next guests arrive.
+
+176. A thermometer showing a very hot summer day next to a cool blue pool.
+
+177. A neighbor and a homeowner talking calmly over a fence, the homeowner apologizing about noise.
+
+178. A big photo studio light, reflectors and a camera inside a sunny living room.
+
+179. A fashion photographer shooting in a garden full of flowers at a private home.
+
+180. A small film crew loading equipment out of a house after a shoot, thanking the homeowner.
+
+181. A couple enjoying a quiet private pool afternoon with drinks on floating loungers.
+
+182. A homeowner checking a booking calendar on a laptop with a pool visible through the window.
+
+183. A close-up of a coin slot and card reader on a retro-styled air machine.
+
+184. A car with a low tire pulling into a gas station toward the air machine.
+
+185. A family cleaning crumbs from a car interior with a gas station vacuum, kids laughing.
+
+186. A technician installing a new air machine and bolting it to the concrete at a gas station.
+
+187. A gas station owner smiling while counting his half of the coins in a small office.
+
+188. An electrical outlet box behind an air machine with a cable running into the gas station wall.
+
+189. A shiny combination air and vacuum machine in a specialty store with a blank price tag.
+
+190. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing next to an air machine at a gas station, pointing at it with a curious look.
+
+191. A group of car wash owners talking around a table in a casual meeting, sharing stories.
+
+192. A collection route map with several gas station pins and a small van driving between them.
+
+193. A vandalized vacuum machine with a broken hose and a frustrated repair worker.
+
+194. A rainy night at a gas station with an air machine standing alone under the canopy lights.
+
+195. A phone alert glowing as a machine reports a fault, the owner looking at it in his kitchen.
+
+196. A busy suburban gas station on a Saturday with cars lined up at the air machine.
+
+197. A happy operator standing between three air and vacuum machines at a large busy station.
+
+198. A wide valley at sunset with a winding river and scattered campsites on private land.
+
+199. A rural farmhouse with a sign-free gate and a dirt path leading to a camping meadow.
+
+200. A young couple setting up a tent on a ranch next to a pond, dog playing nearby.
+
+201. A family roasting marshmallows at a campfire on a farm at night.
+
+202. A landowner mowing a flat camping area with a small tractor.
+
+203. A wooden outhouse and a water spigot on a rural campsite.
+
+204. A ranch owner reading a laptop with a blank booking calendar on his porch.
+
+205. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing in a rural meadow next to a tent, gesturing toward the hills with a warm smile.
+
+206. A dirt access road being graded so RVs can drive in, dust in the sunlight.
+
+207. Campers leaving a site and the host picking up trash bags afterward.
+
+208. A cow pasture with campers' tents on the far side of a wooden fence.
+
+209. A peaceful riverside campsite with a hammock between two trees.
+
+210. A herd of goats curiously approaching a tent while campers laugh.
+
+211. A view of the Milky Way over a single tent on a dark rural hill.
+
+212. A farm in autumn with a few campers and colorful leaves.
+
+213. Close-up of a billboard structure's steel legs and catwalk against the sky.
+
+214. A billboard maintenance worker on the catwalk changing a blank vinyl panel.
+
+215. A local business owner happily looking up at a blank billboard with her ad space.
+
+216. A car dealership owner signing a blank advertising contract in an office.
+
+217. A billboard on a hill at sunrise visible from a long straight highway.
+
+218. A billboard at night lit by spotlights on a quiet country road.
+
+219. A digital billboard in a downtown square with crowds and taxis, glowing blank screen.
+
+220. A landowner farmer leaning on a fence near a billboard on his field, receiving a check.
+
+221. A zoning office with stacks of blank permit files and a long line of people.
+
+222. A highway in the 1960s with many crowded billboards along the side, retro scene.
+
+223. The same highway today with only a few billboards, landscape cleaner.
+
+224. A man with a briefcase walking from shop to shop on a small-town main street.
+
+225. A billboard owner reviewing a blank map of highway locations with pins at a desk.
+
+226. Thirty small billboard icons arranged on a big map of a region, glowing.
+
+227. A man relaxing in a lawn chair at sunset with a billboard in the distance behind him.
+
+228. A brand new utility trailer gleaming on a dealer lot.
+
+229. A man hitching a trailer to an SUV at dawn while his family loads the car.
+
+230. A couple driving away from a furniture store with a couch strapped on a small trailer.
+
+231. A pickup truck towing a trailer full of tree branches and yard waste.
+
+232. An enclosed moving trailer being loaded with boxes by a young family.
+
+233. A car hauler trailer carrying a classic car on a highway.
+
+234. A trailer owner washing a trailer in a driveway between rentals.
+
+235. A trailer with a flat tire on the side of the road, the renter calling on the phone.
+
+236. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing next to a small utility trailer, resting one hand on it and explaining calmly.
+
+237. A DMV-style counter with a clerk handing over a blank license plate for a trailer.
+
+238. A trailer owner replacing a tire with a jack in a gravel lot.
+
+239. A row of trailers parked by a busy road on a Saturday with several people inquiring.
+
+240. A trailer owner smiling at a small office with a wall of hooks and trailer keys.
+
+241. A person looking at a big pile of coins while small figures carry pieces away: a mechanic, an insurance agent and a tax collector, all without words.
+
+242. A fine envelope being delivered by a mail carrier to a shocked homeowner, blank paper.
+
+243. Several app icons on a phone shaking like an earthquake, a business owner holding the phone nervously.
+
+244. A small lemonade stand growing step by step into a bigger shop across a sequence of panels.
+
+245. A long ranking podium with seven steps and small icons of each business on the steps.
+
+246. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, holding a bag of money in one hand and an hourglass in the other, comparing them with a thoughtful expression.
+
+247. A house with a garage, pool and backyard glowing warmly at dusk, symbolizing unused things that can work for you.
+
+248. DAVID, an elderly man aged about 70 with neatly combed white-gray hair, navy blue suit, white shirt and red tie, standing in front of a large screen showing a blank video thumbnail, pointing at it with a friendly smile.
+
+249. A big red retro subscribe-style button shape with no text, glowing, a hand about to press it.
+
+250. A sunset over a quiet American road with a billboard, a trailer and a gas station in the distance, peaceful ending scene.

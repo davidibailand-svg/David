@@ -1,0 +1,48 @@
+FUENTES — 8 máquinas que trabajan mientras duermes
+
+1. Juegos infantiles de monedas
+- Kiddie Rides USA, FAQ (impulso en centros comerciales, precio sugerido ~$0.50; costo de operación bajo — afirmación del proveedor): https://www.kiddieridesusa.com/faq/
+- Los Angeles Business Journal (1998, HQ Entertainment: ~50 centros comerciales, renta ~$500/mes, centros se quedan 30–35 %): https://labusinessjournal.com/?p=26356 — dato antiguo, presentado como tal.
+
+2. Prensa de centavos
+- Mental Floss, historia de las máquinas: https://www.mentalfloss.com/article/92883/penny-pinching-history-coin-elongation-machines
+- Wikipedia, Elongated coin (origen 1893, Chicago): https://en.wikipedia.org/wiki/Elongated_coin
+- NGC citado en resultados (6 máquinas, 5¢ + la moneda).
+- U.S. Mint, último centavo para circulación (12 nov 2025; ~300 mil millones en circulación; sigue siendo moneda legal): https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin
+- PBS/AP: https://www.pbs.org/newshour/nation/u-s-mint-in-philadelphia-to-press-final-penny-as-the-1-cent-coin-gets-canceled
+- WAVY, efecto en las monedas alargadas: https://www.wavy.com/news/national/will-the-death-of-the-penny-kill-the-beloved-elongated-souvenir/amp/
+
+3. Sillones de masaje
+- The World of Chinese (modelos: operación directa vs. reparto de ganancias): https://www.theworldofchinese.com/2025/05/vending-massage-chairs-invading-chinas-public-spaces/
+- Airport Suppliers / Innovative Vending Solutions (5,500+ sillones, 500+ centros comerciales, 29 aeropuertos, 100+ paradas): https://www.airport-suppliers.com/supplier/innovative-vending-solutions
+- Listados de Alibaba (precios de mayorista ~$500–$3,499) — orientativos.
+
+4. Estaciones de baterías en renta
+- Brick, FAQ y franquicia (operador 70–85 %; ~80 % de lugares sin comisión; 10–15 % en lugares premium): https://articles.brick.tech/faq/ · https://www.brick.tech/partnership
+- Vending Times (redes de kioscos de baterías): https://www.vendingtimes.com/news/voltage-nexus-launches-portable-battery-rental-kiosk-network/
+- Nota: el guion dice "entre 10 y 20 %" combinando Brick (10–15 %) y Rabbit (20 %).
+
+5. Casilleros inteligentes
+- Disney World, Locker Rentals: https://disneyworld.disney.go.com/guest-services/locker-rentals/
+- Orlando Informer (Volcano Bay $14–$25): https://orlandoinformer.com/universal/rental-ride-lockers
+- Water World Colorado ($13 / $22): https://waterworldcolorado.com/plan/visit-upgrades/locker-rental
+
+6. Máquinas de garra
+- CandyMachines, regulación: https://www.candymachines.com/claw-machine-regulations/
+- Maine, reglas (placas preconfiguradas, inspección de la Policía Estatal): https://regulations.justia.com/states/maine/16/222/chapter-8/
+- Washington WAC 230-13-045: https://regulations.justia.com/states/washington/title-230/chapter-230-13/section-230-13-045/
+- Deseret News / AP (mayoría de estados: juego de azar exento si cumple reglas): https://www.deseret.com/entertainment/2024/09/04/claw-machines-a-game-of-skill-or-gambling
+
+7. Estación de lavado para perros
+- Professional Carwashing & Detailing (costo por ciclo < $2, venta $10+): https://www.carwash.com/pushing-pet-wash-profits/
+- Beancount (costo variable ~$3.50 vs. precio $18–20): https://beancount.io/blog/2026/07/19/self-serve-dog-wash-station-bookkeeping-guide.md
+- All Paws Pet Wash ($7,000–$60,000; ~60 pies cuadrados): https://allpawspetwash.com/?p=2086
+- Petco ($20): https://www.petco.com/s/dog-wash · Hollywood Feed ($15.99): https://help.hollywoodfeed.com/hc/en-us/articles/36661335908759-How-much-does-the-Self-Serve-Dog-Wash-cost
+
+8. Máquina de agua purificada
+- AMPAC (vended RO $0.25–$0.50/gal vs. embotellada $1–$2+): https://www.ampac1.com/products/water-store-equipment/water-vending-machines
+- Financial Models Lab (costos de arranque, rangos): https://financialmodelslab.com/blogs/business-insights/water-refill-station
+- US Water Systems (desperdicio 4–5 gal por galón filtrado; costo por galón): https://uswatersystems.com/blogs/blog/stop-buying-ro-water-from-the-grocery-store-i-did-the-math-and-its-not-the-deal-you-think
+- WWD Magazine, water vending: https://www.wwdmag.com/water-vending
+
+Notas: la mayoría de las cifras de costo vienen de fabricantes o vendedores; el guion las presenta como rangos y con su origen. No hay promesas de ingresos.

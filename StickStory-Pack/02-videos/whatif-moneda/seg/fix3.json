@@ -1,0 +1,407 @@
+[
+ {
+  "word": "Panama",
+  "start": 0.22,
+  "end": 0.67
+ },
+ {
+  "word": "has",
+  "start": 0.67,
+  "end": 0.91
+ },
+ {
+  "word": "used",
+  "start": 0.91,
+  "end": 1.16
+ },
+ {
+  "word": "the",
+  "start": 1.16,
+  "end": 1.25
+ },
+ {
+  "word": "U.S",
+  "start": 1.25,
+  "end": 1.58
+ },
+ {
+  "word": "dollar",
+  "start": 1.58,
+  "end": 1.9
+ },
+ {
+  "word": "since",
+  "start": 1.9,
+  "end": 2.17
+ },
+ {
+  "word": "1904",
+  "start": 2.17,
+  "end": 3.24
+ },
+ {
+  "word": "Ecuador",
+  "start": 3.97,
+  "end": 4.39
+ },
+ {
+  "word": "adopted",
+  "start": 4.39,
+  "end": 4.8
+ },
+ {
+  "word": "it",
+  "start": 4.8,
+  "end": 4.9
+ },
+ {
+  "word": "in",
+  "start": 4.9,
+  "end": 5.05
+ },
+ {
+  "word": "2000",
+  "start": 5.05,
+  "end": 5.76
+ },
+ {
+  "word": "in",
+  "start": 5.97,
+  "end": 6.08
+ },
+ {
+  "word": "the",
+  "start": 6.08,
+  "end": 6.15
+ },
+ {
+  "word": "middle",
+  "start": 6.15,
+  "end": 6.39
+ },
+ {
+  "word": "of",
+  "start": 6.39,
+  "end": 6.47
+ },
+ {
+  "word": "a",
+  "start": 6.47,
+  "end": 6.52
+ },
+ {
+  "word": "banking",
+  "start": 6.52,
+  "end": 6.89
+ },
+ {
+  "word": "crisis",
+  "start": 6.89,
+  "end": 7.46
+ },
+ {
+  "word": "after",
+  "start": 7.65,
+  "end": 7.91
+ },
+ {
+  "word": "two",
+  "start": 7.91,
+  "end": 8.12
+ },
+ {
+  "word": "decades",
+  "start": 8.12,
+  "end": 8.58
+ },
+ {
+  "word": "in",
+  "start": 8.58,
+  "end": 8.68
+ },
+ {
+  "word": "which",
+  "start": 8.68,
+  "end": 8.97
+ },
+ {
+  "word": "according",
+  "start": 9.23,
+  "end": 9.58
+ },
+ {
+  "word": "to",
+  "start": 9.58,
+  "end": 9.67
+ },
+ {
+  "word": "one",
+  "start": 9.67,
+  "end": 9.89
+ },
+ {
+  "word": "study",
+  "start": 9.89,
+  "end": 10.29
+ },
+ {
+  "word": "its",
+  "start": 10.57,
+  "end": 10.73
+ },
+ {
+  "word": "inflation",
+  "start": 10.73,
+  "end": 11.22
+ },
+ {
+  "word": "averaged",
+  "start": 11.22,
+  "end": 11.63
+ },
+ {
+  "word": "close",
+  "start": 11.63,
+  "end": 11.92
+ },
+ {
+  "word": "to",
+  "start": 11.92,
+  "end": 12.01
+ },
+ {
+  "word": "forty",
+  "start": 12.01,
+  "end": 12.33
+ },
+ {
+  "word": "percent",
+  "start": 12.33,
+  "end": 12.75
+ },
+ {
+  "word": "a",
+  "start": 12.75,
+  "end": 12.79
+ },
+ {
+  "word": "year",
+  "start": 12.79,
+  "end": 13.16
+ },
+ {
+  "word": "El",
+  "start": 13.82,
+  "end": 13.94
+ },
+ {
+  "word": "Salvador",
+  "start": 13.94,
+  "end": 14.51
+ },
+ {
+  "word": "followed",
+  "start": 14.51,
+  "end": 14.91
+ },
+ {
+  "word": "in",
+  "start": 14.91,
+  "end": 15.03
+ },
+ {
+  "word": "2001",
+  "start": 15.03,
+  "end": 16.13
+ },
+ {
+  "word": "With",
+  "start": 16.68,
+  "end": 16.84
+ },
+ {
+  "word": "the",
+  "start": 16.84,
+  "end": 16.92
+ },
+ {
+  "word": "dollar",
+  "start": 16.92,
+  "end": 17.44
+ },
+ {
+  "word": "Ecuador's",
+  "start": 17.63,
+  "end": 18.11
+ },
+ {
+  "word": "inflation",
+  "start": 18.11,
+  "end": 18.58
+ },
+ {
+  "word": "stabilized",
+  "start": 18.58,
+  "end": 19.37
+ },
+ {
+  "word": "and",
+  "start": 19.69,
+  "end": 19.81
+ },
+ {
+  "word": "people",
+  "start": 19.81,
+  "end": 20.05
+ },
+ {
+  "word": "started",
+  "start": 20.05,
+  "end": 20.37
+ },
+ {
+  "word": "trusting",
+  "start": 20.37,
+  "end": 20.77
+ },
+ {
+  "word": "their",
+  "start": 20.77,
+  "end": 20.88
+ },
+ {
+  "word": "money",
+  "start": 20.88,
+  "end": 21.14
+ },
+ {
+  "word": "again",
+  "start": 21.14,
+  "end": 21.58
+ },
+ {
+  "word": "But",
+  "start": 22.14,
+  "end": 22.28
+ },
+ {
+  "word": "the",
+  "start": 22.28,
+  "end": 22.39
+ },
+ {
+  "word": "interest",
+  "start": 22.39,
+  "end": 22.74
+ },
+ {
+  "word": "rate",
+  "start": 22.74,
+  "end": 22.93
+ },
+ {
+  "word": "decisions",
+  "start": 22.93,
+  "end": 23.49
+ },
+ {
+  "word": "that",
+  "start": 23.49,
+  "end": 23.61
+ },
+ {
+  "word": "affect",
+  "start": 23.61,
+  "end": 23.98
+ },
+ {
+  "word": "Ecuador",
+  "start": 23.98,
+  "end": 24.52
+ },
+ {
+  "word": "are",
+  "start": 24.52,
+  "end": 24.65
+ },
+ {
+  "word": "made",
+  "start": 24.65,
+  "end": 24.87
+ },
+ {
+  "word": "in",
+  "start": 24.87,
+  "end": 24.97
+ },
+ {
+  "word": "Washington",
+  "start": 24.97,
+  "end": 25.68
+ },
+ {
+  "word": "with",
+  "start": 25.68,
+  "end": 25.82
+ },
+ {
+  "word": "the",
+  "start": 25.82,
+  "end": 25.89
+ },
+ {
+  "word": "United",
+  "start": 25.89,
+  "end": 26.26
+ },
+ {
+  "word": "States",
+  "start": 26.26,
+  "end": 26.59
+ },
+ {
+  "word": "in",
+  "start": 26.59,
+  "end": 26.66
+ },
+ {
+  "word": "mind",
+  "start": 26.66,
+  "end": 27.08
+ },
+ {
+  "word": "They",
+  "start": 27.47,
+  "end": 27.58
+ },
+ {
+  "word": "gained",
+  "start": 27.58,
+  "end": 27.85
+ },
+ {
+  "word": "stability",
+  "start": 27.85,
+  "end": 28.49
+ },
+ {
+  "word": "in",
+  "start": 28.49,
+  "end": 28.6
+ },
+ {
+  "word": "exchange",
+  "start": 28.6,
+  "end": 29.08
+ },
+ {
+  "word": "for",
+  "start": 29.08,
+  "end": 29.2
+ },
+ {
+  "word": "control",
+  "start": 29.2,
+  "end": 29.74
+ }
+]
