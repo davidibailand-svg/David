@@ -108,3 +108,6 @@ Tres categorías que hacen perder la monetización:
 | Títulos | MEDIA | Registro de títulos; máximo 3 por fórmula en los últimos 10 |
 | Miniaturas | MEDIA | La composición cambia en cada video (David puede ser la marca fija); el texto complementa el título (14b) |
 Lectura: lo que más pesa es el GUION y la VARIACIÓN real del contenido; el título y la miniatura importan menos que lo que pasa dentro del video.
+
+## J. ROMPER PATRONES = REGLA PRINCIPAL (usuario, 2026-12-20)
+La defensa número uno contra la desmonetización: que YouTube no pueda detectar un patrón en el canal. No basta con variar el guion; también cambian la apertura, el estilo visual, las tarjetas, el ritmo, la estructura, las palabras, el cierre, la fórmula de título y la composición de la miniatura. Unos videos abren con imágenes, otros con clips animados, otros con footage real, otros con animación de Blender o stickman, y se van revolviendo. Registro y opciones: /home/user/stickstory/ideas/REGISTRO_PATRONES.md (leer antes de planear cada video).

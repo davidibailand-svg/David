@@ -86,3 +86,28 @@ Según el video (no verificado como documento oficial de Google), YouTube resume
 35. Prioriza la "ganancia de información": temas, ángulos o datos que casi no existan en video, aunque parezcan aburridos.
 36. Frecuencia humana: evita publicar en serie. Un canal nuevo (como el de historias) empieza lento.
 37. Marca fuera de YouTube: presencia en X, Instagram y una web, como una marca de medios.
+
+## I. Políticas de monetización de YouTube (captura del usuario, 2026-12-19)
+Tres categorías que hacen perder la monetización:
+1. **Contenido genérico o repetitivo**: parece hecho con plantilla o se siente igual al ver varios videos seguidos. → Ya cubierto por F, G, H y la regla 23: guion, estructura, título, miniatura y cierre distintos en cada video.
+2. **Contenido insatisfactorio o desagradable**: fórmulas emocionalmente manipuladoras, copiar formatos o historias hasta que los videos se sienten intercambiables, o buscar solo el shock para conseguir vistas. → Ganchos fuertes solo con sustancia (regla 24); el título y la miniatura deben cumplirse dentro del video; nada de cifras que el guion no respalda (ej. "$200/día" en ES); los virales se usan como inspiración de tema, nunca como copia de formato.
+3. **Personajes de IA en temas sensibles (FINANZAS incluidas)**: canales con personas generadas por IA que se presentan como un EXPERTO HUMANO dando CONSEJOS de salud, legales, finanzas o política. → ES EL RIESGO MÁS DIRECTO PARA ESTE CANAL (David = personaje IA + dinero/negocios). Reglas:
+   - 38. David NUNCA se presenta como humano ni como experto, asesor, contador o inversionista ("como experto en finanzas…", "en mis 30 años invirtiendo…"). Ya prohibido por la regla 25; ahora es obligatorio.
+   - 39. Tono de ANÁLISIS e INFORMACIÓN, nunca de CONSEJO: nada de "tienes que", "invierte en", "haz esto", "te recomiendo comprar". Aviso de "información, no consejo" al inicio y al final del guion y en la descripción.
+   - 40. Transparencia: en la descripción, una línea fija con redacción variable, por ejemplo: "David es un personaje animado creado con IA; el guion se basa en fuentes públicas citadas abajo". Al subir, marcar el contenido alterado o sintético cuando YouTube lo pida (voz y personaje realistas).
+   - 41. Cada dato con fuente en la descripción; los ejemplos propios se marcan como "estimaciones ilustrativas".
+   - 42. Evitar temas de finanzas de alto riesgo en formato de consejo: inversión en acciones o criptomonedas concretas, deudas o impuestos personales, "qué comprar". Si se tocan, solo como historia o análisis de casos, nunca como recomendación.
+
+### I-b. Prioridades contra el contenido genérico o repetitivo (captura del usuario, 2026-12-19)
+| Componente | Prioridad | Cómo lo aplicamos |
+|---|---|---|
+| Originalidad e investigación del guion | MUY ALTA | Casos reales con fuente, datos verificados, opiniones propias del narrador (regla 22), chequeo de frases repetidas con ngram.py contra guiones anteriores |
+| Variación en el contenido de los videos | MUY ALTA | Rotar los 7 formatos; nunca dos videos seguidos con la misma estructura; temas que no se pisan en fechas cercanas |
+| Edición y visuales relevantes | ALTA | Estilo visual propio por video (washi en Japón, retro en Laziest); cada imagen ilustra la frase que se dice; tarjetas de datos diseñadas para ese video |
+| Storytelling y estructura | ALTA | Apertura, capítulos, transiciones y cierre distintos en cada guion (reglas 20 y 26) |
+| Títulos | MEDIA | Registro de títulos; máximo 3 por fórmula en los últimos 10 |
+| Miniaturas | MEDIA | La composición cambia en cada video (David puede ser la marca fija); el texto complementa el título (14b) |
+Lectura: lo que más pesa es el GUION y la VARIACIÓN real del contenido; el título y la miniatura importan menos que lo que pasa dentro del video.
+
+## J. ROMPER PATRONES = REGLA PRINCIPAL (usuario, 2026-12-20)
+La defensa número uno contra la desmonetización: que YouTube no pueda detectar un patrón en el canal. No basta con variar el guion; también cambian la apertura, el estilo visual, las tarjetas, el ritmo, la estructura, las palabras, el cierre, la fórmula de título y la composición de la miniatura. Unos videos abren con imágenes, otros con clips animados, otros con footage real, otros con animación de Blender o stickman, y se van revolviendo. Registro y opciones: /home/user/stickstory/ideas/REGISTRO_PATRONES.md (leer antes de planear cada video).
