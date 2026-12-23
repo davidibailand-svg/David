@@ -1,6 +1,6 @@
 # FORMATOS DEL CANAL "David Explains Money"
 Rotación del mes 1: un video diario, formatos 1 → 7. Los títulos los elige el usuario.
-Reglas para todos: ERRORES_A_EVITAR.md · REGISTRO_NEGOCIOS_USADOS.md · regla 24 (título fuerte = método Tim Richard) · regla 25 (narrador IA: nada de experiencias en primera persona) · tono informativo, sin promesas de ingreso.
+Reglas para todos: CLAUDE.md.
 
 ## 1. LISTA DE NEGOCIOS
 Qué es: una lista de negocios (8–30) con costos reales, cómo funcionan, un caso real con nombre cuando exista y el trabajo escondido. Nunca repetir negocios entre videos. Mixto, 18–25 min.
@@ -56,7 +56,7 @@ Qué es: no siempre es una lista literal de lecciones. Puede tomar varias formas
 - Una sola pregunta de negocio respondida con casos reales (ref.: "How to Start a Business with No Money?" — Sandeep Maheshwari).
 - Cómo funciona un negocio que sí funciona, como sistema (ref.: "How To Build A Business That Works" — Brian Tracy / Joe Polish).
 - Tiempo condensado (ref.: "30 Years of Business Knowledge in 2hrs 26mins" — Simon Squibb; "Financial Literacy In 63 Minutes" — Tina Huang).
-Reglas: lecciones como observaciones, no órdenes; las citas son de personas reales con fuente (el narrador no habla de su propia experiencia, regla 25); duración variable (8–45 min); si el título dice minutos, el video dura exactamente eso; no repetir casos entre videos de este formato.
+Reglas: lecciones como observaciones, no órdenes; las citas son de personas reales con fuente (el narrador no habla de su propia experiencia, regla "David es IA"); duración variable (8–45 min); si el título dice minutos, el video dura exactamente eso; no repetir casos entre videos de este formato.
 Ideas para empezar:
 1. 30 Business Lessons in 42 Minutes
 2. What Jeff Bezos Understood About Customers Before Everyone Else
@@ -90,3 +90,14 @@ Ideas para empezar:
 3. Why Rent Keeps Rising Faster Than Paychecks
 4. How People Paid for Things Before Credit Cards Existed
 5. Why Lottery Winners So Often Lose It All
+
+## Fórmula de título extra: "EXPLAINED LIKE YOU'RE 5" (usuario, 2026-12-20)
+Qué es: un concepto de dinero o de negocios explicado desde cero con analogías simples (tiendita, alcancía, limonada), sin tecnicismos, para quien nunca lo entendió. Es una FÓRMULA DE TÍTULO, no un formato fijo: puede ir dentro de "Dinero" (3), "Así funciona" (2) o "Preguntas" (7), y como cualquier fórmula entra al límite de máximo 3 por fórmula en los últimos 10 videos.
+Cuidado: el video no puede sentirse infantil ni condescendiente; la analogía abre el tema y luego llegan datos reales con fuente. Español: "Explicado Como Si Tuvieras 5 Años" o "Explicado Fácil".
+Ideas:
+1. Inflation Explained Like You're 5
+2. How Banks Make Money, Explained Like You're 5
+3. The Stock Market Explained Like You're 5
+4. How Credit Scores Work, Explained Like You're 5
+5. Why Governments Can't Just Print More Money, Explained Like You're 5
+6. How Franchises Make Money, Explained Like You're 5

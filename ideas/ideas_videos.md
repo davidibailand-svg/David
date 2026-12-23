@@ -26,7 +26,7 @@
 
 ## Ideas nuevas (2026-12-08) — basadas en Wealthverse "10 Low-Tech Businesses…" (829K) y John's Vault "13 UNSEEN GARAGE Businesses…" (685K)
 Patrón ganador: número + lugar/recurso concreto (garaje, un cuarto, una mesa de trabajo) + tope de inversión ("< $1,000") o rasgo ("aburridos", "casi solos", "que nadie ve").
-Regla: sin promesas de ingresos en el título (rule 15); usar costo de arranque o rasgo, no "$30K/mes".
+Regla: sin promesas de ingresos en el título (regla "informar, no aconsejar"); usar costo de arranque o rasgo, no "$30K/mes".
 1. ⭐ 13 negocios de garaje que cuestan menos de $1,000 / 13 Garage Businesses Under $1,000 (copias con 274x y 530x).
 2. ⭐ 10 negocios aburridos que funcionan casi solos / 10 Boring Businesses That Almost Run Themselves (autoservicio: lavandería, autolavado, máquinas de hielo, lockers, cargadores EV, storage, renta de equipo).
 3. ⭐ 20 negocios de reparación desde una sola mesa de trabajo / 20 Repair Businesses From One Workbench (54x).
@@ -64,8 +64,23 @@ Dato: Growth Story Studio copió el título de nuestro viral ("8 BORING BUSINESS
 4. 10 Businesses You Can Start With Less Than $300 (Real Costs) — costo real, sin promesa de ingreso.
 5. 11 Service Businesses With No Storefront (trash-can cleaning, carpet, mobile detailing… revisar V1).
 6. Garage businesses under $1,000 (ya en lista 2026-12-08).
-7. Formato corto 5–6 min: "12 Home Businesses in 6 Minutes" (variedad de duración, regla 16).
+7. Formato corto 5–6 min: "12 Home Businesses in 6 Minutes" (variedad de duración, regla "punto de vista propio").
 8. Casos reales: "How 5 People Started Tiny Businesses From Their Kitchen" (historias con fuentes).
 9. Handmade businesses that sell (cuidar choque con V3/V4).
 10. "Businesses people pay for even in a recession" (datos 2008) — DEJAR pasar semanas: cercano a V8.
 Evitar por ahora: máquinas (ya V3, V4, V7) y "X BORING BUSINESSES That…" (fórmula repetida).
+
+## 2026-12-22 · Canal ES, "algo que no cuadra" (ideas propias, datos y precios POR CONFIRMAR antes del guion)
+1. El Gimnasio Quiere que Pagues… y No Vayas — "MEJOR QUÉDATE EN CASA"
+2. ¿Cómo Te Dan Sopa, Guisado, Agua y Postre Tan Barato? (la fonda) — "¿TODO ESO POR $90?"
+3. ¿Por Qué Hay un OXXO Frente a Otro OXXO? — "¿COMPITE CONTRA SÍ MISMO?"
+4. ¿Por Qué Te Regalan Todo el Refresco que Quieras? — "TÓMATE 10. NO IMPORTA."
+5. La Farmacia que Casi No Te Cobra el Doctor — "NO ES LA CONSULTA"
+6. La Segunda Pizza Es Gratis… ¿Quién la Paga? — "2x1 = ?"
+7. La Máquina de Peluches Gana Cuando Tú Casi Ganas — "¡CASI!"
+8. El Salón de Fiestas que Está Vacío Casi Toda la Semana — "6 DÍAS VACÍO"
+9. Vuelos Más Baratos que el Taxi al Aeropuerto — "LA MALETA CUESTA MÁS"
+10. La Paleta de Hielo: Agua, Azúcar y un Palito — "¿Y ESTO DEJA DINERO?"
+11. La Tele que Pagas en Abonos Chiquitos — "¿PAGASTE DOS?"
+12. Un Terreno Vacío que Cobra por Hora (estacionamiento) — "NO VENDE NADA"
+13. Por Qué tu Chofer de Uber te Cancela el Viaje — "NO LE CONVIENE"

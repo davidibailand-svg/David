@@ -1,5 +1,5 @@
 # 50 ideas adaptadas (2026-12-18) — inspiradas en las fórmulas de título de dos canales de referencia (self-improvement / money, mentor mayor a cámara)
-Reglas: sin primera persona vivida (regla 25: nada de "I tried / After I read / I wish I knew"), sin cifras de ingreso exageradas en el título (regla 24), tono de análisis, nunca la misma fórmula dos veces seguidas. El USUARIO elige los títulos.
+Reglas: sin primera persona vivida (regla "David es IA": nada de "I tried / After I read / I wish I knew"), sin cifras de ingreso exageradas en el título (regla "ganchos fuertes"), tono de análisis, nunca la misma fórmula dos veces seguidas. El USUARIO elige los títulos.
 
 ## A. "Give me X minutes / X minutes to understand…"
 1. 17 Minutes to Understand Business for the Rest of Your Life
@@ -71,7 +71,7 @@ Reglas: sin primera persona vivida (regla 25: nada de "I tried / After I read / 
 49. How to Become Dangerously Self-Educated About Money in 2027
 50. The Mental Shortcuts Billionaires Use to Make Decisions
 
-## K. "LAZIEST" (regla 24: solo con método Tim Richard; sin "I tried/tested"; sin $/día en título ni miniatura)
+## K. "LAZIEST" (regla "ganchos fuertes": solo con método Tim Richard; sin "I tried/tested"; sin $/día en título ni miniatura)
 51. The Laziest Businesses That Still Make Real Money
 52. 10 Laziest Businesses to Start in 2027 (Honest Numbers)
 53. The Laziest Boring Businesses Nobody Wants to Run

@@ -111,3 +111,17 @@ Lectura: lo que más pesa es el GUION y la VARIACIÓN real del contenido; el tí
 
 ## J. ROMPER PATRONES = REGLA PRINCIPAL (usuario, 2026-12-20)
 La defensa número uno contra la desmonetización: que YouTube no pueda detectar un patrón en el canal. No basta con variar el guion; también cambian la apertura, el estilo visual, las tarjetas, el ritmo, la estructura, las palabras, el cierre, la fórmula de título y la composición de la miniatura. Unos videos abren con imágenes, otros con clips animados, otros con footage real, otros con animación de Blender o stickman, y se van revolviendo. Registro y opciones: /home/user/stickstory/ideas/REGISTRO_PATRONES.md (leer antes de planear cada video).
+
+## K. Hilo de NexLev sobre causas de desmonetización (captura del usuario, 2026-12-21)
+Causas: (1) la misma estructura de guion con sustantivos nuevos; (2) las mismas imágenes reutilizadas en distintos videos; (3) subidas masivas sin diferencias reales entre ellas.
+Prueba de YouTube: "¿se siente producido en masa?". Si un espectador no pudiera distinguir tus videos, el sistema probablemente tampoco.
+Cómo se corrige: variar la estructura, añadir comentario y análisis, y que cada video responda a UNA PREGUNTA DIFERENTE. "Originality is the moat now, not volume."
+Reglas nuevas:
+- 43. Cero imágenes o clips reutilizados entre videos: cada video genera sus propias imágenes, incluidas las de David (misma ficha de personaje, pero imágenes nuevas, en escenas y poses nuevas). Nada de "banco" de tomas de David que se repitan.
+- 44. Cada video declara en su encabezado la PREGUNTA ÚNICA que responde (una frase) y se compara con las de los videos anteriores en REGISTRO_PATRONES.md: si se parece a una ya respondida, se cambia el ángulo.
+- 45. Prueba antes de entregar un guion: si se cambian los nombres de los negocios o empresas, ¿el guion se parecería a otro del canal? Si sí, se reescribe la estructura (equivale a la prueba F de "videos intercambiables").
+
+## L. Animación Estrella: calidad de caras (corrección del usuario, 2026-12-22)
+- NUNCA dejar que un personaje quede de perfil con un solo ojo ("media cara"): siempre 2 ojos visibles. En `cara_estrella` la mirada está limitada a ±0.44.
+- Ningún objeto (lupa, imán, tarjeta, precio, letrero) puede tapar una cara. Con lupa: se ve la cara AUMENTADA y completa dentro del vidrio.
+- Antes de entregar: correr `revisar.py` (cada toma en grande, 2 momentos) y mirar TODAS las caras, no miniaturas.

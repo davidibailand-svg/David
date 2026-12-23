@@ -1,3 +1,4 @@
+import { Negocios18, N18_DUR } from "./videos/negocios18/Negocios18";
 import React from "react";
 import { Composition } from "remotion";
 import { SelfTest } from "./selftest/SelfTest";
@@ -70,6 +71,7 @@ export const Root: React.FC = () => <>
   <Composition id="Japon8ES" component={JaponES} width={1920} height={1080} fps={30} durationInFrames={Math.round(JAPON_ES_DUR * 30)} />
   <Composition id="Japon8" component={Japon} width={1920} height={1080} fps={30} durationInFrames={Math.round(JAPON_DUR * 30)} />
   <Composition id="Japon8Audio" component={JaponAudio} width={320} height={180} fps={30} durationInFrames={Math.round(JAPON_DUR * 30)} />
+  <Composition id="Negocios18" component={Negocios18} width={1920} height={1080} fps={30} durationInFrames={Math.round(N18_DUR * 30)} />
   <Composition id="Laziest7ES" component={LaziestES} width={1920} height={1080} fps={30} durationInFrames={Math.round(LAZ_ES_DUR * 30)} />
   <Composition id="Laziest7" component={Laziest} width={1920} height={1080} fps={30} durationInFrames={Math.round(LAZ_DUR * 30)} />
   <Composition id="Laziest7Audio" component={LaziestAudio} width={320} height={180} fps={30} durationInFrames={Math.round(LAZ_DUR * 30)} />

@@ -1,0 +1,20 @@
+import json
+d=json.load(open('../../00-setup/engine/src/videos/neg18_shots.json')); C=d['cues']; S=lambda i:[s['a'] for s in d['shots'] if s['id']==i][0]; cut=S(56)
+L=[(0.2,'pop','aparece el pollo'),(C['s1_price'],'ding','$4.99'),(C['s1_infl'],'whoosh','TRANSICIÓN a la gráfica de precios'),(C['s1_same'],'pop','STILL $4.99'),(C['s1_loss'],'golpe grave','DATO: –$30–40 MILLION'),(C['s1_plant'],'whoosh','TRANSICIÓN a la planta de Nebraska'),(S(3),'whoosh','TRANSICIÓN: empiezan los clips animados (ya traen su sonido)'),(S('S1b'),'pop','aviso: información, no consejo'),
+(S(18),'whoosh fuerte','NUEVA SECCIÓN: lo que entra no es lo que queda'),(S('S2')+.5,'ding','DATO: $16,000 de ventas'),(C['s2_costs']+1.4,'pops seguidos','caen los 9 costos'),(C['s2_profit'],'caja registradora','PROFIT'),(C['s2_gap'],'golpe','REVENUE ≠ PROFIT'),(S(23),'ding','DATO: WeWork, $47 mil millones'),(S(25),'golpe grave','DATO: quiebra de WeWork'),
+(S(27),'whoosh fuerte','NUEVA SECCIÓN: el margen'),(C['s3_left'],'ding','DATO: quedan $2.70 por taco (lápiz en la libreta)'),(C['s3_70'],'pop','70¢ de cada dólar'),(C['s3_5'],'pop bajo','5¢ de cada dólar'),
+(S(33),'whoosh fuerte','NUEVA SECCIÓN: punto de equilibrio'),(S('S4')+2.1,'ding','DATO: $5,750 al mes'),(C['s4_div'],'lápiz + ding','DATO: ≈ 2,130 tacos'),(C['s4_day'],'tic-tic del contador','sube hasta 82 tacos diarios'),(C['s4_83']+.3,'caja registradora','DATO: taco #83, primera ganancia'),(S(34),'lluvia suave','día lluvioso'),(S('S4b'),'whoosh','TRANSICIÓN a la libreta'),(C['s4b_prof'],'ding','DATO: ≈ $5,000 de ganancia'),(S(40),'golpe grave','casi cierra'),
+(S(41),'whoosh fuerte','NUEVA SECCIÓN: el oxígeno (flujo de efectivo)'),(S(43),'vapor / motor','se descompone el camión'),(S('S5'),'whoosh','PROFIT vs CASH FLOW'),(C['s6_03']+1.8,'ding','DATO: Amazon, primera ganancia anual en 2003'),(C['s6_fcf'],'marcador','FREE CASH FLOW'),(S(49),'monedas','DATO: Starbucks, más de $1,000 millones'),(S(50),'silencio o ambiente suave','OPINIÓN de David'),
+(S(56),'whoosh fuerte','NUEVA SECCIÓN: el cliente que regresa'),(C['s7_margin'],'ding','DATO: más de $500 de margen'),(C['s7b_cac'],'pop','costo de adquisición: $8'),(C['s7b_ltv']+.6,'golpe de balanza','valor de vida: más de $500'),(C['s8_fees']+1.2,'ding','DATO: membresías de Costco, $4.8B'),(C['s8_ni']+1.2,'ding','DATO: utilidad neta, $7.3B'),(C['s8_23']+.3,'golpe','DATO: ≈ 2/3'),
+(S(63),'whoosh fuerte','NUEVA SECCIÓN: el precio'),(C['s9_ll']+.5,'golpe','LOSS LEADER'),(S(68),'líquido sirviéndose','aguas frescas'),(C['s9b_mag'],'pops seguidos','A PRICE CAN BE…'),
+(S(71),'whoosh fuerte','NUEVA SECCIÓN: el foso'),(S('S10'),'avión','ONE TYPE OF PLANE'),(S('S11')+.1,'ding','DATO: ≈ 95% franquiciado'),(C['s11_610']-.6,'monedas','DATO: ≈ $6 de cada $10'),
+(S(83),'whoosh fuerte','NUEVA SECCIÓN: apalancamiento'),(S('S12')+.8,'crujido de palanca','James levanta la piedra'),(C['s12_x2'],'caja registradora','PROFIT × 2'),(S(84),'golpe grave','la palanca también funciona al revés'),(S('S12b'),'lápiz','la pregunta de la libreta'),
+(S(89),'whoosh fuerte','NUEVA SECCIÓN: cuánto vale un negocio'),(C['s13_two'],'golpe','DATO: × 2 a 3'),(C['s13_range'],'caja registradora','DATO: $160,000 – $240,000'),(S(95),'silencio o ambiente suave','OPINIÓN de David'),(C['s13c_b'],'whoosh','A JOB vs AN ASSET'),
+(S(99),'whoosh fuerte','CIERRE: la libreta'),(C['s14_0'],'check en cada línea','se marcan los 7 puntos'),(S(102),'whoosh','vuelve el pollo de Costco'),(S(106),'cierre suave','despedida de David')]
+m=lambda t:f'{int(t//60)}:{int(t%60):02d}'
+o=['GUÍA DE EFECTOS DE SONIDO — 18 Minutes to Understand Business for the Rest of Your Life','El video va sin efectos añadidos. Los clips animados (0:27 a 1:36) conservan su sonido, bajito.','Tiempos de cada parte, empezando en 0:00.','','== PARTE 1 ==']
+p2=False
+for t,fx,w in sorted(L):
+    if t>=cut-.01 and not p2: o+=['','== PARTE 2 ==']; p2=True
+    o.append(f'{m(max(0,t+.12-(cut if p2 else 0))):>5}  [{fx}]  {w}')
+open('/home/user/stickstory/guion_18min_negocios/guia_sfx_18min.txt','w').write('\n'.join(o)+'\n'); print(len(L)); print('\n'.join(o[:14]))

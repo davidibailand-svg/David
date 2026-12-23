@@ -1,6 +1,6 @@
 # 30 ideas de negocios para videos BORING / LAZIEST (lista del usuario, 2026-12-18)
 Criterios del usuario: baja carga diaria · inversión accesible · ingresos recurrentes · fácil de automatizar o delegar.
-Marcas: ✅ libre · ❌ ya usado (regla 21, ver REGISTRO_NEGOCIOS_USADOS.md) · 🎬 va en el video en curso "7 Laziest Businesses to Make Money in 2027".
+Marcas: ✅ libre · ❌ ya usado (regla "no repetir negocios", ver REGISTRO_NEGOCIOS_USADOS.md) · 🎬 va en el video en curso "7 Laziest Businesses to Make Money in 2027".
 
 | # | Negocio | Inversión / Operación | Estado |
 |---|---|---|---|

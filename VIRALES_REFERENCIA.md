@@ -1,5 +1,5 @@
 # 30 VIDEOS VIRALES DEL NICHO — temas de referencia (guardado 2026-12-14, datos vidIQ)
-Usar como inspiración de GANCHOS y TEMAS, nunca copiar listas, estructura ni título exacto. Revisar ERRORES_A_EVITAR.md y REGISTRO_NEGOCIOS_USADOS.md.
+Usar como inspiración de GANCHOS y TEMAS, nunca copiar listas, estructura ni título exacto. Revisar CLAUDE.md y REGISTRO_NEGOCIOS_USADOS.md.
 
 | # | Título | Traducción (si aplica) | Canal | Vistas | Outlier | Duración | Fecha | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -41,10 +41,10 @@ Usar como inspiración de GANCHOS y TEMAS, nunca copiar listas, estructura ni t�
 
 ## Otros de referencia
 - I Tried The LAZIEST Way to Make Money With AI — Mark Tilbury — youtu.be/LlhTEttKcwQ (gancho 'laziest' + prueba en persona)
-- 9 Machines Making People Rich in 2026 — Tim Richard — youtu.be/xR_D-LdLqK8 (MONETIZADO: método de 6 claves, regla 24)
+- 9 Machines Making People Rich in 2026 — Tim Richard — youtu.be/xR_D-LdLqK8 (MONETIZADO: método de 6 claves, regla "ganchos fuertes")
 - 10 Low-Tech Businesses Making Ordinary Guys $30,000/Month — Wealthverse (DESMONETIZADO: cifras exageradas)
 - 6 BORING Businesses that Always Make Millionaires — David Heacock — youtu.be/vdXlkMW2nqc (918x)
-- Canal CEOzoned (DESMONETIZADO: plantilla repetida) — ver ERRORES_A_EVITAR.md
+- Canal CEOzoned (DESMONETIZADO: plantilla repetida) — ver CLAUDE.md
 
 ## Ganchos que más funcionan
 'Nunca cierran' · 'Junto a tu trabajo' · presupuesto mínimo ($100/$300) · 'nadie habla de esto / nunca oíste' · servicios sin local · garaje <$1,000 · IA + pequeño negocio · videos cortos 4–6 min · historias reales 'cómo empecé' · 'laziest'.

@@ -1,0 +1,4092 @@
+[
+ {
+  "word": "Con",
+  "start": 0.13,
+  "end": 0.32
+ },
+ {
+  "word": "eso",
+  "start": 0.32,
+  "end": 0.58
+ },
+ {
+  "word": "en",
+  "start": 0.58,
+  "end": 0.69
+ },
+ {
+  "word": "mente",
+  "start": 0.69,
+  "end": 1.2
+ },
+ {
+  "word": "el",
+  "start": 1.35,
+  "end": 1.52
+ },
+ {
+  "word": "pollo",
+  "start": 1.52,
+  "end": 1.83
+ },
+ {
+  "word": "de",
+  "start": 1.83,
+  "end": 1.95
+ },
+ {
+  "word": "cuatro",
+  "start": 1.95,
+  "end": 2.33
+ },
+ {
+  "word": "noventa",
+  "start": 2.33,
+  "end": 2.67
+ },
+ {
+  "word": "y",
+  "start": 2.67,
+  "end": 2.73
+ },
+ {
+  "word": "nueve",
+  "start": 2.73,
+  "end": 3.15
+ },
+ {
+  "word": "empieza",
+  "start": 3.15,
+  "end": 3.7
+ },
+ {
+  "word": "a",
+  "start": 3.7,
+  "end": 3.76
+ },
+ {
+  "word": "tener",
+  "start": 3.76,
+  "end": 4.03
+ },
+ {
+  "word": "sentido",
+  "start": 4.03,
+  "end": 4.64
+ },
+ {
+  "word": "Casi",
+  "start": 5.0,
+  "end": 5.29
+ },
+ {
+  "word": "siempre",
+  "start": 5.29,
+  "end": 5.67
+ },
+ {
+  "word": "est\u00e1",
+  "start": 5.67,
+  "end": 5.9
+ },
+ {
+  "word": "al",
+  "start": 5.9,
+  "end": 6.06
+ },
+ {
+  "word": "fondo",
+  "start": 6.06,
+  "end": 6.39
+ },
+ {
+  "word": "de",
+  "start": 6.39,
+  "end": 6.47
+ },
+ {
+  "word": "la",
+  "start": 6.47,
+  "end": 6.57
+ },
+ {
+  "word": "tienda",
+  "start": 6.57,
+  "end": 7.04
+ },
+ {
+  "word": "y",
+  "start": 7.23,
+  "end": 7.34
+ },
+ {
+  "word": "para",
+  "start": 7.34,
+  "end": 7.55
+ },
+ {
+  "word": "llegar",
+  "start": 7.55,
+  "end": 7.81
+ },
+ {
+  "word": "a",
+  "start": 7.81,
+  "end": 7.93
+ },
+ {
+  "word": "\u00e9l",
+  "start": 7.93,
+  "end": 8.23
+ },
+ {
+  "word": "hay",
+  "start": 8.23,
+  "end": 8.39
+ },
+ {
+  "word": "que",
+  "start": 8.39,
+  "end": 8.53
+ },
+ {
+  "word": "caminar",
+  "start": 8.53,
+  "end": 8.93
+ },
+ {
+  "word": "entre",
+  "start": 8.93,
+  "end": 9.18
+ },
+ {
+  "word": "televisiones",
+  "start": 9.18,
+  "end": 10.03
+ },
+ {
+  "word": "ropa",
+  "start": 10.2,
+  "end": 10.68
+ },
+ {
+  "word": "vinos",
+  "start": 10.84,
+  "end": 11.4
+ },
+ {
+  "word": "galletas",
+  "start": 11.55,
+  "end": 12.2
+ },
+ {
+  "word": "y",
+  "start": 12.2,
+  "end": 12.3
+ },
+ {
+  "word": "paquetes",
+  "start": 12.3,
+  "end": 12.78
+ },
+ {
+  "word": "gigantes",
+  "start": 12.78,
+  "end": 13.26
+ },
+ {
+  "word": "de",
+  "start": 13.26,
+  "end": 13.36
+ },
+ {
+  "word": "papel",
+  "start": 13.36,
+  "end": 13.66
+ },
+ {
+  "word": "higi\u00e9nico",
+  "start": 13.66,
+  "end": 14.25
+ },
+ {
+  "word": "Mucha",
+  "start": 14.63,
+  "end": 14.95
+ },
+ {
+  "word": "gente",
+  "start": 14.95,
+  "end": 15.32
+ },
+ {
+  "word": "entra",
+  "start": 15.32,
+  "end": 15.57
+ },
+ {
+  "word": "por",
+  "start": 15.57,
+  "end": 15.74
+ },
+ {
+  "word": "el",
+  "start": 15.74,
+  "end": 15.88
+ },
+ {
+  "word": "pollo",
+  "start": 15.88,
+  "end": 16.29
+ },
+ {
+  "word": "y",
+  "start": 16.53,
+  "end": 16.62
+ },
+ {
+  "word": "sale",
+  "start": 16.62,
+  "end": 16.91
+ },
+ {
+  "word": "con",
+  "start": 16.91,
+  "end": 17.07
+ },
+ {
+  "word": "el",
+  "start": 17.07,
+  "end": 17.15
+ },
+ {
+  "word": "carrito",
+  "start": 17.15,
+  "end": 17.6
+ },
+ {
+  "word": "lleno",
+  "start": 17.6,
+  "end": 18.07
+ },
+ {
+  "word": "El",
+  "start": 18.61,
+  "end": 18.76
+ },
+ {
+  "word": "pollo",
+  "start": 18.76,
+  "end": 19.12
+ },
+ {
+  "word": "no",
+  "start": 19.12,
+  "end": 19.26
+ },
+ {
+  "word": "est\u00e1",
+  "start": 19.26,
+  "end": 19.55
+ },
+ {
+  "word": "ah\u00ed",
+  "start": 19.55,
+  "end": 19.78
+ },
+ {
+  "word": "para",
+  "start": 19.78,
+  "end": 20.01
+ },
+ {
+  "word": "ganar",
+  "start": 20.01,
+  "end": 20.3
+ },
+ {
+  "word": "dinero",
+  "start": 20.3,
+  "end": 20.86
+ },
+ {
+  "word": "est\u00e1",
+  "start": 21.32,
+  "end": 21.69
+ },
+ {
+  "word": "ah\u00ed",
+  "start": 21.69,
+  "end": 21.94
+ },
+ {
+  "word": "para",
+  "start": 21.94,
+  "end": 22.16
+ },
+ {
+  "word": "que",
+  "start": 22.16,
+  "end": 22.28
+ },
+ {
+  "word": "la",
+  "start": 22.28,
+  "end": 22.4
+ },
+ {
+  "word": "gente",
+  "start": 22.4,
+  "end": 22.73
+ },
+ {
+  "word": "regrese",
+  "start": 22.73,
+  "end": 23.42
+ },
+ {
+  "word": "A",
+  "start": 23.79,
+  "end": 23.87
+ },
+ {
+  "word": "lo",
+  "start": 23.87,
+  "end": 23.99
+ },
+ {
+  "word": "que",
+  "start": 23.99,
+  "end": 24.13
+ },
+ {
+  "word": "se",
+  "start": 24.13,
+  "end": 24.29
+ },
+ {
+  "word": "vende",
+  "start": 24.29,
+  "end": 24.6
+ },
+ {
+  "word": "casi",
+  "start": 24.6,
+  "end": 24.98
+ },
+ {
+  "word": "sin",
+  "start": 24.98,
+  "end": 25.19
+ },
+ {
+  "word": "ganancia",
+  "start": 25.19,
+  "end": 25.79
+ },
+ {
+  "word": "o",
+  "start": 25.94,
+  "end": 26.05
+ },
+ {
+  "word": "incluso",
+  "start": 26.05,
+  "end": 26.58
+ },
+ {
+  "word": "perdiendo",
+  "start": 26.58,
+  "end": 27.18
+ },
+ {
+  "word": "para",
+  "start": 27.32,
+  "end": 27.51
+ },
+ {
+  "word": "atraer",
+  "start": 27.51,
+  "end": 27.89
+ },
+ {
+  "word": "clientes",
+  "start": 27.89,
+  "end": 28.46
+ },
+ {
+  "word": "que",
+  "start": 28.46,
+  "end": 28.58
+ },
+ {
+  "word": "terminan",
+  "start": 28.58,
+  "end": 29.01
+ },
+ {
+  "word": "comprando",
+  "start": 29.01,
+  "end": 29.51
+ },
+ {
+  "word": "otras",
+  "start": 29.51,
+  "end": 29.83
+ },
+ {
+  "word": "cosas",
+  "start": 29.83,
+  "end": 30.39
+ },
+ {
+  "word": "se",
+  "start": 30.39,
+  "end": 30.54
+ },
+ {
+  "word": "le",
+  "start": 30.54,
+  "end": 30.66
+ },
+ {
+  "word": "llama",
+  "start": 30.66,
+  "end": 30.98
+ },
+ {
+  "word": "producto",
+  "start": 30.98,
+  "end": 31.52
+ },
+ {
+  "word": "gancho",
+  "start": 31.52,
+  "end": 32.01
+ },
+ {
+  "word": "Lo",
+  "start": 32.17,
+  "end": 32.39
+ },
+ {
+  "word": "usa",
+  "start": 32.39,
+  "end": 32.61
+ },
+ {
+  "word": "el",
+  "start": 32.61,
+  "end": 32.71
+ },
+ {
+  "word": "supermercado",
+  "start": 32.71,
+  "end": 33.49
+ },
+ {
+  "word": "que",
+  "start": 33.49,
+  "end": 33.62
+ },
+ {
+  "word": "pone",
+  "start": 33.62,
+  "end": 33.9
+ },
+ {
+  "word": "en",
+  "start": 33.9,
+  "end": 34.01
+ },
+ {
+  "word": "oferta",
+  "start": 34.01,
+  "end": 34.46
+ },
+ {
+  "word": "el",
+  "start": 34.46,
+  "end": 34.56
+ },
+ {
+  "word": "huevo",
+  "start": 34.56,
+  "end": 34.98
+ },
+ {
+  "word": "o",
+  "start": 35.08,
+  "end": 35.19
+ },
+ {
+  "word": "el",
+  "start": 35.19,
+  "end": 35.3
+ },
+ {
+  "word": "aceite",
+  "start": 35.3,
+  "end": 35.89
+ },
+ {
+  "word": "Otra",
+  "start": 36.31,
+  "end": 36.6
+ },
+ {
+  "word": "forma",
+  "start": 36.6,
+  "end": 36.93
+ },
+ {
+  "word": "de",
+  "start": 36.93,
+  "end": 37.01
+ },
+ {
+  "word": "pensar",
+  "start": 37.01,
+  "end": 37.45
+ },
+ {
+  "word": "el",
+  "start": 37.45,
+  "end": 37.59
+ },
+ {
+  "word": "precio",
+  "start": 37.59,
+  "end": 38.13
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 38.13,
+  "end": 38.45
+ },
+ {
+  "word": "vieja",
+  "start": 38.45,
+  "end": 39.0
+ },
+ {
+  "word": "es",
+  "start": 39.15,
+  "end": 39.31
+ },
+ {
+  "word": "la",
+  "start": 39.31,
+  "end": 39.44
+ },
+ {
+  "word": "que",
+  "start": 39.44,
+  "end": 39.57
+ },
+ {
+  "word": "se",
+  "start": 39.57,
+  "end": 39.74
+ },
+ {
+  "word": "suele",
+  "start": 39.74,
+  "end": 40.04
+ },
+ {
+  "word": "asociar",
+  "start": 40.04,
+  "end": 40.49
+ },
+ {
+  "word": "con",
+  "start": 40.49,
+  "end": 40.69
+ },
+ {
+  "word": "Gillette",
+  "start": 40.69,
+  "end": 41.2
+ },
+ {
+  "word": "vender",
+  "start": 41.37,
+  "end": 41.72
+ },
+ {
+  "word": "barata",
+  "start": 41.72,
+  "end": 42.07
+ },
+ {
+  "word": "la",
+  "start": 42.07,
+  "end": 42.16
+ },
+ {
+  "word": "m\u00e1quina",
+  "start": 42.16,
+  "end": 42.54
+ },
+ {
+  "word": "de",
+  "start": 42.54,
+  "end": 42.63
+ },
+ {
+  "word": "afeitar",
+  "start": 42.63,
+  "end": 43.27
+ },
+ {
+  "word": "y",
+  "start": 43.42,
+  "end": 43.55
+ },
+ {
+  "word": "ganar",
+  "start": 43.55,
+  "end": 43.82
+ },
+ {
+  "word": "con",
+  "start": 43.82,
+  "end": 44.0
+ },
+ {
+  "word": "los",
+  "start": 44.0,
+  "end": 44.16
+ },
+ {
+  "word": "repuestos",
+  "start": 44.16,
+  "end": 44.94
+ },
+ {
+  "word": "que",
+  "start": 45.09,
+  "end": 45.18
+ },
+ {
+  "word": "se",
+  "start": 45.18,
+  "end": 45.31
+ },
+ {
+  "word": "compran",
+  "start": 45.31,
+  "end": 45.89
+ },
+ {
+  "word": "una",
+  "start": 45.89,
+  "end": 46.2
+ },
+ {
+  "word": "y",
+  "start": 46.2,
+  "end": 46.3
+ },
+ {
+  "word": "otra",
+  "start": 46.3,
+  "end": 46.56
+ },
+ {
+  "word": "vez",
+  "start": 46.56,
+  "end": 46.99
+ },
+ {
+  "word": "Hoy",
+  "start": 47.45,
+  "end": 47.73
+ },
+ {
+  "word": "se",
+  "start": 47.73,
+  "end": 47.94
+ },
+ {
+  "word": "ve",
+  "start": 47.94,
+  "end": 48.12
+ },
+ {
+  "word": "igual",
+  "start": 48.12,
+  "end": 48.64
+ },
+ {
+  "word": "en",
+  "start": 48.64,
+  "end": 48.72
+ },
+ {
+  "word": "las",
+  "start": 48.72,
+  "end": 48.93
+ },
+ {
+  "word": "impresoras",
+  "start": 48.93,
+  "end": 49.51
+ },
+ {
+  "word": "baratas",
+  "start": 49.51,
+  "end": 50.07
+ },
+ {
+  "word": "con",
+  "start": 50.07,
+  "end": 50.31
+ },
+ {
+  "word": "tinta",
+  "start": 50.31,
+  "end": 50.64
+ },
+ {
+  "word": "cara",
+  "start": 50.64,
+  "end": 51.12
+ },
+ {
+  "word": "en",
+  "start": 51.37,
+  "end": 51.49
+ },
+ {
+  "word": "las",
+  "start": 51.49,
+  "end": 51.68
+ },
+ {
+  "word": "consolas",
+  "start": 51.68,
+  "end": 52.23
+ },
+ {
+  "word": "de",
+  "start": 52.23,
+  "end": 52.34
+ },
+ {
+  "word": "videojuegos",
+  "start": 52.34,
+  "end": 53.19
+ },
+ {
+  "word": "y",
+  "start": 53.19,
+  "end": 53.3
+ },
+ {
+  "word": "en",
+  "start": 53.3,
+  "end": 53.39
+ },
+ {
+  "word": "las",
+  "start": 53.39,
+  "end": 53.59
+ },
+ {
+  "word": "cafeteras",
+  "start": 53.59,
+  "end": 54.15
+ },
+ {
+  "word": "de",
+  "start": 54.15,
+  "end": 54.26
+ },
+ {
+  "word": "c\u00e1psulas",
+  "start": 54.26,
+  "end": 55.01
+ },
+ {
+  "word": "Carlos",
+  "start": 55.46,
+  "end": 56.04
+ },
+ {
+  "word": "hace",
+  "start": 56.04,
+  "end": 56.33
+ },
+ {
+  "word": "su",
+  "start": 56.33,
+  "end": 56.5
+ },
+ {
+  "word": "propia",
+  "start": 56.5,
+  "end": 56.83
+ },
+ {
+  "word": "versi\u00f3n",
+  "start": 56.83,
+  "end": 57.42
+ },
+ {
+  "word": "sin",
+  "start": 57.42,
+  "end": 57.64
+ },
+ {
+  "word": "haber",
+  "start": 57.64,
+  "end": 57.89
+ },
+ {
+  "word": "le\u00eddo",
+  "start": 57.89,
+  "end": 58.27
+ },
+ {
+  "word": "nada",
+  "start": 58.27,
+  "end": 58.58
+ },
+ {
+  "word": "de",
+  "start": 58.58,
+  "end": 58.77
+ },
+ {
+  "word": "esto",
+  "start": 58.77,
+  "end": 59.17
+ },
+ {
+  "word": "Descubre",
+  "start": 59.38,
+  "end": 59.95
+ },
+ {
+  "word": "que",
+  "start": 59.95,
+  "end": 60.11
+ },
+ {
+  "word": "un",
+  "start": 60.11,
+  "end": 60.3
+ },
+ {
+  "word": "vaso",
+  "start": 60.3,
+  "end": 60.61
+ },
+ {
+  "word": "de",
+  "start": 60.61,
+  "end": 60.74
+ },
+ {
+  "word": "agua",
+  "start": 60.74,
+  "end": 60.98
+ },
+ {
+  "word": "fresca",
+  "start": 60.98,
+  "end": 61.47
+ },
+ {
+  "word": "le",
+  "start": 61.47,
+  "end": 61.62
+ },
+ {
+  "word": "cuesta",
+  "start": 61.62,
+  "end": 62.0
+ },
+ {
+  "word": "unos",
+  "start": 62.0,
+  "end": 62.29
+ },
+ {
+  "word": "veinte",
+  "start": 62.29,
+  "end": 62.6
+ },
+ {
+  "word": "centavos",
+  "start": 62.6,
+  "end": 63.36
+ },
+ {
+  "word": "y",
+  "start": 63.36,
+  "end": 63.43
+ },
+ {
+  "word": "lo",
+  "start": 63.43,
+  "end": 63.58
+ },
+ {
+  "word": "vende",
+  "start": 63.58,
+  "end": 63.92
+ },
+ {
+  "word": "en",
+  "start": 63.92,
+  "end": 64.02
+ },
+ {
+  "word": "un",
+  "start": 64.02,
+  "end": 64.16
+ },
+ {
+  "word": "d\u00f3lar",
+  "start": 64.16,
+  "end": 64.65
+ },
+ {
+  "word": "El",
+  "start": 65.05,
+  "end": 65.26
+ },
+ {
+  "word": "taco",
+  "start": 65.26,
+  "end": 65.63
+ },
+ {
+  "word": "trae",
+  "start": 65.63,
+  "end": 65.93
+ },
+ {
+  "word": "al",
+  "start": 65.93,
+  "end": 66.04
+ },
+ {
+  "word": "cliente",
+  "start": 66.04,
+  "end": 66.63
+ },
+ {
+  "word": "y",
+  "start": 66.79,
+  "end": 66.93
+ },
+ {
+  "word": "el",
+  "start": 66.93,
+  "end": 67.05
+ },
+ {
+  "word": "agua",
+  "start": 67.05,
+  "end": 67.36
+ },
+ {
+  "word": "deja",
+  "start": 67.36,
+  "end": 67.81
+ },
+ {
+  "word": "en",
+  "start": 67.96,
+  "end": 68.13
+ },
+ {
+  "word": "proporci\u00f3n",
+  "start": 68.13,
+  "end": 68.94
+ },
+ {
+  "word": "mucho",
+  "start": 69.09,
+  "end": 69.47
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 69.47,
+  "end": 69.94
+ },
+ {
+  "word": "As\u00ed",
+  "start": 70.39,
+  "end": 70.66
+ },
+ {
+  "word": "que",
+  "start": 70.66,
+  "end": 70.78
+ },
+ {
+  "word": "no",
+  "start": 70.78,
+  "end": 70.91
+ },
+ {
+  "word": "le",
+  "start": 70.91,
+  "end": 71.02
+ },
+ {
+  "word": "mueve",
+  "start": 71.02,
+  "end": 71.35
+ },
+ {
+  "word": "al",
+  "start": 71.35,
+  "end": 71.47
+ },
+ {
+  "word": "precio",
+  "start": 71.47,
+  "end": 71.83
+ },
+ {
+  "word": "del",
+  "start": 71.83,
+  "end": 72.01
+ },
+ {
+  "word": "taco",
+  "start": 72.01,
+  "end": 72.48
+ },
+ {
+  "word": "para",
+  "start": 72.67,
+  "end": 72.84
+ },
+ {
+  "word": "que",
+  "start": 72.84,
+  "end": 72.98
+ },
+ {
+  "word": "nadie",
+  "start": 72.98,
+  "end": 73.34
+ },
+ {
+  "word": "sienta",
+  "start": 73.34,
+  "end": 73.78
+ },
+ {
+  "word": "que",
+  "start": 73.78,
+  "end": 73.88
+ },
+ {
+  "word": "est\u00e1",
+  "start": 73.88,
+  "end": 74.13
+ },
+ {
+  "word": "caro",
+  "start": 74.13,
+  "end": 74.57
+ },
+ {
+  "word": "y",
+  "start": 74.74,
+  "end": 74.83
+ },
+ {
+  "word": "pone",
+  "start": 74.83,
+  "end": 75.1
+ },
+ {
+  "word": "los",
+  "start": 75.1,
+  "end": 75.3
+ },
+ {
+  "word": "vitroleros",
+  "start": 75.3,
+  "end": 75.87
+ },
+ {
+  "word": "de",
+  "start": 75.87,
+  "end": 75.97
+ },
+ {
+  "word": "jamaica",
+  "start": 75.97,
+  "end": 76.54
+ },
+ {
+  "word": "y",
+  "start": 76.54,
+  "end": 76.63
+ },
+ {
+  "word": "horchata",
+  "start": 76.63,
+  "end": 77.21
+ },
+ {
+  "word": "justo",
+  "start": 77.21,
+  "end": 77.68
+ },
+ {
+  "word": "donde",
+  "start": 77.68,
+  "end": 77.91
+ },
+ {
+  "word": "la",
+  "start": 77.91,
+  "end": 78.02
+ },
+ {
+  "word": "gente",
+  "start": 78.02,
+  "end": 78.36
+ },
+ {
+  "word": "paga",
+  "start": 78.36,
+  "end": 78.85
+ },
+ {
+  "word": "En",
+  "start": 79.3,
+  "end": 79.43
+ },
+ {
+  "word": "el",
+  "start": 79.43,
+  "end": 79.58
+ },
+ {
+  "word": "fondo",
+  "start": 79.58,
+  "end": 80.11
+ },
+ {
+  "word": "el",
+  "start": 80.29,
+  "end": 80.47
+ },
+ {
+  "word": "precio",
+  "start": 80.47,
+  "end": 80.81
+ },
+ {
+  "word": "de",
+  "start": 80.81,
+  "end": 80.96
+ },
+ {
+  "word": "algo",
+  "start": 80.96,
+  "end": 81.23
+ },
+ {
+  "word": "no",
+  "start": 81.23,
+  "end": 81.47
+ },
+ {
+  "word": "es",
+  "start": 81.47,
+  "end": 81.66
+ },
+ {
+  "word": "solo",
+  "start": 81.66,
+  "end": 81.94
+ },
+ {
+  "word": "lo",
+  "start": 81.94,
+  "end": 82.06
+ },
+ {
+  "word": "que",
+  "start": 82.06,
+  "end": 82.19
+ },
+ {
+  "word": "cuesta",
+  "start": 82.19,
+  "end": 82.58
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 82.58,
+  "end": 82.88
+ },
+ {
+  "word": "un",
+  "start": 82.88,
+  "end": 83.01
+ },
+ {
+  "word": "poquito",
+  "start": 83.01,
+  "end": 83.61
+ },
+ {
+  "word": "Puede",
+  "start": 83.99,
+  "end": 84.25
+ },
+ {
+  "word": "ser",
+  "start": 84.25,
+  "end": 84.47
+ },
+ {
+  "word": "un",
+  "start": 84.47,
+  "end": 84.6
+ },
+ {
+  "word": "im\u00e1n",
+  "start": 84.6,
+  "end": 85.1
+ },
+ {
+  "word": "una",
+  "start": 85.46,
+  "end": 85.73
+ },
+ {
+  "word": "puerta",
+  "start": 85.73,
+  "end": 86.13
+ },
+ {
+  "word": "de",
+  "start": 86.13,
+  "end": 86.2
+ },
+ {
+  "word": "entrada",
+  "start": 86.2,
+  "end": 86.8
+ },
+ {
+  "word": "una",
+  "start": 87.17,
+  "end": 87.41
+ },
+ {
+  "word": "manera",
+  "start": 87.41,
+  "end": 87.77
+ },
+ {
+  "word": "de",
+  "start": 87.77,
+  "end": 87.89
+ },
+ {
+  "word": "decir",
+  "start": 87.89,
+  "end": 88.36
+ },
+ {
+  "word": "somos",
+  "start": 88.72,
+  "end": 89.18
+ },
+ {
+  "word": "los",
+  "start": 89.18,
+  "end": 89.37
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 89.37,
+  "end": 89.59
+ },
+ {
+  "word": "baratos",
+  "start": 89.59,
+  "end": 90.3
+ },
+ {
+  "word": "o",
+  "start": 90.7,
+  "end": 90.77
+ },
+ {
+  "word": "somos",
+  "start": 90.77,
+  "end": 91.16
+ },
+ {
+  "word": "los",
+  "start": 91.16,
+  "end": 91.35
+ },
+ {
+  "word": "mejores",
+  "start": 91.35,
+  "end": 92.06
+ },
+ {
+  "word": "Y",
+  "start": 92.48,
+  "end": 92.59
+ },
+ {
+  "word": "a",
+  "start": 92.59,
+  "end": 92.68
+ },
+ {
+  "word": "veces",
+  "start": 92.68,
+  "end": 93.2
+ },
+ {
+  "word": "lo",
+  "start": 93.35,
+  "end": 93.51
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 93.51,
+  "end": 93.76
+ },
+ {
+  "word": "inteligente",
+  "start": 93.76,
+  "end": 94.63
+ },
+ {
+  "word": "es",
+  "start": 94.63,
+  "end": 94.85
+ },
+ {
+  "word": "ganar",
+  "start": 94.85,
+  "end": 95.15
+ },
+ {
+  "word": "menos",
+  "start": 95.15,
+  "end": 95.59
+ },
+ {
+  "word": "en",
+  "start": 95.59,
+  "end": 95.67
+ },
+ {
+  "word": "una",
+  "start": 95.67,
+  "end": 95.86
+ },
+ {
+  "word": "cosa",
+  "start": 95.86,
+  "end": 96.32
+ },
+ {
+  "word": "para",
+  "start": 96.32,
+  "end": 96.6
+ },
+ {
+  "word": "ganar",
+  "start": 96.6,
+  "end": 96.89
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 96.89,
+  "end": 97.22
+ },
+ {
+  "word": "en",
+  "start": 97.22,
+  "end": 97.34
+ },
+ {
+  "word": "todo",
+  "start": 97.34,
+  "end": 97.58
+ },
+ {
+  "word": "lo",
+  "start": 97.58,
+  "end": 97.68
+ },
+ {
+  "word": "dem\u00e1s",
+  "start": 97.68,
+  "end": 98.18
+ },
+ {
+  "word": "A",
+  "start": 98.6,
+  "end": 98.69
+ },
+ {
+  "word": "Carlos",
+  "start": 98.69,
+  "end": 99.13
+ },
+ {
+  "word": "le",
+  "start": 99.13,
+  "end": 99.25
+ },
+ {
+  "word": "va",
+  "start": 99.25,
+  "end": 99.41
+ },
+ {
+  "word": "tan",
+  "start": 99.41,
+  "end": 99.62
+ },
+ {
+  "word": "bien",
+  "start": 99.62,
+  "end": 100.02
+ },
+ {
+  "word": "que",
+  "start": 100.1,
+  "end": 100.23
+ },
+ {
+  "word": "un",
+  "start": 100.23,
+  "end": 100.43
+ },
+ {
+  "word": "lunes",
+  "start": 100.43,
+  "end": 100.83
+ },
+ {
+  "word": "aparece",
+  "start": 100.83,
+  "end": 101.34
+ },
+ {
+  "word": "otro",
+  "start": 101.45,
+  "end": 101.77
+ },
+ {
+  "word": "food",
+  "start": 101.77,
+  "end": 102.05
+ },
+ {
+  "word": "truck",
+  "start": 102.05,
+  "end": 102.34
+ },
+ {
+  "word": "de",
+  "start": 102.34,
+  "end": 102.48
+ },
+ {
+  "word": "tacos",
+  "start": 102.48,
+  "end": 102.95
+ },
+ {
+  "word": "a",
+  "start": 102.95,
+  "end": 103.02
+ },
+ {
+  "word": "media",
+  "start": 103.02,
+  "end": 103.35
+ },
+ {
+  "word": "cuadra",
+  "start": 103.35,
+  "end": 103.84
+ },
+ {
+  "word": "Mismos",
+  "start": 104.0,
+  "end": 104.53
+ },
+ {
+  "word": "tacos",
+  "start": 104.53,
+  "end": 105.12
+ },
+ {
+  "word": "mismo",
+  "start": 105.24,
+  "end": 105.75
+ },
+ {
+  "word": "precio",
+  "start": 105.75,
+  "end": 106.28
+ },
+ {
+  "word": "otra",
+  "start": 106.45,
+  "end": 106.76
+ },
+ {
+  "word": "pintura",
+  "start": 106.76,
+  "end": 107.35
+ },
+ {
+  "word": "Es",
+  "start": 107.75,
+  "end": 107.99
+ },
+ {
+  "word": "una",
+  "start": 107.99,
+  "end": 108.17
+ },
+ {
+  "word": "escena",
+  "start": 108.17,
+  "end": 108.49
+ },
+ {
+  "word": "conocida",
+  "start": 108.49,
+  "end": 109.2
+ },
+ {
+  "word": "en",
+  "start": 109.31,
+  "end": 109.44
+ },
+ {
+  "word": "la",
+  "start": 109.44,
+  "end": 109.57
+ },
+ {
+  "word": "calle",
+  "start": 109.57,
+  "end": 109.93
+ },
+ {
+  "word": "donde",
+  "start": 109.93,
+  "end": 110.17
+ },
+ {
+  "word": "funciona",
+  "start": 110.17,
+  "end": 110.68
+ },
+ {
+  "word": "una",
+  "start": 110.68,
+  "end": 110.85
+ },
+ {
+  "word": "farmacia",
+  "start": 110.85,
+  "end": 111.64
+ },
+ {
+  "word": "una",
+  "start": 111.64,
+  "end": 111.83
+ },
+ {
+  "word": "est\u00e9tica",
+  "start": 111.83,
+  "end": 112.62
+ },
+ {
+  "word": "o",
+  "start": 112.62,
+  "end": 112.72
+ },
+ {
+  "word": "una",
+  "start": 112.72,
+  "end": 112.94
+ },
+ {
+  "word": "poller\u00eda",
+  "start": 112.94,
+  "end": 113.56
+ },
+ {
+  "word": "al",
+  "start": 113.68,
+  "end": 113.86
+ },
+ {
+  "word": "poco",
+  "start": 113.86,
+  "end": 114.15
+ },
+ {
+  "word": "tiempo",
+  "start": 114.15,
+  "end": 114.59
+ },
+ {
+  "word": "hay",
+  "start": 114.59,
+  "end": 114.75
+ },
+ {
+  "word": "tres",
+  "start": 114.75,
+  "end": 115.23
+ },
+ {
+  "word": "Y",
+  "start": 115.71,
+  "end": 115.77
+ },
+ {
+  "word": "entonces",
+  "start": 115.77,
+  "end": 116.27
+ },
+ {
+  "word": "surge",
+  "start": 116.27,
+  "end": 116.57
+ },
+ {
+  "word": "la",
+  "start": 116.57,
+  "end": 116.69
+ },
+ {
+  "word": "pregunta",
+  "start": 116.69,
+  "end": 117.18
+ },
+ {
+  "word": "que",
+  "start": 117.18,
+  "end": 117.33
+ },
+ {
+  "word": "decide",
+  "start": 117.33,
+  "end": 117.78
+ },
+ {
+  "word": "si",
+  "start": 117.78,
+  "end": 117.93
+ },
+ {
+  "word": "un",
+  "start": 117.93,
+  "end": 118.03
+ },
+ {
+  "word": "negocio",
+  "start": 118.03,
+  "end": 118.47
+ },
+ {
+  "word": "va",
+  "start": 118.47,
+  "end": 118.62
+ },
+ {
+  "word": "a",
+  "start": 118.62,
+  "end": 118.67
+ },
+ {
+  "word": "durar",
+  "start": 118.67,
+  "end": 119.08
+ },
+ {
+  "word": "qu\u00e9",
+  "start": 119.25,
+  "end": 119.4
+ },
+ {
+  "word": "tiene",
+  "start": 119.4,
+  "end": 119.78
+ },
+ {
+  "word": "este",
+  "start": 119.78,
+  "end": 120.06
+ },
+ {
+  "word": "que",
+  "start": 120.06,
+  "end": 120.17
+ },
+ {
+  "word": "el",
+  "start": 120.17,
+  "end": 120.32
+ },
+ {
+  "word": "de",
+  "start": 120.32,
+  "end": 120.39
+ },
+ {
+  "word": "enfrente",
+  "start": 120.39,
+  "end": 120.86
+ },
+ {
+  "word": "no",
+  "start": 120.86,
+  "end": 121.02
+ },
+ {
+  "word": "pueda",
+  "start": 121.02,
+  "end": 121.28
+ },
+ {
+  "word": "copiar",
+  "start": 121.28,
+  "end": 121.64
+ },
+ {
+  "word": "ma\u00f1ana",
+  "start": 121.64,
+  "end": 122.17
+ },
+ {
+  "word": "En",
+  "start": 122.62,
+  "end": 122.74
+ },
+ {
+  "word": "el",
+  "start": 122.74,
+  "end": 122.84
+ },
+ {
+  "word": "mundo",
+  "start": 122.84,
+  "end": 123.14
+ },
+ {
+  "word": "de",
+  "start": 123.14,
+  "end": 123.23
+ },
+ {
+  "word": "las",
+  "start": 123.23,
+  "end": 123.42
+ },
+ {
+  "word": "inversiones",
+  "start": 123.42,
+  "end": 124.21
+ },
+ {
+  "word": "a",
+  "start": 124.39,
+  "end": 124.47
+ },
+ {
+  "word": "esa",
+  "start": 124.47,
+  "end": 124.72
+ },
+ {
+  "word": "ventaja",
+  "start": 124.72,
+  "end": 125.24
+ },
+ {
+  "word": "se",
+  "start": 125.24,
+  "end": 125.4
+ },
+ {
+  "word": "le",
+  "start": 125.4,
+  "end": 125.52
+ },
+ {
+  "word": "llama",
+  "start": 125.52,
+  "end": 125.89
+ },
+ {
+  "word": "foso",
+  "start": 125.89,
+  "end": 126.54
+ },
+ {
+  "word": "como",
+  "start": 126.7,
+  "end": 126.95
+ },
+ {
+  "word": "el",
+  "start": 126.95,
+  "end": 127.04
+ },
+ {
+  "word": "agua",
+  "start": 127.04,
+  "end": 127.31
+ },
+ {
+  "word": "que",
+  "start": 127.31,
+  "end": 127.46
+ },
+ {
+  "word": "rodeaba",
+  "start": 127.46,
+  "end": 127.91
+ },
+ {
+  "word": "los",
+  "start": 127.91,
+  "end": 128.08
+ },
+ {
+  "word": "castillos",
+  "start": 128.08,
+  "end": 128.76
+ },
+ {
+  "word": "para",
+  "start": 128.76,
+  "end": 128.98
+ },
+ {
+  "word": "que",
+  "start": 128.98,
+  "end": 129.13
+ },
+ {
+  "word": "nadie",
+  "start": 129.13,
+  "end": 129.59
+ },
+ {
+  "word": "pudiera",
+  "start": 129.59,
+  "end": 129.99
+ },
+ {
+  "word": "entrar",
+  "start": 129.99,
+  "end": 130.49
+ },
+ {
+  "word": "Sin",
+  "start": 130.95,
+  "end": 131.24
+ },
+ {
+  "word": "foso",
+  "start": 131.24,
+  "end": 131.86
+ },
+ {
+  "word": "a",
+  "start": 131.86,
+  "end": 132.02
+ },
+ {
+  "word": "un",
+  "start": 132.02,
+  "end": 132.18
+ },
+ {
+  "word": "negocio",
+  "start": 132.18,
+  "end": 132.69
+ },
+ {
+  "word": "le",
+  "start": 132.69,
+  "end": 132.89
+ },
+ {
+  "word": "puede",
+  "start": 132.89,
+  "end": 133.15
+ },
+ {
+  "word": "ir",
+  "start": 133.15,
+  "end": 133.3
+ },
+ {
+  "word": "bien",
+  "start": 133.3,
+  "end": 133.53
+ },
+ {
+  "word": "un",
+  "start": 133.53,
+  "end": 133.69
+ },
+ {
+  "word": "tiempo",
+  "start": 133.69,
+  "end": 134.21
+ },
+ {
+  "word": "hasta",
+  "start": 134.39,
+  "end": 134.65
+ },
+ {
+  "word": "que",
+  "start": 134.65,
+  "end": 134.82
+ },
+ {
+  "word": "alguien",
+  "start": 134.82,
+  "end": 135.16
+ },
+ {
+  "word": "hace",
+  "start": 135.16,
+  "end": 135.38
+ },
+ {
+  "word": "lo",
+  "start": 135.38,
+  "end": 135.51
+ },
+ {
+  "word": "mismo",
+  "start": 135.51,
+  "end": 135.95
+ },
+ {
+  "word": "un",
+  "start": 135.95,
+  "end": 136.22
+ },
+ {
+  "word": "poco",
+  "start": 136.22,
+  "end": 136.51
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 136.51,
+  "end": 136.77
+ },
+ {
+  "word": "barato",
+  "start": 136.77,
+  "end": 137.27
+ },
+ {
+  "word": "Southwest",
+  "start": 137.79,
+  "end": 138.51
+ },
+ {
+  "word": "una",
+  "start": 138.72,
+  "end": 138.98
+ },
+ {
+  "word": "de",
+  "start": 138.98,
+  "end": 139.08
+ },
+ {
+  "word": "las",
+  "start": 139.08,
+  "end": 139.3
+ },
+ {
+  "word": "aerol\u00edneas",
+  "start": 139.3,
+  "end": 139.98
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 139.98,
+  "end": 140.34
+ },
+ {
+  "word": "grandes",
+  "start": 140.34,
+  "end": 140.8
+ },
+ {
+  "word": "de",
+  "start": 140.8,
+  "end": 140.89
+ },
+ {
+  "word": "Estados",
+  "start": 140.89,
+  "end": 141.36
+ },
+ {
+  "word": "Unidos",
+  "start": 141.36,
+  "end": 141.91
+ },
+ {
+  "word": "construy\u00f3",
+  "start": 142.05,
+  "end": 142.67
+ },
+ {
+  "word": "el",
+  "start": 142.67,
+  "end": 142.77
+ },
+ {
+  "word": "suyo",
+  "start": 142.77,
+  "end": 143.17
+ },
+ {
+  "word": "con",
+  "start": 143.17,
+  "end": 143.38
+ },
+ {
+  "word": "una",
+  "start": 143.38,
+  "end": 143.58
+ },
+ {
+  "word": "decisi\u00f3n",
+  "start": 143.58,
+  "end": 144.17
+ },
+ {
+  "word": "que",
+  "start": 144.17,
+  "end": 144.32
+ },
+ {
+  "word": "suena",
+  "start": 144.32,
+  "end": 144.76
+ },
+ {
+  "word": "aburrida",
+  "start": 144.76,
+  "end": 145.39
+ },
+ {
+  "word": "volar",
+  "start": 145.56,
+  "end": 145.96
+ },
+ {
+  "word": "solamente",
+  "start": 145.96,
+  "end": 146.68
+ },
+ {
+  "word": "aviones",
+  "start": 146.68,
+  "end": 147.2
+ },
+ {
+  "word": "Boeing",
+  "start": 147.2,
+  "end": 147.56
+ },
+ {
+  "word": "setecientos",
+  "start": 147.56,
+  "end": 148.39
+ },
+ {
+  "word": "treinta",
+  "start": 148.39,
+  "end": 148.71
+ },
+ {
+  "word": "y",
+  "start": 148.71,
+  "end": 148.79
+ },
+ {
+  "word": "siete",
+  "start": 148.79,
+  "end": 149.34
+ },
+ {
+  "word": "Con",
+  "start": 149.7,
+  "end": 149.9
+ },
+ {
+  "word": "un",
+  "start": 149.9,
+  "end": 150.01
+ },
+ {
+  "word": "solo",
+  "start": 150.01,
+  "end": 150.31
+ },
+ {
+  "word": "tipo",
+  "start": 150.31,
+  "end": 150.58
+ },
+ {
+  "word": "de",
+  "start": 150.58,
+  "end": 150.68
+ },
+ {
+  "word": "avi\u00f3n",
+  "start": 150.68,
+  "end": 151.18
+ },
+ {
+  "word": "sus",
+  "start": 151.36,
+  "end": 151.59
+ },
+ {
+  "word": "pilotos",
+  "start": 151.59,
+  "end": 152.08
+ },
+ {
+  "word": "pueden",
+  "start": 152.08,
+  "end": 152.35
+ },
+ {
+  "word": "volar",
+  "start": 152.35,
+  "end": 152.63
+ },
+ {
+  "word": "cualquiera",
+  "start": 152.63,
+  "end": 153.31
+ },
+ {
+  "word": "los",
+  "start": 153.45,
+  "end": 153.63
+ },
+ {
+  "word": "mec\u00e1nicos",
+  "start": 153.63,
+  "end": 154.21
+ },
+ {
+  "word": "se",
+  "start": 154.21,
+  "end": 154.33
+ },
+ {
+  "word": "especializan",
+  "start": 154.33,
+  "end": 155.09
+ },
+ {
+  "word": "en",
+  "start": 155.09,
+  "end": 155.18
+ },
+ {
+  "word": "un",
+  "start": 155.18,
+  "end": 155.3
+ },
+ {
+  "word": "modelo",
+  "start": 155.3,
+  "end": 155.84
+ },
+ {
+  "word": "y",
+  "start": 156.04,
+  "end": 156.1
+ },
+ {
+  "word": "los",
+  "start": 156.1,
+  "end": 156.31
+ },
+ {
+  "word": "repuestos",
+  "start": 156.31,
+  "end": 156.87
+ },
+ {
+  "word": "sirven",
+  "start": 156.87,
+  "end": 157.2
+ },
+ {
+  "word": "para",
+  "start": 157.2,
+  "end": 157.42
+ },
+ {
+  "word": "toda",
+  "start": 157.42,
+  "end": 157.73
+ },
+ {
+  "word": "la",
+  "start": 157.73,
+  "end": 157.85
+ },
+ {
+  "word": "flota",
+  "start": 157.85,
+  "end": 158.35
+ },
+ {
+  "word": "La",
+  "start": 158.73,
+  "end": 158.85
+ },
+ {
+  "word": "mexicana",
+  "start": 158.85,
+  "end": 159.3
+ },
+ {
+  "word": "Volaris",
+  "start": 159.3,
+  "end": 159.86
+ },
+ {
+  "word": "sigue",
+  "start": 159.86,
+  "end": 160.13
+ },
+ {
+  "word": "una",
+  "start": 160.13,
+  "end": 160.3
+ },
+ {
+  "word": "l\u00f3gica",
+  "start": 160.3,
+  "end": 160.72
+ },
+ {
+  "word": "parecida",
+  "start": 160.72,
+  "end": 161.42
+ },
+ {
+  "word": "con",
+  "start": 161.56,
+  "end": 161.75
+ },
+ {
+  "word": "todos",
+  "start": 161.75,
+  "end": 162.04
+ },
+ {
+  "word": "sus",
+  "start": 162.04,
+  "end": 162.24
+ },
+ {
+  "word": "aviones",
+  "start": 162.24,
+  "end": 162.67
+ },
+ {
+  "word": "de",
+  "start": 162.67,
+  "end": 162.77
+ },
+ {
+  "word": "una",
+  "start": 162.77,
+  "end": 162.97
+ },
+ {
+  "word": "misma",
+  "start": 162.97,
+  "end": 163.27
+ },
+ {
+  "word": "familia",
+  "start": 163.27,
+  "end": 163.81
+ },
+ {
+  "word": "la",
+  "start": 163.96,
+  "end": 164.18
+ },
+ {
+  "word": "Airbus",
+  "start": 164.18,
+  "end": 164.7
+ },
+ {
+  "word": "a",
+  "start": 164.7,
+  "end": 164.76
+ },
+ {
+  "word": "trescientos",
+  "start": 164.76,
+  "end": 165.36
+ },
+ {
+  "word": "veinte",
+  "start": 165.36,
+  "end": 165.86
+ },
+ {
+  "word": "Son",
+  "start": 166.02,
+  "end": 166.28
+ },
+ {
+  "word": "mil",
+  "start": 166.28,
+  "end": 166.47
+ },
+ {
+  "word": "ahorros",
+  "start": 166.47,
+  "end": 166.88
+ },
+ {
+  "word": "peque\u00f1os",
+  "start": 166.88,
+  "end": 167.38
+ },
+ {
+  "word": "que",
+  "start": 167.38,
+  "end": 167.51
+ },
+ {
+  "word": "nadie",
+  "start": 167.51,
+  "end": 167.86
+ },
+ {
+  "word": "copia",
+  "start": 167.86,
+  "end": 168.22
+ },
+ {
+  "word": "de",
+  "start": 168.22,
+  "end": 168.31
+ },
+ {
+  "word": "un",
+  "start": 168.31,
+  "end": 168.48
+ },
+ {
+  "word": "d\u00eda",
+  "start": 168.48,
+  "end": 168.69
+ },
+ {
+  "word": "para",
+  "start": 168.69,
+  "end": 168.88
+ },
+ {
+  "word": "otro",
+  "start": 168.88,
+  "end": 169.24
+ },
+ {
+  "word": "sin",
+  "start": 169.24,
+  "end": 169.46
+ },
+ {
+  "word": "cambiar",
+  "start": 169.46,
+  "end": 169.84
+ },
+ {
+  "word": "toda",
+  "start": 169.84,
+  "end": 170.15
+ },
+ {
+  "word": "su",
+  "start": 170.15,
+  "end": 170.3
+ },
+ {
+  "word": "empresa",
+  "start": 170.3,
+  "end": 170.86
+ },
+ {
+  "word": "El",
+  "start": 171.28,
+  "end": 171.44
+ },
+ {
+  "word": "de",
+  "start": 171.44,
+  "end": 171.53
+ },
+ {
+  "word": "McDonald's",
+  "start": 171.53,
+  "end": 172.19
+ },
+ {
+  "word": "es",
+  "start": 172.19,
+  "end": 172.45
+ },
+ {
+  "word": "todav\u00eda",
+  "start": 172.45,
+  "end": 172.9
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 172.9,
+  "end": 173.11
+ },
+ {
+  "word": "curioso",
+  "start": 173.11,
+  "end": 173.65
+ },
+ {
+  "word": "Alrededor",
+  "start": 174.18,
+  "end": 174.76
+ },
+ {
+  "word": "del",
+  "start": 174.76,
+  "end": 174.93
+ },
+ {
+  "word": "noventa",
+  "start": 174.93,
+  "end": 175.36
+ },
+ {
+  "word": "y",
+  "start": 175.36,
+  "end": 175.45
+ },
+ {
+  "word": "cinco",
+  "start": 175.45,
+  "end": 175.83
+ },
+ {
+  "word": "por",
+  "start": 175.83,
+  "end": 176.01
+ },
+ {
+  "word": "ciento",
+  "start": 176.01,
+  "end": 176.44
+ },
+ {
+  "word": "de",
+  "start": 176.44,
+  "end": 176.53
+ },
+ {
+  "word": "sus",
+  "start": 176.53,
+  "end": 176.77
+ },
+ {
+  "word": "restaurantes",
+  "start": 176.77,
+  "end": 177.52
+ },
+ {
+  "word": "en",
+  "start": 177.52,
+  "end": 177.61
+ },
+ {
+  "word": "el",
+  "start": 177.61,
+  "end": 177.71
+ },
+ {
+  "word": "mundo",
+  "start": 177.71,
+  "end": 178.07
+ },
+ {
+  "word": "los",
+  "start": 178.07,
+  "end": 178.28
+ },
+ {
+  "word": "operan",
+  "start": 178.28,
+  "end": 178.68
+ },
+ {
+  "word": "franquiciatarios",
+  "start": 178.68,
+  "end": 179.71
+ },
+ {
+  "word": "y",
+  "start": 179.89,
+  "end": 179.99
+ },
+ {
+  "word": "en",
+  "start": 179.99,
+  "end": 180.09
+ },
+ {
+  "word": "muchos",
+  "start": 180.09,
+  "end": 180.47
+ },
+ {
+  "word": "casos",
+  "start": 180.47,
+  "end": 181.01
+ },
+ {
+  "word": "McDonald's",
+  "start": 181.17,
+  "end": 181.89
+ },
+ {
+  "word": "es",
+  "start": 181.89,
+  "end": 182.08
+ },
+ {
+  "word": "due\u00f1o",
+  "start": 182.08,
+  "end": 182.43
+ },
+ {
+  "word": "del",
+  "start": 182.43,
+  "end": 182.6
+ },
+ {
+  "word": "terreno",
+  "start": 182.6,
+  "end": 183.17
+ },
+ {
+  "word": "o",
+  "start": 183.26,
+  "end": 183.35
+ },
+ {
+  "word": "lo",
+  "start": 183.35,
+  "end": 183.55
+ },
+ {
+  "word": "tiene",
+  "start": 183.55,
+  "end": 183.83
+ },
+ {
+  "word": "arrendado",
+  "start": 183.83,
+  "end": 184.43
+ },
+ {
+  "word": "as\u00ed",
+  "start": 184.63,
+  "end": 184.9
+ },
+ {
+  "word": "que",
+  "start": 184.9,
+  "end": 185.03
+ },
+ {
+  "word": "adem\u00e1s",
+  "start": 185.03,
+  "end": 185.43
+ },
+ {
+  "word": "de",
+  "start": 185.43,
+  "end": 185.54
+ },
+ {
+  "word": "regal\u00edas",
+  "start": 185.54,
+  "end": 186.19
+ },
+ {
+  "word": "cobra",
+  "start": 186.19,
+  "end": 186.54
+ },
+ {
+  "word": "renta",
+  "start": 186.54,
+  "end": 187.03
+ },
+ {
+  "word": "Seg\u00fan",
+  "start": 187.44,
+  "end": 187.8
+ },
+ {
+  "word": "su",
+  "start": 187.8,
+  "end": 187.94
+ },
+ {
+  "word": "reporte",
+  "start": 187.94,
+  "end": 188.45
+ },
+ {
+  "word": "de",
+  "start": 188.45,
+  "end": 188.57
+ },
+ {
+  "word": "dos",
+  "start": 188.57,
+  "end": 188.75
+ },
+ {
+  "word": "mil",
+  "start": 188.75,
+  "end": 188.96
+ },
+ {
+  "word": "veintitr\u00e9s",
+  "start": 188.96,
+  "end": 189.7
+ },
+ {
+  "word": "unos",
+  "start": 189.84,
+  "end": 190.16
+ },
+ {
+  "word": "seis",
+  "start": 190.16,
+  "end": 190.49
+ },
+ {
+  "word": "de",
+  "start": 190.49,
+  "end": 190.6
+ },
+ {
+  "word": "cada",
+  "start": 190.6,
+  "end": 190.9
+ },
+ {
+  "word": "diez",
+  "start": 190.9,
+  "end": 191.19
+ },
+ {
+  "word": "d\u00f3lares",
+  "start": 191.19,
+  "end": 191.6
+ },
+ {
+  "word": "de",
+  "start": 191.6,
+  "end": 191.7
+ },
+ {
+  "word": "sus",
+  "start": 191.7,
+  "end": 191.9
+ },
+ {
+  "word": "ingresos",
+  "start": 191.9,
+  "end": 192.45
+ },
+ {
+  "word": "vinieron",
+  "start": 192.45,
+  "end": 192.91
+ },
+ {
+  "word": "de",
+  "start": 192.91,
+  "end": 193.06
+ },
+ {
+  "word": "esas",
+  "start": 193.06,
+  "end": 193.35
+ },
+ {
+  "word": "franquicias",
+  "start": 193.35,
+  "end": 194.09
+ },
+ {
+  "word": "A",
+  "start": 194.54,
+  "end": 194.65
+ },
+ {
+  "word": "Harry",
+  "start": 194.65,
+  "end": 194.95
+ },
+ {
+  "word": "Sonneborn",
+  "start": 194.95,
+  "end": 195.58
+ },
+ {
+  "word": "uno",
+  "start": 195.58,
+  "end": 195.82
+ },
+ {
+  "word": "de",
+  "start": 195.82,
+  "end": 195.92
+ },
+ {
+  "word": "sus",
+  "start": 195.92,
+  "end": 196.1
+ },
+ {
+  "word": "primeros",
+  "start": 196.1,
+  "end": 196.49
+ },
+ {
+  "word": "directivos",
+  "start": 196.49,
+  "end": 197.15
+ },
+ {
+  "word": "se",
+  "start": 197.4,
+  "end": 197.53
+ },
+ {
+  "word": "le",
+  "start": 197.53,
+  "end": 197.64
+ },
+ {
+  "word": "atribuye",
+  "start": 197.64,
+  "end": 198.14
+ },
+ {
+  "word": "una",
+  "start": 198.14,
+  "end": 198.31
+ },
+ {
+  "word": "frase",
+  "start": 198.31,
+  "end": 198.66
+ },
+ {
+  "word": "que",
+  "start": 198.66,
+  "end": 198.78
+ },
+ {
+  "word": "resume",
+  "start": 198.78,
+  "end": 199.18
+ },
+ {
+  "word": "la",
+  "start": 199.18,
+  "end": 199.3
+ },
+ {
+  "word": "idea",
+  "start": 199.3,
+  "end": 199.67
+ },
+ {
+  "word": "el",
+  "start": 199.84,
+  "end": 200.02
+ },
+ {
+  "word": "negocio",
+  "start": 200.02,
+  "end": 200.49
+ },
+ {
+  "word": "de",
+  "start": 200.49,
+  "end": 200.57
+ },
+ {
+  "word": "McDonald's",
+  "start": 200.57,
+  "end": 201.29
+ },
+ {
+  "word": "no",
+  "start": 201.29,
+  "end": 201.5
+ },
+ {
+  "word": "son",
+  "start": 201.5,
+  "end": 201.73
+ },
+ {
+  "word": "las",
+  "start": 201.73,
+  "end": 201.92
+ },
+ {
+  "word": "hamburguesas",
+  "start": 201.92,
+  "end": 202.66
+ },
+ {
+  "word": "son",
+  "start": 202.79,
+  "end": 203.13
+ },
+ {
+  "word": "los",
+  "start": 203.13,
+  "end": 203.31
+ },
+ {
+  "word": "bienes",
+  "start": 203.31,
+  "end": 203.72
+ },
+ {
+  "word": "ra\u00edces",
+  "start": 203.72,
+  "end": 204.31
+ },
+ {
+  "word": "Una",
+  "start": 204.75,
+  "end": 205.03
+ },
+ {
+  "word": "hamburguesa",
+  "start": 205.03,
+  "end": 205.7
+ },
+ {
+  "word": "la",
+  "start": 205.7,
+  "end": 205.83
+ },
+ {
+  "word": "copia",
+  "start": 205.83,
+  "end": 206.22
+ },
+ {
+  "word": "cualquiera",
+  "start": 206.22,
+  "end": 206.87
+ },
+ {
+  "word": "Las",
+  "start": 207.06,
+  "end": 207.29
+ },
+ {
+  "word": "mejores",
+  "start": 207.29,
+  "end": 207.72
+ },
+ {
+  "word": "esquinas",
+  "start": 207.72,
+  "end": 208.18
+ },
+ {
+  "word": "de",
+  "start": 208.18,
+  "end": 208.27
+ },
+ {
+  "word": "miles",
+  "start": 208.27,
+  "end": 208.61
+ },
+ {
+  "word": "de",
+  "start": 208.61,
+  "end": 208.72
+ },
+ {
+  "word": "ciudades",
+  "start": 208.72,
+  "end": 209.42
+ },
+ {
+  "word": "no",
+  "start": 209.51,
+  "end": 209.83
+ },
+ {
+  "word": "Carlos",
+  "start": 210.18,
+  "end": 210.6
+ },
+ {
+  "word": "no",
+  "start": 210.6,
+  "end": 210.76
+ },
+ {
+  "word": "puede",
+  "start": 210.76,
+  "end": 211.0
+ },
+ {
+  "word": "comprar",
+  "start": 211.0,
+  "end": 211.38
+ },
+ {
+  "word": "esquinas",
+  "start": 211.38,
+  "end": 211.98
+ },
+ {
+  "word": "pero",
+  "start": 212.12,
+  "end": 212.32
+ },
+ {
+  "word": "s\u00ed",
+  "start": 212.32,
+  "end": 212.55
+ },
+ {
+  "word": "tiene",
+  "start": 212.55,
+  "end": 212.8
+ },
+ {
+  "word": "un",
+  "start": 212.8,
+  "end": 212.9
+ },
+ {
+  "word": "foso",
+  "start": 212.9,
+  "end": 213.24
+ },
+ {
+  "word": "en",
+  "start": 213.24,
+  "end": 213.33
+ },
+ {
+  "word": "chiquito",
+  "start": 213.33,
+  "end": 213.89
+ },
+ {
+  "word": "Tiene",
+  "start": 214.2,
+  "end": 214.43
+ },
+ {
+  "word": "un",
+  "start": 214.43,
+  "end": 214.53
+ },
+ {
+  "word": "acuerdo",
+  "start": 214.53,
+  "end": 214.99
+ },
+ {
+  "word": "con",
+  "start": 214.99,
+  "end": 215.16
+ },
+ {
+  "word": "unas",
+  "start": 215.16,
+  "end": 215.4
+ },
+ {
+  "word": "canchas",
+  "start": 215.4,
+  "end": 215.78
+ },
+ {
+  "word": "de",
+  "start": 215.78,
+  "end": 215.87
+ },
+ {
+  "word": "f\u00fatbol",
+  "start": 215.87,
+  "end": 216.33
+ },
+ {
+  "word": "que",
+  "start": 216.33,
+  "end": 216.44
+ },
+ {
+  "word": "le",
+  "start": 216.44,
+  "end": 216.58
+ },
+ {
+  "word": "dan",
+  "start": 216.58,
+  "end": 216.76
+ },
+ {
+  "word": "el",
+  "start": 216.76,
+  "end": 216.85
+ },
+ {
+  "word": "lugar",
+  "start": 216.85,
+  "end": 217.19
+ },
+ {
+  "word": "cada",
+  "start": 217.19,
+  "end": 217.47
+ },
+ {
+  "word": "fin",
+  "start": 217.47,
+  "end": 217.68
+ },
+ {
+  "word": "de",
+  "start": 217.68,
+  "end": 217.75
+ },
+ {
+  "word": "semana",
+  "start": 217.75,
+  "end": 218.24
+ },
+ {
+  "word": "donde",
+  "start": 218.39,
+  "end": 218.69
+ },
+ {
+  "word": "el",
+  "start": 218.69,
+  "end": 218.8
+ },
+ {
+  "word": "otro",
+  "start": 218.8,
+  "end": 219.03
+ },
+ {
+  "word": "cami\u00f3n",
+  "start": 219.03,
+  "end": 219.4
+ },
+ {
+  "word": "no",
+  "start": 219.4,
+  "end": 219.57
+ },
+ {
+  "word": "puede",
+  "start": 219.57,
+  "end": 219.8
+ },
+ {
+  "word": "entrar",
+  "start": 219.8,
+  "end": 220.23
+ },
+ {
+  "word": "Tiene",
+  "start": 220.66,
+  "end": 220.9
+ },
+ {
+  "word": "clientes",
+  "start": 220.9,
+  "end": 221.56
+ },
+ {
+  "word": "que",
+  "start": 221.56,
+  "end": 221.66
+ },
+ {
+  "word": "lo",
+  "start": 221.66,
+  "end": 221.79
+ },
+ {
+  "word": "saludan",
+  "start": 221.79,
+  "end": 222.23
+ },
+ {
+  "word": "por",
+  "start": 222.23,
+  "end": 222.38
+ },
+ {
+  "word": "su",
+  "start": 222.38,
+  "end": 222.51
+ },
+ {
+  "word": "nombre",
+  "start": 222.51,
+  "end": 223.02
+ },
+ {
+  "word": "Y",
+  "start": 223.31,
+  "end": 223.41
+ },
+ {
+  "word": "tiene",
+  "start": 223.41,
+  "end": 223.66
+ },
+ {
+  "word": "una",
+  "start": 223.66,
+  "end": 223.84
+ },
+ {
+  "word": "salsa",
+  "start": 223.84,
+  "end": 224.37
+ },
+ {
+  "word": "que",
+  "start": 224.5,
+  "end": 224.65
+ },
+ {
+  "word": "a",
+  "start": 224.65,
+  "end": 224.68
+ },
+ {
+  "word": "nadie",
+  "start": 224.68,
+  "end": 225.07
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 225.07,
+  "end": 225.5
+ },
+ {
+  "word": "le",
+  "start": 225.68,
+  "end": 225.8
+ },
+ {
+  "word": "sale",
+  "start": 225.8,
+  "end": 226.11
+ },
+ {
+  "word": "igual",
+  "start": 226.11,
+  "end": 226.61
+ },
+ {
+  "word": "Nada",
+  "start": 227.09,
+  "end": 227.5
+ },
+ {
+  "word": "de",
+  "start": 227.5,
+  "end": 227.76
+ },
+ {
+  "word": "eso",
+  "start": 227.76,
+  "end": 228.03
+ },
+ {
+  "word": "aparece",
+  "start": 228.03,
+  "end": 228.56
+ },
+ {
+  "word": "en",
+  "start": 228.56,
+  "end": 228.72
+ },
+ {
+  "word": "su",
+  "start": 228.72,
+  "end": 228.89
+ },
+ {
+  "word": "libreta",
+  "start": 228.89,
+  "end": 229.42
+ },
+ {
+  "word": "como",
+  "start": 229.42,
+  "end": 229.72
+ },
+ {
+  "word": "un",
+  "start": 229.72,
+  "end": 229.85
+ },
+ {
+  "word": "n\u00famero",
+  "start": 229.85,
+  "end": 230.4
+ },
+ {
+  "word": "pero",
+  "start": 230.65,
+  "end": 230.88
+ },
+ {
+  "word": "es",
+  "start": 230.88,
+  "end": 231.01
+ },
+ {
+  "word": "lo",
+  "start": 231.01,
+  "end": 231.13
+ },
+ {
+  "word": "que",
+  "start": 231.13,
+  "end": 231.33
+ },
+ {
+  "word": "hace",
+  "start": 231.33,
+  "end": 231.64
+ },
+ {
+  "word": "que",
+  "start": 231.64,
+  "end": 231.75
+ },
+ {
+  "word": "el",
+  "start": 231.75,
+  "end": 231.9
+ },
+ {
+  "word": "cliente",
+  "start": 231.9,
+  "end": 232.41
+ },
+ {
+  "word": "de",
+  "start": 232.41,
+  "end": 232.5
+ },
+ {
+  "word": "los",
+  "start": 232.5,
+  "end": 232.74
+ },
+ {
+  "word": "viernes",
+  "start": 232.74,
+  "end": 233.32
+ },
+ {
+  "word": "no",
+  "start": 233.51,
+  "end": 233.68
+ },
+ {
+  "word": "se",
+  "start": 233.68,
+  "end": 233.84
+ },
+ {
+  "word": "cambie",
+  "start": 233.84,
+  "end": 234.3
+ },
+ {
+  "word": "al",
+  "start": 234.3,
+  "end": 234.41
+ },
+ {
+  "word": "de",
+  "start": 234.41,
+  "end": 234.51
+ },
+ {
+  "word": "enfrente",
+  "start": 234.51,
+  "end": 235.07
+ },
+ {
+  "word": "por",
+  "start": 235.07,
+  "end": 235.28
+ },
+ {
+  "word": "ahorrarse",
+  "start": 235.28,
+  "end": 235.91
+ },
+ {
+  "word": "unas",
+  "start": 235.91,
+  "end": 236.22
+ },
+ {
+  "word": "monedas",
+  "start": 236.22,
+  "end": 236.91
+ },
+ {
+  "word": "Dos",
+  "start": 237.33,
+  "end": 237.62
+ },
+ {
+  "word": "a\u00f1os",
+  "start": 237.62,
+  "end": 237.87
+ },
+ {
+  "word": "despu\u00e9s",
+  "start": 237.87,
+  "end": 238.48
+ },
+ {
+  "word": "a",
+  "start": 238.66,
+  "end": 238.75
+ },
+ {
+  "word": "Carlos",
+  "start": 238.75,
+  "end": 239.2
+ },
+ {
+  "word": "le",
+  "start": 239.2,
+  "end": 239.32
+ },
+ {
+  "word": "llega",
+  "start": 239.32,
+  "end": 239.59
+ },
+ {
+  "word": "la",
+  "start": 239.59,
+  "end": 239.71
+ },
+ {
+  "word": "duda",
+  "start": 239.71,
+  "end": 239.99
+ },
+ {
+  "word": "de",
+  "start": 239.99,
+  "end": 240.1
+ },
+ {
+  "word": "todo",
+  "start": 240.1,
+  "end": 240.39
+ },
+ {
+  "word": "negocio",
+  "start": 240.39,
+  "end": 240.83
+ },
+ {
+  "word": "que",
+  "start": 240.83,
+  "end": 240.93
+ },
+ {
+  "word": "funciona",
+  "start": 240.93,
+  "end": 241.59
+ },
+ {
+  "word": "un",
+  "start": 241.74,
+  "end": 241.9
+ },
+ {
+  "word": "segundo",
+  "start": 241.9,
+  "end": 242.32
+ },
+ {
+  "word": "cami\u00f3n",
+  "start": 242.32,
+  "end": 242.81
+ },
+ {
+  "word": "Y",
+  "start": 242.99,
+  "end": 243.11
+ },
+ {
+  "word": "con",
+  "start": 243.11,
+  "end": 243.32
+ },
+ {
+  "word": "ella",
+  "start": 243.32,
+  "end": 243.67
+ },
+ {
+  "word": "una",
+  "start": 243.79,
+  "end": 244.0
+ },
+ {
+  "word": "palabra",
+  "start": 244.0,
+  "end": 244.42
+ },
+ {
+  "word": "que",
+  "start": 244.42,
+  "end": 244.56
+ },
+ {
+  "word": "casi",
+  "start": 244.56,
+  "end": 244.88
+ },
+ {
+  "word": "nadie",
+  "start": 244.88,
+  "end": 245.21
+ },
+ {
+  "word": "explica",
+  "start": 245.21,
+  "end": 245.65
+ },
+ {
+  "word": "bien",
+  "start": 245.65,
+  "end": 246.01
+ },
+ {
+  "word": "apalancamiento",
+  "start": 246.21,
+  "end": 247.23
+ },
+ {
+  "word": "Apalancarse",
+  "start": 247.67,
+  "end": 248.56
+ },
+ {
+  "word": "es",
+  "start": 248.56,
+  "end": 248.78
+ },
+ {
+  "word": "usar",
+  "start": 248.78,
+  "end": 249.06
+ },
+ {
+  "word": "algo",
+  "start": 249.06,
+  "end": 249.37
+ },
+ {
+  "word": "que",
+  "start": 249.37,
+  "end": 249.51
+ },
+ {
+  "word": "no",
+  "start": 249.51,
+  "end": 249.71
+ },
+ {
+  "word": "es",
+  "start": 249.71,
+  "end": 249.84
+ },
+ {
+  "word": "propio",
+  "start": 249.84,
+  "end": 250.27
+ },
+ {
+  "word": "para",
+  "start": 250.27,
+  "end": 250.49
+ },
+ {
+  "word": "hacer",
+  "start": 250.49,
+  "end": 250.77
+ },
+ {
+  "word": "m\u00e1s",
+  "start": 250.77,
+  "end": 251.08
+ },
+ {
+  "word": "de",
+  "start": 251.08,
+  "end": 251.18
+ },
+ {
+  "word": "lo",
+  "start": 251.18,
+  "end": 251.3
+ },
+ {
+  "word": "que",
+  "start": 251.3,
+  "end": 251.46
+ },
+ {
+  "word": "uno",
+  "start": 251.46,
+  "end": 251.76
+ },
+ {
+  "word": "podr\u00eda",
+  "start": 251.76,
+  "end": 252.16
+ },
+ {
+  "word": "solo",
+  "start": 252.16,
+  "end": 252.6
+ },
+ {
+  "word": "Puede",
+  "start": 252.79,
+  "end": 253.03
+ },
+ {
+  "word": "ser",
+  "start": 253.03,
+  "end": 253.24
+ },
+ {
+  "word": "dinero",
+  "start": 253.24,
+  "end": 253.61
+ },
+ {
+  "word": "prestado",
+  "start": 253.61,
+  "end": 254.26
+ },
+ {
+  "word": "el",
+  "start": 254.49,
+  "end": 254.68
+ },
+ {
+  "word": "tiempo",
+  "start": 254.68,
+  "end": 255.06
+ },
+ {
+  "word": "de",
+  "start": 255.06,
+  "end": 255.16
+ },
+ {
+  "word": "otras",
+  "start": 255.16,
+  "end": 255.51
+ },
+ {
+  "word": "personas",
+  "start": 255.51,
+  "end": 256.22
+ },
+ {
+  "word": "o",
+  "start": 256.41,
+  "end": 256.46
+ },
+ {
+  "word": "un",
+  "start": 256.46,
+  "end": 256.67
+ },
+ {
+  "word": "sistema",
+  "start": 256.67,
+  "end": 257.24
+ },
+ {
+  "word": "que",
+  "start": 257.24,
+  "end": 257.39
+ },
+ {
+  "word": "funciona",
+  "start": 257.39,
+  "end": 257.97
+ },
+ {
+  "word": "sin",
+  "start": 257.97,
+  "end": 258.22
+ },
+ {
+  "word": "uno",
+  "start": 258.22,
+  "end": 258.56
+ },
+ {
+  "word": "Un",
+  "start": 258.95,
+  "end": 259.16
+ },
+ {
+  "word": "pr\u00e9stamo",
+  "start": 259.16,
+  "end": 259.62
+ },
+ {
+  "word": "para",
+  "start": 259.62,
+  "end": 259.79
+ },
+ {
+  "word": "el",
+  "start": 259.79,
+  "end": 259.9
+ },
+ {
+  "word": "segundo",
+  "start": 259.9,
+  "end": 260.33
+ },
+ {
+  "word": "cami\u00f3n",
+  "start": 260.33,
+  "end": 260.9
+ },
+ {
+  "word": "es",
+  "start": 260.9,
+  "end": 261.3
+ },
+ {
+  "word": "apalancamiento",
+  "start": 261.3,
+  "end": 262.17
+ },
+ {
+  "word": "financiero",
+  "start": 262.17,
+  "end": 262.84
+ },
+ {
+  "word": "si",
+  "start": 263.07,
+  "end": 263.24
+ },
+ {
+  "word": "vende",
+  "start": 263.24,
+  "end": 263.55
+ },
+ {
+  "word": "tan",
+  "start": 263.55,
+  "end": 263.77
+ },
+ {
+  "word": "bien",
+  "start": 263.77,
+  "end": 264.01
+ },
+ {
+  "word": "como",
+  "start": 264.01,
+  "end": 264.23
+ },
+ {
+  "word": "el",
+  "start": 264.23,
+  "end": 264.31
+ },
+ {
+  "word": "primero",
+  "start": 264.31,
+  "end": 264.82
+ },
+ {
+  "word": "el",
+  "start": 264.96,
+  "end": 265.09
+ },
+ {
+  "word": "negocio",
+  "start": 265.09,
+  "end": 265.52
+ },
+ {
+  "word": "crece",
+  "start": 265.52,
+  "end": 265.88
+ },
+ {
+  "word": "sin",
+  "start": 265.88,
+  "end": 266.08
+ },
+ {
+  "word": "que",
+  "start": 266.08,
+  "end": 266.19
+ },
+ {
+  "word": "Carlos",
+  "start": 266.19,
+  "end": 266.64
+ },
+ {
+  "word": "haya",
+  "start": 266.64,
+  "end": 266.87
+ },
+ {
+  "word": "puesto",
+  "start": 266.87,
+  "end": 267.25
+ },
+ {
+  "word": "todo",
+  "start": 267.25,
+  "end": 267.54
+ },
+ {
+  "word": "el",
+  "start": 267.54,
+  "end": 267.62
+ },
+ {
+  "word": "dinero",
+  "start": 267.62,
+  "end": 267.97
+ },
+ {
+  "word": "de",
+  "start": 267.97,
+  "end": 268.07
+ },
+ {
+  "word": "su",
+  "start": 268.07,
+  "end": 268.21
+ },
+ {
+  "word": "bolsa",
+  "start": 268.21,
+  "end": 268.64
+ },
+ {
+  "word": "Pero",
+  "start": 268.86,
+  "end": 269.08
+ },
+ {
+  "word": "la",
+  "start": 269.08,
+  "end": 269.18
+ },
+ {
+  "word": "palanca",
+  "start": 269.18,
+  "end": 269.63
+ },
+ {
+  "word": "empuja",
+  "start": 269.63,
+  "end": 270.13
+ },
+ {
+  "word": "hacia",
+  "start": 270.13,
+  "end": 270.39
+ },
+ {
+  "word": "los",
+  "start": 270.39,
+  "end": 270.58
+ },
+ {
+  "word": "dos",
+  "start": 270.58,
+  "end": 270.8
+ },
+ {
+  "word": "lados",
+  "start": 270.8,
+  "end": 271.3
+ },
+ {
+  "word": "Si",
+  "start": 271.76,
+  "end": 271.94
+ },
+ {
+  "word": "vende",
+  "start": 271.94,
+  "end": 272.2
+ },
+ {
+  "word": "la",
+  "start": 272.2,
+  "end": 272.31
+ },
+ {
+  "word": "mitad",
+  "start": 272.31,
+  "end": 272.64
+ },
+ {
+  "word": "de",
+  "start": 272.64,
+  "end": 272.75
+ },
+ {
+  "word": "lo",
+  "start": 272.75,
+  "end": 272.84
+ },
+ {
+  "word": "esperado",
+  "start": 272.84,
+  "end": 273.53
+ },
+ {
+  "word": "la",
+  "start": 273.53,
+  "end": 273.73
+ },
+ {
+  "word": "cuota",
+  "start": 273.73,
+  "end": 274.07
+ },
+ {
+  "word": "del",
+  "start": 274.07,
+  "end": 274.24
+ },
+ {
+  "word": "pr\u00e9stamo",
+  "start": 274.24,
+  "end": 274.7
+ },
+ {
+  "word": "llega",
+  "start": 274.7,
+  "end": 274.97
+ },
+ {
+  "word": "igual",
+  "start": 274.97,
+  "end": 275.43
+ },
+ {
+  "word": "y",
+  "start": 275.59,
+  "end": 275.68
+ },
+ {
+  "word": "en",
+  "start": 275.68,
+  "end": 275.82
+ },
+ {
+  "word": "buena",
+  "start": 275.82,
+  "end": 276.06
+ },
+ {
+  "word": "parte",
+  "start": 276.06,
+  "end": 276.39
+ },
+ {
+  "word": "de",
+  "start": 276.39,
+  "end": 276.48
+ },
+ {
+  "word": "Latinoam\u00e9rica",
+  "start": 276.48,
+  "end": 277.37
+ },
+ {
+  "word": "donde",
+  "start": 277.37,
+  "end": 277.69
+ },
+ {
+  "word": "los",
+  "start": 277.69,
+  "end": 277.88
+ },
+ {
+  "word": "cr\u00e9ditos",
+  "start": 277.88,
+  "end": 278.36
+ },
+ {
+  "word": "para",
+  "start": 278.36,
+  "end": 278.55
+ },
+ {
+  "word": "negocios",
+  "start": 278.55,
+  "end": 279.01
+ },
+ {
+  "word": "peque\u00f1os",
+  "start": 279.01,
+  "end": 279.53
+ },
+ {
+  "word": "suelen",
+  "start": 279.53,
+  "end": 279.83
+ },
+ {
+  "word": "ser",
+  "start": 279.83,
+  "end": 280.01
+ },
+ {
+  "word": "caros",
+  "start": 280.01,
+  "end": 280.51
+ },
+ {
+  "word": "esa",
+  "start": 280.66,
+  "end": 280.92
+ },
+ {
+  "word": "cuota",
+  "start": 280.92,
+  "end": 281.3
+ },
+ {
+  "word": "puede",
+  "start": 281.3,
+  "end": 281.54
+ },
+ {
+  "word": "hundir",
+  "start": 281.54,
+  "end": 281.84
+ },
+ {
+  "word": "tambi\u00e9n",
+  "start": 281.84,
+  "end": 282.25
+ },
+ {
+  "word": "al",
+  "start": 282.25,
+  "end": 282.37
+ },
+ {
+  "word": "primero",
+  "start": 282.37,
+  "end": 282.88
+ }
+]

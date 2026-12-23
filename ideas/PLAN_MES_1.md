@@ -1,7 +1,7 @@
 # PLAN MES 1 — PRUEBA DE FORMATOS: 4–5 videos por semana (rotación de formatos)
-Cambio del usuario (2026-12-15): de 1 video diario a 4–5 por semana, alternando semanas de 5 y de 4 videos. Motivo: la frecuencia de subida no humana es una señal de riesgo (ERRORES_A_EVITAR.md, sección H).
+Cambio del usuario (2026-12-15): de 1 video diario a 4–5 por semana, alternando semanas de 5 y de 4 videos. Motivo: la frecuencia de subida no humana es una señal de riesgo.
 Los TÍTULOS LOS ELIGE EL USUARIO. Formatos: FORMATOS_CANAL.md.
-Salvaguardas: cada video con guion, estructura, fórmula de título y miniatura propios (secciones F, G y H). Revisión de frases con tools/ngram.py. Verificación de datos siempre. Un viral nunca se replica en formato. Bajar el ritmo ante cualquier señal (anuncios limitados, contenido reutilizado, caída de retención). Si no hay reserva, la fecha se corre; nunca se sube un video a medias.
+Salvaguardas: cada video con guion, estructura, fórmula de título y miniatura propios. Revisión de frases con tools/ngram.py. Verificación de datos siempre. Un viral nunca se replica en formato. Bajar el ritmo ante cualquier señal (anuncios limitados, contenido reutilizado, caída de retención). Si no hay reserva, la fecha se corre; nunca se sube un video a medias.
 Medir por formato: vistas a 48 h y a 7 días, CTR, retención, suscriptores y comentarios.
 Total: 18 videos del 15 dic al 13 ene. Cada formato sale 2–3 veces. Después del mes: volver a 3 por semana con los formatos ganadores.
 

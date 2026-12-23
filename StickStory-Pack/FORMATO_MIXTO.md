@@ -16,7 +16,7 @@ Escena de referencia: `00-setup/engine/src/videos/mixto/MixTest.tsx` (prueba de 
 4. **Ritmo:** un corte cada 2–4 segundos. Una imagen puede usarse en 2 planos con encuadres distintos (general y luego detalle).
 5. **Sin música y sin sonidos de transición** (whoosh o pop en los cortes entre imágenes): la música la pone el usuario. **Los efectos de acción SÍ van siempre** (monedas, caja registradora, sellos, tic-tac, papel, chirridos, clics, ambiente suave): el usuario los quiere. Se definen en una composición de audio aparte (`P1Audio`) y se mezclan con la voz.
 6. **Footage real:** clips con licencia comercial, recortados a 16:9 si son verticales. Encuadrar para ocultar marcas, logotipos y caras cuando se pueda.
-7. Los guiones siguen GUIA_ESTILO_GUION (reglas 14–22: no repetir negocios, 2–3 opiniones, ninguna recomendación).
+7. Los guiones siguen GUIA_ESTILO_GUION y las reglas de CLAUDE.md.
 
 ## Entrega por partes
 Por cada parte del video el usuario manda las imágenes de Flow (nombradas con su código), los clips reales y el audio (inglés v4 y/o español v2). Yo armo STICKMAN, cortes y movimientos, y renderizo.

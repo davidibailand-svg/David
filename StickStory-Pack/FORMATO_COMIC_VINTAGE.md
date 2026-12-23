@@ -2,7 +2,7 @@
 
 Formato visual para las biografías "¿Y si hubieras nacido como…?" / "What If You Were Born As…?".
 Escena de referencia aprobada: `00-setup/engine/src/videos/born/BornTest.tsx` (prueba de 10 s, render `prueba_born_10s.mp4`).
-Guion: regla 20 de `GUIA_ESTILO_GUION.md` (molde Born in Lore, pero estructura propia en cada video).
+Guion: regla "biografías" de `GUIA_ESTILO_GUION.md` (molde Born in Lore, pero estructura propia en cada video).
 
 ## 1. Look general
 - Ilustración de cómic antiguo: paleta desaturada y cálida, contorno de tinta delgado (INK `#1d1712`, 3–4 px), sombras de cel duras (manchas negras al 12–18 % de opacidad, sin degradados en los personajes).

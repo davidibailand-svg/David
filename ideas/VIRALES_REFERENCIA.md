@@ -1,5 +1,6 @@
 # 30 VIDEOS VIRALES DEL NICHO — temas de referencia (guardado 2026-12-14, datos vidIQ)
-Usar como inspiración de GANCHOS y TEMAS, nunca copiar listas, estructura ni título exacto. Revisar ERRORES_A_EVITAR.md y REGISTRO_NEGOCIOS_USADOS.md.
+> Guía de uso: GUIA_TITULOS_MINIATURAS.md · Capturas y títulos que pasó el usuario: BIBLIOTECA_VIRALES.md
+Usar como inspiración de GANCHOS y TEMAS, nunca copiar listas, estructura ni título exacto. Revisar CLAUDE.md y REGISTRO_NEGOCIOS_USADOS.md.
 
 | # | Título | Traducción (si aplica) | Canal | Vistas | Outlier | Duración | Fecha | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -41,10 +42,10 @@ Usar como inspiración de GANCHOS y TEMAS, nunca copiar listas, estructura ni t�
 
 ## Otros de referencia
 - I Tried The LAZIEST Way to Make Money With AI — Mark Tilbury — youtu.be/LlhTEttKcwQ (gancho 'laziest' + prueba en persona)
-- 9 Machines Making People Rich in 2026 — Tim Richard — youtu.be/xR_D-LdLqK8 (MONETIZADO: método de 6 claves, regla 24)
+- 9 Machines Making People Rich in 2026 — Tim Richard — youtu.be/xR_D-LdLqK8 (MONETIZADO: método de 6 claves, regla "ganchos fuertes")
 - 10 Low-Tech Businesses Making Ordinary Guys $30,000/Month — Wealthverse (DESMONETIZADO: cifras exageradas)
 - 6 BORING Businesses that Always Make Millionaires — David Heacock — youtu.be/vdXlkMW2nqc (918x)
-- Canal CEOzoned (DESMONETIZADO: plantilla repetida) — ver ERRORES_A_EVITAR.md
+- Canal CEOzoned (DESMONETIZADO: plantilla repetida) — ver CLAUDE.md
 
 ## Ganchos que más funcionan
 'Nunca cierran' · 'Junto a tu trabajo' · presupuesto mínimo ($100/$300) · 'nadie habla de esto / nunca oíste' · servicios sin local · garaje <$1,000 · IA + pequeño negocio · videos cortos 4–6 min · historias reales 'cómo empecé' · 'laziest'.
@@ -81,3 +82,9 @@ Usar como inspiración de GANCHOS y TEMAS, nunca copiar listas, estructura ni t�
 9. EN · "If I Had to Start Over at 40, Here's How I'd Get Rich" (Smart Money Bro, 211K) · -OhQcpsWOLA
 10. PT · "5 Negócios Lucrativos Para Imprimir Dinheiro Que Estão Enriquecendo Brasileiros" (Ratinho, Ímpeto, 152K) · XZudaA9S_Cw
 Nota: 5 de los 10 en PT son cortes de charlas (Baccarini/Ratinho) subidos por canales de clips = contenido reutilizado, NO es un modelo a copiar; el TEMA sí ("negocios que nadie ve / que nadie quiere hacer").
+
+## 2026-12-22 · Trabajos de apps (canal ES), referencia pasada por el usuario
+- "La cruda realidad de trabajar en Mercado Libre: ¿Cuánto queda libre?" (¿Cuánto Gana Realmente?, 5.2K subs, MX): 536K vistas en 5 días, 25:07. Gancho: $700 paga la app, $470 quedan. Estructura: escalera de 6 escalones + plan paso a paso. NO copiar título, escalera ni miniatura.
+- El mismo canal repite "Así Funciona el Negocio de X ¿Vale la Pena?" y la mayoría quedó entre 500 y 10K (excepciones: ferretería 186K, abarrotes 55K).
+- Otros: paca (Carlos Brandt) 2.3M; repartir ML 2025 (Digital Squad) 1.3M; Uber "mismo viaje, distinto precio" (Insider Español) 118K; "¿Cuánto gana DE VERDAD un chofer de Uber en México?" (Saca Cuentas, 51 subs) 1.7K.
+- VERIFICAR antes del guion: % de gastos que descuenta el IMSS a autos (el viral dice 36%; una fuente para 2026 dice 48%).

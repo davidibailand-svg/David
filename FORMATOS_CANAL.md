@@ -1,6 +1,6 @@
 # FORMATOS DEL CANAL "David Explains Money"
 Rotación del mes 1: un video diario, formatos 1 → 7. Los títulos los elige el usuario.
-Reglas para todos: ERRORES_A_EVITAR.md · REGISTRO_NEGOCIOS_USADOS.md · regla 24 (título fuerte = método Tim Richard) · regla 25 (narrador IA: nada de experiencias en primera persona) · tono informativo, sin promesas de ingreso.
+Reglas para todos: CLAUDE.md · REGISTRO_NEGOCIOS_USADOS.md · regla "ganchos fuertes" (título fuerte = método Tim Richard) · regla "David es IA" (narrador IA: nada de experiencias en primera persona) · tono informativo, sin promesas de ingreso.
 
 ## 1. LISTA DE NEGOCIOS
 Qué es: una lista de negocios (8–30) con costos reales, cómo funcionan, un caso real con nombre cuando exista y el trabajo escondido. Nunca repetir negocios entre videos. Mixto, 18–25 min.
@@ -49,7 +49,7 @@ Qué es: no siempre es una lista literal de lecciones. Puede tomar varias formas
 - Una sola pregunta de negocio respondida con casos reales (ref.: "How to Start a Business with No Money?" — Sandeep Maheshwari).
 - Cómo funciona un negocio que sí funciona, como sistema (ref.: "How To Build A Business That Works" — Brian Tracy / Joe Polish).
 - Tiempo condensado (ref.: "30 Years of Business Knowledge in 2hrs 26mins" — Simon Squibb; "Financial Literacy In 63 Minutes" — Tina Huang).
-Reglas: lecciones como observaciones, no órdenes; las citas son de personas reales con fuente (el narrador no habla de su propia experiencia, regla 25); duración variable (8–45 min); si el título dice minutos, el video dura exactamente eso; no repetir casos entre videos de este formato.
+Reglas: lecciones como observaciones, no órdenes; las citas son de personas reales con fuente (el narrador no habla de su propia experiencia, regla "David es IA"); duración variable (8–45 min); si el título dice minutos, el video dura exactamente eso; no repetir casos entre videos de este formato.
 Ideas para empezar:
 1. 30 Business Lessons in 42 Minutes
 2. What Jeff Bezos Understood About Customers Before Everyone Else

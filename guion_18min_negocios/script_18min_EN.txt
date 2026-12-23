@@ -1,0 +1,104 @@
+[THE CHICKEN THAT LOSES MONEY]
+Since 2009, Costco has been selling its rotisserie chicken for four dollars and ninety-nine cents. In all those years, with inflation pushing up the price of almost everything else, that chicken has stayed at exactly the same price. According to press reports, there were years when the company was willing to lose somewhere between thirty and forty million dollars on that chicken, and in 2019 it went as far as opening its own poultry plant in Nebraska just to avoid raising the price.
+
+Looked at that way, it seems like a bad decision. A huge company, full of accountants and analysts, giving away money on every chicken that goes through the checkout. And yet Costco is one of the most solid and most admired businesses in America. If, over the next eighteen minutes, you come to understand why that chicken isn't a mistake but one of the smartest pieces of the whole company, you'll walk away with the ideas that explain almost any business you'll ever see, from the corner store down the street to a company on the stock market.
+
+Before we start, one clarification, and it's a serious one: everything you're about to hear is information and analysis, not financial advice and not a recommendation to start a business. Every business depends on its city, its numbers, and the people running it.
+
+So that all of this doesn't stay in theory, we're going to follow one single business from beginning to end. Let's imagine a man, we'll call him James, who lives in San Antonio, Texas, and who one day decides to buy a used food truck to sell tacos. James doesn't exist; he's an example built with round numbers. But everything that's about to happen to him happens every day to real businesses, and at every step we'll look at a real company that went through exactly the same thing, just with a lot more zeros.
+
+[WHAT COMES IN IS NOT WHAT YOU KEEP]
+In his first month, James sells four thousand tacos at four dollars each. That's sixteen thousand dollars. Plenty of people would call that an incredible month. And this is where the first idea shows up, the most basic one and the one people mix up the most: what comes in is not what you keep.
+
+That sixteen thousand dollars is revenue. It's the money that passes through the register, not the money that stays in your pocket. Out of it, James still has to pay for the meat, the tortillas, the propane, the city permit, the insurance, the gas for the truck, his helper, the card processing fees, and the monthly payment on the truck. Whatever is left after all of that is profit. And the distance between those two numbers can be enormous.
+
+The most famous example of that distance in recent years is WeWork. The company leased shared office space in cities all over the world, it had full buildings, it was growing at an incredible pace, and it got to the point of bringing in billions of dollars a year. In 2019, its investors valued it at around forty-seven billion dollars. But behind those numbers there was a problem you couldn't see from the outside: the company never managed to make money in a full year. It lost money every year, and a lot of it, because what it cost to lease and fix up the buildings was more than what it charged for them. In November 2023, WeWork filed for bankruptcy.
+
+That's why, when someone brags that their business "does" a certain amount in sales every month, the question that really matters is a different one: and how much of it do you keep?
+
+[THE MARGIN, ONE TACO AT A TIME]
+To figure out how much he keeps, James has to do something a lot of small businesses never do: work out the numbers on a single taco. Between the meat, the tortilla, the onion, the cilantro, the salsa, the paper plate, the napkin, and the card fee, each taco costs him about a dollar thirty. If he sells it for four dollars, he's left with about two dollars and seventy cents per taco.
+
+That difference between what you charge for something and what it costs you to produce that one unit is the margin. And it's probably the most important number in any business, because it tells you something sales never will: how much each customer who walks up is actually worth to you. One business that keeps seventy cents of every dollar can survive a bad month; another that keeps five cents is living paycheck to paycheck.
+
+When you hear that a grocery chain makes only two or three cents on every dollar it sells, that's its margin, and it explains why those businesses need to sell gigantic volumes for it to be worth it. When you hear that a software company keeps far more of every dollar, that explains why it can grow without building stores or hiring thousands of cashiers.
+
+So in James's notebook, the first line is already clear: every taco leaves two dollars and seventy cents. But one taco doesn't pay for the truck.
+
+[HOW MANY TACOS BEFORE YOU MAKE A DOLLAR]
+Some costs go up and down with every sale, like the meat or the tortillas. If James sells more tacos, he spends more on ingredients; if one day he sells nothing, he doesn't spend anything on meat either. Those are called variable costs. And then there are costs that show up every month no matter whether you sold a lot or nothing at all: the truck payment, the insurance, the rent on the commercial kitchen where he preps everything, the permits, and his helper's wages. Those are fixed costs.
+
+In James's case, his fixed costs add up to about five thousand seven hundred and fifty dollars a month. And with that, he can work out one of the most useful numbers in any business: the break-even point. If every taco leaves two dollars and seventy cents, and every month he has to cover five thousand seven hundred and fifty, he needs to sell a little over twenty-one hundred tacos just to not lose money. Spread over twenty-six working days, that's roughly eighty-two tacos a day. Taco number eighty-three, every single day, is the first one that actually puts money in his pocket.
+
+What's interesting about this math is how it changes the way you see the business. A rainy day when he only sells fifty tacos is no longer just "a slow day": it's a day the business lost money. And an event where he sells three hundred tacos is worth far more than it looks, because almost everything he sells after taco eighty-two is clean margin, since the fixed costs are already covered.
+
+That's the reason airlines are obsessed with making sure no seat takes off empty, to the point of selling more tickets than there are seats, and the reason hotels drop their prices in the off-season instead of leaving rooms empty. The plane is going to take off anyway, and the building is going to be there anyway. Once the fixed costs are paid, every extra sale carries a lot of weight.
+
+At four thousand tacos a month, James clears his break-even point with room to spare. In his notebook, the first month looks like this: sixteen thousand in sales, about fifty-two hundred in variable costs, fifty-seven fifty in fixed costs, and roughly five thousand dollars of profit before taxes. It's a good month. And even so, by the third month, James is about to shut down.
+
+[THE OXYGEN OF A BUSINESS]
+What happened? On paper, everything was going well, but at the bank it wasn't. A local company hired him to feed its employees once a week, an excellent contract. The problem is that this company pays in sixty days. James has to buy the meat, pay his helper, and fill up the tank today, and the money from that contract is going to reach him two months from now. And that very same month, the truck's engine needs a four-thousand-dollar repair.
+
+In his notebook, James is making money. In his bank account, he doesn't have enough to pay the kitchen rent. And that's the difference between profit and cash flow. Profit is what the business earns in theory over a period of time; cash flow is the money that actually comes in and goes out, and above all, when it comes in and when it goes out.
+
+There's one company that understood this better than almost anyone. Amazon was founded in 1994 and didn't report its first full-year profit until 2003. But in his 2004 letter to shareholders, Jeff Bezos put it in writing that the financial measure he cared about most wasn't profit, but free cash flow. Amazon collected from its customers at the moment of purchase and paid many of its suppliers weeks later. During that window, the money was in Amazon's hands, and it used that money to keep growing.
+
+Starbucks does something similar in a quieter way. Every time someone loads money onto the app or onto a gift card, that money reaches the company before it has served a single coffee. According to its own annual reports, the balances customers have loaded and haven't spent yet add up to more than a billion dollars.
+
+This is one of the most underrated ideas in the whole world of business, and in personal finance too. Almost everyone believes businesses die because they don't sell. But plenty of others die with sales going up, with happy customers, and with a notebook that says everything is fine, simply because the money arrived late and the bills arrived early. The same thing happens in a lot of households: a family can earn a good income over the year and still live stressed out every payday, because the rent, the credit card, and the car payment all land in the same week and the paycheck lands the next one. Cash is like oxygen: almost nobody thinks about it while they have it, and suddenly it becomes the only thing that matters the moment it runs out. Understanding that changes the way you look at every promise of payment and every "I'll pay you next month."
+
+[THE CUSTOMER WHO COMES BACK]
+James survives that third month and learns the lesson. And then he starts paying attention to something else: who's buying from him. He discovers that roughly half of his sales come from a group of customers who stop by every week, almost always on the same day. A construction worker who buys three tacos and an agua fresca every Friday leaves about fifteen dollars a week. Over a year, that's more than seven hundred dollars in sales, and more than five hundred dollars of margin, from one single person.
+
+At the same time, James tried running ads on social media and worked out that every new customer who came in from an ad cost him about eight dollars. If that customer comes once and buys two tacos, the ad barely paid for itself. If he turns into a weekly regular, those eight dollars were one of the best investments of the year.
+
+In the business world, this has two names. What it costs you to win a customer is the customer acquisition cost. What that customer leaves you over the whole time they keep buying from you is their lifetime value. And a big part of the strategy of a lot of companies comes down to one thing: making sure the second number is much bigger than the first.
+
+And this is where we come back to Costco. To shop there, you need a membership that you pay for every year. According to the company's annual report for fiscal year 2024, membership fees brought in close to four point eight billion dollars. That same year, its net income was about seven point three billion. Put another way, the money from memberships is equal to almost two-thirds of the company's entire profit. Costco can sell its merchandise at very low margins because a huge part of its business isn't in what it sells, but in millions of people deciding to come back and renew every year.
+
+[A PRICE IS NOT JUST A NUMBER]
+With that in mind, the four ninety-nine chicken starts to make sense. That chicken is almost always at the back of the store. To get to it, you have to walk down aisles full of TVs, clothes, wine, cookies, and giant packs of toilet paper. A lot of people walk in for the chicken and walk out with a full cart. The chicken isn't there to make money; it's there to make you come back.
+
+Products sold at a tiny profit, or even at a loss, to bring in customers who then buy other things are called "loss leaders." And that's just one way of thinking about price. Another, older one is the model known as "razors and blades," the one usually associated with Gillette: sell the device cheap and make your money on the refills the customer buys again and again. Today you see that same setup in cheap printers with expensive ink, in video game consoles, and in single-serve coffee machines.
+
+James applies his own version without having read any of this. He notices that an agua fresca costs him about thirty cents a cup, and he sells it for three dollars. The taco brings the customer in, and the drink is where the highest margin is. So he leaves the price of the taco alone, so nobody feels it's expensive, and he makes sure every customer sees the aguas frescas before they pay.
+
+The underlying idea is that the price of something isn't just its cost plus a little extra. A price can be a magnet, a front door, a way of saying "we're the cheap ones" or "we're the best ones." And sometimes, the smartest thing a business does is make less on one thing in order to make more on everything else.
+
+[THE MOAT]
+James's business is now working so well that one Monday, another taco truck parks half a block away. Same tacos, same price, different paint job. And that's when the question shows up that decides whether a business is going to last: what do you have that the guy across the street can't copy tomorrow?
+
+In the investing world, that advantage is called a "moat," like the water that surrounded castles so nobody could get in. Without one, a business can do well for a while, until someone copies it for a little less.
+
+Southwest Airlines built its moat with a decision that sounds boring: flying only Boeing 737s. With just one type of plane, any of its pilots can fly any of its planes, the mechanics specialize in a single model, and the spare parts work for the entire fleet. That makes the operation cheaper in a thousand small details that a competitor can't copy overnight without changing its whole company.
+
+McDonald's has an even more curious moat. Around ninety-five percent of its restaurants are run by franchisees, and in many cases McDonald's owns or leases the land the restaurant sits on, so the franchisee pays it rent on top of royalties. According to its 2023 annual report, about six out of every ten dollars of the company's revenue came from those franchises. Harry Sonneborn, one of the chain's early executives, is credited with a line that sums up the idea: McDonald's isn't really in the hamburger business, it's in the real estate business. Anyone can copy a hamburger. The best corners in thousands of cities, not so much.
+
+James can't buy corners, but he can build his own small moat. He has a deal with a brewery that lets him park there every weekend, where the other truck can't get in. He has customers who know him by name. And he has a salsa nobody else makes quite the same way. None of those things shows up in his notebook as a number, but they're what keeps the Friday customer from switching to the truck across the street to save twenty-five cents.
+
+[LEVERAGE]
+Two years later, James has a question that sooner or later comes to every business that works: should he buy a second truck? And to answer it, he has to understand a word that shows up everywhere and that almost nobody explains well: leverage.
+
+Leverage means using something that isn't yours to do more than you could do on your own. It can be borrowed money, other people's time, or a system that works without you. A loan for a second truck is financial leverage: if the new truck sells as well as the first one, James doubles his profit without putting up all the money himself. But leverage works in both directions. If the second truck sells half of what he expected, the loan payment still shows up every month, and now it can drag down the first truck too.
+
+The other kind of leverage is quieter and, for many businesses, more important. The first truck works because James is there, tasting the salsa, greeting customers, and checking every order. The second truck will only work if what James knows how to do is written down somewhere: the exact recipe, how much to buy every Monday, how to clean the griddle, what to do when the propane runs out. That's exactly why franchises exist, and why McDonald's was able to go from one restaurant to tens of thousands: what's being sold isn't just a brand, it's a system someone else can repeat.
+
+In James's notebook, the second truck isn't measured only in dollars. It's measured with one question: can this business run for an entire day without me?
+
+[WHAT A BUSINESS IS WORTH]
+Five years after starting out, someone comes up to James and asks him if he'd sell the business. And James realizes he has no idea what it's worth.
+
+At its core, a business is worth the money it can generate in the future. That's why small businesses in the United States often sell for a multiple of the yearly profit they leave their owner, frequently somewhere around two to three times that profit, according to reports from marketplaces like BizBuySell. If James's two trucks leave him about eighty thousand dollars a year, a buyer might offer, in a typical scenario, somewhere between a hundred and sixty and two hundred and forty thousand dollars. Big public companies are valued with the same logic, just with higher multiples when investors expect growth.
+
+But the buyer doesn't just look at how much the business makes; they look at where that profit comes from. If everything depends on James standing at the griddle twelve hours a day, the buyer is buying a job, not a business, and they're going to pay less. If the trucks have managers, written recipes, signed contracts, and customers who come back no matter who's working the window, then they're buying something that runs on its own, and that's worth quite a bit more.
+
+Here's the most important question in this whole video, and it has nothing to do with tacos. A lot of people measure a business by how much money its owner makes, when the question that really separates one business from another is who that money depends on. There are owners who make a lot, but who can't get sick, take a vacation, or stop answering the phone, because the day they stop, the business stops with them. And there are others who make less at first, but who spend years building something that no longer needs them for every decision. On paper, they can look alike. In real life, one looks a lot like a job with more risk, and the other looks like something that can be passed down, sold, or left to grow. Neither path is better for everyone, but it's worth knowing which of the two is being built, because almost nobody ends up with the second one by accident.
+
+[THE CLOSE]
+If you look back at James's notebook, it's all there. What comes in and what you keep. The margin on every taco. The eighty-two tacos a day before making a single dollar. The contract that paid in sixty days and almost shut him down. The Friday customer, who's worth far more than what he spends in one day. The agua fresca that pays for what the taco doesn't. The brewery the other truck can't use. The recipe that has to be written down. And the final question of what something is worth once it no longer depends on you.
+
+Now think about the Costco chicken again. A product that loses money, placed at the back of the store, so that millions of people walk the aisles, fill their carts, and renew a membership that's worth almost two-thirds of the company's profit. It's not a mystery anymore, is it? It's margin, price, the customer who comes back, and a moat, all together in a four ninety-nine chicken.
+
+And that's the most useful part of understanding business: it stops looking like magic or luck. The next time you see a deal that seems too good to be true, a shop that's always empty but never closes, or a business everyone says "does huge numbers," you'll have the right questions to figure out what's really going on behind the counter.
+
+As always, all of this is information to understand how things work, not a recommendation to invest or to start a business. Thanks for staying all the way to the end, and until next time.
